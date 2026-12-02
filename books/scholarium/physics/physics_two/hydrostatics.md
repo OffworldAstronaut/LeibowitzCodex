@@ -2,13 +2,25 @@
 
 # O que é um fluido?
 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/5e/Water_drop_001.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
+
+<i>Os líquidos são os exemplos mais usuais dos fluidos. Imagem sob CC-BY, via <a href="https://en.wikipedia.org/wiki/File:Water_drop_001.jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
 Dizemos que os líquidos e os gases são <b>fluidos</b>, pois estes não possuem nem forma nem volume definido, ao contrário dos sólidos. Mais especificamente, os líquidos possuem volume bem definido mas não forma, assumindo a do recipiente. Por outro lado, os gases não possuem nem volume nem forma definidos, expandindo até ocupar todo o recipiente. Uma outra definição intuitiva é que os fluidos são corpos com capacidade de <b>escoar</b>.
 
 Uma definição mais precisa para estes entes físicos requer a introdução do conceito de <b>tensão</b>.
 
 Denominamos <b>tensão</b> uma grandeza que mensura a razão entre a força aplicada e a área que sofre a atuação dessa força. Dependendo da direção da força aplicada, classificamos a tensão como uma <b>tração</b>, uma <b>compressão</b> (ou simplesmente <b>pressão</b>) ou um <b>cisalhamento</b>. As tensões de traça e compressão são ambas normais à superfície considerada, enquanto a tensão de cisalhamento é tangencial.
 
-Consequentemente, isso nos permite redesenhar nossa definição de fluidos como corpos que não resistema a tensões de cisalhamento e, por isso, começam a se mover. Sólidos diferenciam-se destes por produzirem tensões internas que balanceiam a tensão da força externa, até um ponto de deformação ou rompimento.
+![](https://upload.wikimedia.org/wikipedia/commons/d/d0/Shear_scherung.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Ilustração de uma tensão de cisalhamento aplicada a um corpo sólido, deformando-o lateralmente num ângulo $\theta$. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Shear_scherung.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+Consequentemente, isso nos permite redesenhar nossa definição de fluidos como corpos que não resistem a tensões de cisalhamento e, por isso, começam a se mover. Sólidos diferenciam-se destes por produzirem tensões internas que balanceiam a tensão da força externa, até um ponto de deformação ou rompimento.
 
 Uma consequência dessa definição é que um fluido com velocidade nula (isto é, <b>em equilíbrio</b>) não possui tensões tangenciais atuantes sobre ele, embora possa possuir tensões normais.
 
@@ -16,13 +28,19 @@ Uma consequência dessa definição é que um fluido com velocidade nula (isto �
 
 ## O modelo de meio contínuo
 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/23/Continuum_body.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>A mecânica dos fluídos é apenas um subconjunto da chamada mecânica do contínuo, cuja abstração — o modelo de meio contínuo — é comum a todas as suas subáreas. Representação de um corpo contínuo. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Continuum_body.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
 Na escala macroscópica, as propriedades físicas de um fluido são aproximadamente uniformes em toda a sua extensão. Essa constatação motiva a criação do chamado <b>modelo de meio contínuo</b>, que despreza as características microscópicas deste fluido. 
 
 Como esperado, esse modelo possui limitações ao se aproximar da escala molecular ou em gases extremamente rarefeitos. 
 
 Este modelo motiva assim uma reinterpretação física de um infinitésimo de volume, que deve ser visto como uma espécie de "infinitésimo físico", um elemento de volume de dimensões muito menores que a escala macroscópica, porém muito maiores que as distâncias interatômicas. 
-
-## Densidade num ponto particular
 
 Com essas considerações, podemos definir a densidade $\rho$ num ponto $P$ de um fluido pela expressão 
 
@@ -33,6 +51,14 @@ $$
 com $\Delta m$ sendo a massa do eleemnto de volume $\Delta V$ em torno do ponto $P$. Pela análise dimensional no Sistema Internacional, temos que a unidade da densidade é o quilograma por metro cúbico (kg/m³).
 
 ## Forças volumétricas e forças superficiais
+
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Free_body_diagram2.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>O atrito experienciado por um bloquinho num plano inclinado é um exemplo de força superficial. Imagem sob CC0, via <a href="https://commons.wikimedia.org/wiki/File:Free_body_diagram2.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 Ao classificarmos forças que agem sobre um fluido, temos duas categorias a se considerar: as <b>forças superficiais</b> e as <b>forças volumétricas</b>.
 
@@ -126,7 +152,15 @@ Isto é, a pressão aumenta conforme a profundidade, como esperado.
 
 # Fluido incompressível no campo gravitacional
 
-É possível verificar experimentalmente que a densidade de um líquido é aproximadamente constante independentemente da pressão sofrida por ele. Assim, é razoável na hidrostática adotar o modelo de um <b>fluido incompressível</b>, que possui densidade constante em todos os seus pontos. 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrostatic-pressure.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>A pressão sobre qualquer ponto da região A depende única e exclusivamente de sua profundidade $h$. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Hydrostatic-pressure.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
+É possível verificar experimentalmente que a densidade de alguns líquidos (p. ex. a água) é aproximadamente constante independentemente da pressão sofrida por ele. Assim, é razoável na hidrostática adotar em alguns casos o modelo de um <b>fluido incompressível</b>, que possui densidade constante em todos os seus pontos. 
 
 Integrando a equação anterior com respeito a $z$, obtemos a chamada <b>lei de Stevin</b>, nomeada em homenagem ao físico e engenheiro neerlandês Simon Stevin (1548-1620):
 
@@ -295,13 +329,13 @@ Pascal e seu cunhado verificaram que a pressão atmosférica de fato diminuía d
 
 Otto von Guerricke, por outro lado, realizou a proeza de, ao provocar um vácuo no interior de uma esfera metálica formada por dois hemisférios separáveis, conduzir uma tentativa de separá-las com um conjunto de cavalos, sem sucesso. Seu feito demonstrou o poder da pressão atmosférica sobre os objetos de nosso cotidiano.
 
-<aside>
+<div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f5/Moglfm2921_Man%C3%B3metro_abierto.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Diagrama de um manômetro de tubo aberto. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Moglfm2921_Man%C3%B3metro_abierto.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
-</aside>
+</div>
 
 Os <b>manômetros de tubo aberto</b> são dispositivos compostos por uma câmara que contém gás em seu interior, exercendo uma pressão $p$ sobre um fluido no interior de um tubo que é aberto em sua outra extremidade. Tomando um ponto C no fundo do tubo, é possível escrever sua pressão como 
 
@@ -374,6 +408,10 @@ Quando corpos flutuantes estão em sua posição de equilíbrio, não apenas a r
 
 Como diferenciar se este equilíbrio é <b>estável</b> ou <b>instável</b>? Para tal, é necessária a definição do <b>metacentro</b> do corpo flutuante. 
 
+![](https://upload.wikimedia.org/wikipedia/commons/4/49/Stevin_-_center_of_buoyancy_and_gravity.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Diagrama dos centros de gravidade (O) e de empuxo (L) de um navio feito por Simon Stevin. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Stevin_-_center_of_buoyancy_and_gravity.gif" target="_blank">Wikimedia Commons</a>.</i>
+
 Definimos o metacentro $M$ como o ponto resultante da intersecção entre a reta formada por $G$ e $C$ e a reta que passa pelo ponto $C'$ com direção do vetor $\vec{E'}$. O ponto $C'$ é o centro de empuxo deslocado para uma nova posição em decorrência da rotação do corpo, enquanto $\vec{E'}$ é o novo vetor de empuxo decorrente da mesma rotação, que produz uma alteração no volume de fluido deslocado.
 
 Quando $M$ está acima de $G$, o torque resultante reestabelece a posição de equilíbrio. Se $G$ sobre acima de $M$, o equilíbrio se torna instável em razão do torque aumentar ainda mais o desvio rotacional do corpo. Tomando como exemplo um pequeno barco, ele pode virar de ponta-cabeça caso seja rotacionado em graus o suficiente, por exemplo, no momento de embarque.
@@ -385,6 +423,10 @@ Quando $M$ está acima de $G$, o torque resultante reestabelece a posição de e
 O nascimento do chamado <b>paradoxo hidrostático</b> vem da formulação da lei de Stevin. Perceba que, como deduzido por nós, a pressão no fundo de um recipiente depende apenas de sua profundidade, independentemente do volume de líquido que estiver acima. 
 
 Este aparente paradoxo pode ser solucionado do ponto de vista físico ao introduzir a percepção de que a força nas paredes dos recipientes "contraditórios" pode ser decomposta, produzindo componentes que apontam verticalmente para cima ou para baixo. Estes componentes compensam a diferença de volume (e consequentemente, peso do fluido) entre cada recipiente, solucionando o paradoxo.
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/24/Hydrostatisches_Paradoxon4.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Três diferentes vasos possuem a mesma pressão atuante sobre a sua base. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Hydrostatisches_Paradoxon4.svg" target="_blank">Wikimedia Commons</a>.</i>
 
 ## Variação da pressão atmosférica com a altitude
 
@@ -407,7 +449,7 @@ com $\lambda = \dfrac{\rho_0 g}{p_0}$. Perceba que essa equação é análoga à
 Dessa forma, integrando em $p$, obtemos 
 
 $$
-\int_{p_0}^{p} \dfrac{dp}{p} = \eval{\ln{p}}_{p_0}^p = \ln{p} - \ln{p_0} = \ln{\dfrac{p}{p_0}} = -\lambda \int_0^z = -\lambda z
+\int_{p_0}^{p} \dfrac{dp}{p} = \left[\ln{p}]\right_{p_0}^p = \ln{p} - \ln{p_0} = \ln{\dfrac{p}{p_0}} = -\lambda \int_0^z = -\lambda z
 $$
 
 que por fim nos conduz à lei de Halley
@@ -416,7 +458,11 @@ $$
 p(z) = p_0e^{-\lambda z}
 $$
 
-uma aproximação da queda exponencial da pressão com a altitude.
+uma aproximação da queda da pressão com a altitude como um decaimento exponencial.
+
+![](https://upload.wikimedia.org/wikipedia/commons/9/95/Pressure_air.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Pressão atmosférica em função da altitude, calculada pela lei de Halley. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Pressure_air.svg" target="_blank">Wikimedia Commons</a>.</i>
 
 # Exercícios 
 
