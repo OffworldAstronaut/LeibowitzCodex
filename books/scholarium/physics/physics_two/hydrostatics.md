@@ -1,8 +1,6 @@
 # Hidrostática 
 
-# Propriedades dos fluidos
-
-## O que é um fluido?
+# O que é um fluido?
 
 Dizemos que os líquidos e os gases são <b>fluidos</b>, pois estes não possuem nem forma nem volume definido, ao contrário dos sólidos. Mais especificamente, os líquidos possuem volume bem definido mas não forma, assumindo a do recipiente. Por outro lado, os gases não possuem nem volume nem forma definidos, expandindo até ocupar todo o recipiente. Uma outra definição intuitiva é que os fluidos são corpos com capacidade de <b>escoar</b>.
 
@@ -13,7 +11,6 @@ Denominamos <b>tensão</b> uma grandeza que mensura a razão entre a força apli
 Consequentemente, isso nos permite redesenhar nossa definição de fluidos como corpos que não resistema a tensões de cisalhamento e, por isso, começam a se mover. Sólidos diferenciam-se destes por produzirem tensões internas que balanceiam a tensão da força externa, até um ponto de deformação ou rompimento.
 
 Uma consequência dessa definição é que um fluido com velocidade nula (isto é, <b>em equilíbrio</b>) não possui tensões tangenciais atuantes sobre ele, embora possa possuir tensões normais.
-s
 
 # Pressão num fluido
 
@@ -165,9 +162,17 @@ $$
 
 Consequentemente, temos que $p$ e $(-u)$ podemos apenas diferir por uma constante, pois suas derivadas parciais são iguais. Segue que as superfícies isobáricas são superfícies equipotenciais. 
 
-Limitando a uma escala próxima da superfície terrestrem temos que $u$ = \rho gz$, com $z$ sendo a altitude. Logo, temos $p(z) = -\rho gz + k$. Realizando as substituições e os rearranjamentos algébricos realizados anteriormente, deduzimos a lei de Stevin em sua forma padrão.
+Limitando a uma escala próxima da superfície terrestre temos que $u = \rho gz$, com $z$ sendo a altitude. Logo, temos $p(z) = -\rho gz + k$. Realizando as substituições e os rearranjamentos algébricos realizados anteriormente, deduzimos a lei de Stevin em sua forma padrão.
 
 ## Líquido em rotação
+
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/c/c3/Liquid_Mirror_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Fotografia do espelho central do Liquid Mirror Telescope (LMT), operado pela NASA entre os anos de 1996 e 2000. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Liquid_Mirror_Telescope.jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 Um caso interessante para análise é o de um líquido em rotação num recipiente. Considere um recipiente em rotação em torno do eixo vertical $z$, que intersecta o recipiente no centro de sua base (portanto o recipiente possui simetria radial em relação a este eixo). 
 
@@ -217,7 +222,7 @@ $$
 z = \dfrac{\omega^2}{2g}r^2 
 $$
 
-obtida ao tomar $p = p_0$. Perceba que essa é uma equação de um paraboloide de revolução. Como aplicação industrial, essa propriedade foi utilizada para a fabricação de espelhos parabólicos, úteis para telescópios de grande porte.
+obtida ao tomar $p = p_0$. Perceba que essa é uma equação de um <a href="/books/scholarium/math/analytical_geometry/quadrics.html" target="_blank">paraboloide de revolução</a>. Como aplicação industrial, essa propriedade foi utilizada para a fabricação de espelhos parabólicos, úteis para telescópios de grande porte.
 
 # Aplicações
 
@@ -233,9 +238,13 @@ $$
 
 Esse princípio permite o funcionamento de prensas e macacos hidráulicos, por exemplo.
 
+![](https://upload.wikimedia.org/wikipedia/commons/7/71/Prasa_hydrauliczna.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Diagrama de um macaco hidráulico. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Prasa_hydrauliczna.svg" target="_blank">Wikimedia Commons</a>.</i>
+
 ## Vasos comunicantes
 
-Caso tenhamos um recipiente formado por vasos conexos, a lei de Stein garante que o nível d'água em cada vaso é de mesma altura, com esta constatação sendo chamada de <b>princípio dos vasos comunicantes</b>. 
+Caso tenhamos um recipiente formado por vasos conexos, a lei de Stevin garante que o nível d'água em cada vaso é de mesma altura, com esta constatação sendo chamada de <b>princípio dos vasos comunicantes</b>.
 
 Uma consequência interessante desse princípio é que, caso tivermos dois líquidos imiscíveis com densidades diferentes, estes se elevarão a alturas diferentes em seus recipientes em relação a um plano horizontal $AB$.
 
@@ -249,9 +258,17 @@ $$
 \end{align*}
 $$
 
+![](https://upload.wikimedia.org/wikipedia/commons/f/f0/Roihuvuori_watertower3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Uma aplicação desse princípio é corriqueira desde a Roma Antiga: o sistema de armazenamento de água de uma cidade funciona como uma rede de vasos comunicantes. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Roihuvuori_watertower3.png" target="_blank">Wikimedia Commons</a>.</i>
+
 ## Manômetros e a pressão atmosférica
 
 A motivação para o conceito de pressão atmosférica surgiu na época de Galileu, durante a Itália renascentista. Uma fonte foi projetada para o duque da Toscana, entretanto, foi observado que a água não conseguia subir mais do que dez metros.
+
+![](https://upload.wikimedia.org/wikipedia/commons/7/79/The_discovery_of_the_barometer%3B_Torricelli_experimenting_in_Wellcome_V0018147.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Pintura ilustrando Torricelli experimentando com seu barômetro nos Alpes Italianos. Imagem sob CC-BY, via <a href="https://commons.wikimedia.org/wiki/File:The_discovery_of_the_barometer;_Torricelli_experimenting_in_Wellcome_V0018147.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
 Evangelista Torricelli, estudante da Academia de Florença e posteriormente sucessor de Galileu como seu catedrático, justificou o acontecimento como uma demonstração do peso que a atmosfera possui, exercendo uma pressão sobretudo na Terra — a <b>pressão atmosférica</b>.
 
@@ -262,13 +279,29 @@ Evangelista Torricelli, estudante da Academia de Florença e posteriormente suce
 
 Esta constatação foi de certa forma revolucionária para o estudo dos fluidos, pois acreditava-se na época, seguindo a física aristotélica, que a natureza possuía uma espécie de "horror ao vácuo", fazendo de tudo para que este não fosse realizado.
 
-Dado que a pressão exercida pela atmosfera foi o suficioente para deter a água em dez metros, Torricelli supôs que uma coluna de mercúrio, um material cerca de 13 vezes mais denso que a água, iria elevar-se a uma altura 13 vezes menor (em torno de 76 centímetros). Essa experiência foi executada por seu colega, Vincenzo Viviani, mostrando que a intuição de Torricelli estava correta. 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/1a/Baro_1.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Barômetro de mercúrio como idealizado por Torricelli, ilustrado nos livros de Camille Flammarion (1842-1925). Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Baro_1.png" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
+Dado que a pressão exercida pela atmosfera foi o suficiente para deter a água em dez metros, Torricelli supôs que uma coluna de mercúrio, um material cerca de 13 vezes mais denso que a água, iria elevar-se a uma altura 13 vezes menor (em torno de 76 centímetros). Essa experiência foi executada por seu colega, Vincenzo Viviani, mostrando que a intuição de Torricelli estava correta. 
 
 A experiência de Viviani motivou a criação da unidade de pressão <b>milímetros de mercúrio</b> (mmHg), Duas outras personalidades, Blaise Pascal (e seu cunhado Périer) e Otto von Guerricke produziram, respectivamente, duas experiências notáveis.
 
 Pascal e seu cunhado verificaram que a pressão atmosférica de fato diminuía de acordo com o aumento de altitude, como esperado, ao levar o aparato do experimento de Viviani ao topo do monte Puy de Dome, que possuía uma elevação de, aproximadamente, um quilômetro.
 
 Otto von Guerricke, por outro lado, realizou a proeza de, ao provocar um vácuo no interior de uma esfera metálica formada por dois hemisférios separáveis, conduzir uma tentativa de separá-las com um conjunto de cavalos, sem sucesso. Seu feito demonstrou o poder da pressão atmosférica sobre os objetos de nosso cotidiano.
+
+<aside>
+
+![](https://upload.wikimedia.org/wikipedia/commons/f/f5/Moglfm2921_Man%C3%B3metro_abierto.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Diagrama de um manômetro de tubo aberto. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Moglfm2921_Man%C3%B3metro_abierto.jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</aside>
 
 Os <b>manômetros de tubo aberto</b> são dispositivos compostos por uma câmara que contém gás em seu interior, exercendo uma pressão $p$ sobre um fluido no interior de um tubo que é aberto em sua outra extremidade. Tomando um ponto C no fundo do tubo, é possível escrever sua pressão como 
 
@@ -284,13 +317,22 @@ $$
 p - p_0 = \rho gh
 $$
 
-Com as grandezas $p - p_0$ e $p$ conhecidas, respectivamente, como pressões manométrica e absoluta.
+Com as grandezas $p - p_0$ e $p$ conhecidas, respectivamente, como pressões <b>manométrica</b> e <b>absoluta</b>.
 
 ## Princípio de Arquimedes
 
 O <b>princípio de Arquimedes</b>, nomeado em homenagem ao genial filósofo e matemático grego Arquimedes de Siracusa (287 a.C - 212 a.C), estabelece que um corpo sólido imerso em um fluido sobre a atuação de uma força vertical chamada <b>empuxo</b>, de módulo proporcional ao volume submerso do sólido.
 
+<blockquote>
+  <p>Qualquer objeto flutuante desloca seu próprio peso em fluido.</p>
+  <cite>Arquimedes de Siracusa</cite>
+</blockquote>
+
 Podemos demonstrar esse princípio considerando uma situação mais específica que nos permitirá introduzir uma generalização a partir de um princípio enunciado por Stevin em 1586, o <b>princípio da solidificação</b>.
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Pressure_distribution_on_an_immersed_cube.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Distribuição da pressão hidrostática sobre um cubo imerso. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Pressure_distribution_on_an_immersed_cube.png" target="_blank">Wikimedia Commons</a>.</i>
 
 Considere assim um recipiente repleto de fluido. Neste fluido está imerso um corpo cilíndrico de altura $h$ e base de área $A$. Temos que as pressões laterais sobre o corpo anulam-se. Entretanto, pela lei de Stevin, vemos que a pressão do líquido sob o corpo é maior que a pressão na porção superior, valendo a relação 
 
@@ -318,11 +360,11 @@ $$
 
 com $\vec{P_f}$ sendo o peso da porção de fluido deslocada pelo sólido.
 
-Stevin e seu princípio entram através de um pouco de imaginação: caso o corpo sóldi fosse completamente substituído pelo fluido, o volume deslocado por este corpo estaria em equilíbrio com o resto do fluido. Consequententemente, a resultante das forças superficiais que atuam sobre a superfície do volume do sólido deve ser igual e contrária a resultante volumétrica (o peso do fluido deslocado). Como as pressões superficiais não se alteram se imaginarmos a superfície do volume "solidificada", temos que a resultante das forças superficiais sobre o sólido é igual e contrária ao peso do fluido deslocado.
+Stevin e seu princípio entram através de um pouco de imaginação: caso o corpo sólido fosse completamente substituído pelo fluido, o volume deslocado por este corpo estaria em equilíbrio com o resto do fluido. Consequententemente, a resultante das forças superficiais que atuam sobre a superfície do volume do sólido deve ser igual e contrária a resultante volumétrica (o peso do fluido deslocado). Como as pressões superficiais não se alteram se imaginarmos a superfície do volume "solidificada", temos que a resultante das forças superficiais sobre o sólido é igual e contrária ao peso do fluido deslocado.
 
 A generalização nasce da constatação que $\vec{E}$ e $\vec{P_f}$ possuem suas expressões presevadas independentemente do formado do corpo submerso (como pode ser imaginado pelo princípio de solidificação de Stevin). 
 
-Como nota final desta primeira parte, vale mencionar que no princípio de Arquimedes está contida a condição necessária e suficiente para flutuar, isto é, um corpo não estar plenamente submerso: a densidade média do sólido deve ser menor qeu a densidade do líquido.
+Como nota final desta primeira parte, vale mencionar que no princípio de Arquimedes está contida a condição necessária e suficiente para flutuar, isto é, um corpo não estar plenamente submerso: a densidade média do sólido deve ser menor que a densidade do líquido.
 
 ## Equilíbrio dos corpos flutuantes
 

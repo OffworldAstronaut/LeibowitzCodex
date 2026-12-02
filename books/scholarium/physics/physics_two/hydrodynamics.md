@@ -370,6 +370,8 @@ O fenômeno de Venturi tem como uma de suas aplicações a aspiração de fluido
 
 </aside>
 
+<!--TODO: ADICIONAR FIGURA NO PROBLEMA 3 (OU REMOVER A FIGURA POR UMA DESCRIÇÃO SUFICIENTEMENTE PRECISA-->
+
 <aside>
 
 <b>Problema 3.</b> A figura abaixo mostra o jorro de água saindo por um furo a uma distância h = 15 cm da superfície do tanque que contém H = 45 cm de água. (a) Deduza uma expressão para a distância $x$ e calcule seu valor para as condições acima. (b) A que profundidade deve ser feito um segundo furo para que o valor de $x$ seja o mesmo? (c) A que profundidade deve ser feito um furo para maximizar o valor de $x$? 
@@ -377,8 +379,6 @@ O fenômeno de Venturi tem como uma de suas aplicações a aspiração de fluido
 </aside>
 
 ## Soluções 
-
-<!--TODO: ADICIONAR SOLUÇÕES PARA ESTES PROBLEMAS-->
 
 <aside>
 
