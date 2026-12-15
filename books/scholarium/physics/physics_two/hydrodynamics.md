@@ -284,11 +284,15 @@ Nesta expressão, $z$ é a altura do orifício, $v$ é a velocidade de escoament
 
 ## Tubo de Pitot
 
-Um <b>tudo de Pitot</b> é um sistema físico utilizado para aferir a velocidade de aviões. Este sistema consiste numa massa aerodinâmica no interior de um tubo repleto de fluido em escoamento estacionário, de forma que uma das regiões sofra uma colisão frontal com o fluido enquanto em outras a interferência da massa com o escoamento seja desprezível.
+<div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/60/Pitot_tube_manometer.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Diagrama de um tubo de Pitot. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Pitot_tube_manometer.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
+Um <b>tubo de Pitot</b> é um sistema físico utilizado para aferir a velocidade de aviões. Este sistema consiste numa massa aerodinâmica no interior de um tubo repleto de fluido em escoamento estacionário, de forma que uma das regiões sofra uma colisão frontal com o fluido enquanto em outras a interferência da massa com o escoamento seja desprezível.
 
 Este ponto de colisão frontal é chamado <b>ponto de estagnação</b>, com $v_O \approx 0$ neste ponto. Pela equação de Bernoulli, tomando $p$ como a pressão num ponto $A$ (que não sofre interferência da massa) e $p_O$ como a pressão em $O$: 
 

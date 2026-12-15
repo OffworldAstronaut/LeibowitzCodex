@@ -171,7 +171,7 @@ $$
 Tomando duas altitudes $z_1$ e $z_2$, temos $p(z_1) = \rho gz_1 + k$ e $p(z_2) = \rho gz_2 + k$ e, consequentemente, 
 
 $$
-p(z_2) - p(z_1) = \rho gz2 - \rho gz_1 + k - k = \rho g(z_2 - z_1)
+p(z_2) - p(z_1) = \rho gz_2 - \rho gz_1 + k - k = \rho g(z_2 - z_1)
 $$
 
 Assim, tomando $p(z_1) = p_0$, $z_2 - z_1 = h$ e $p(z_2) = p$, temos
@@ -449,7 +449,7 @@ com $\lambda = \dfrac{\rho_0 g}{p_0}$. Perceba que essa equação é análoga à
 Dessa forma, integrando em $p$, obtemos 
 
 $$
-\int_{p_0}^{p} \dfrac{dp}{p} = \left[\ln{p}]\right_{p_0}^p = \ln{p} - \ln{p_0} = \ln{\dfrac{p}{p_0}} = -\lambda \int_0^z = -\lambda z
+\int_{p_0}^{p} \dfrac{dp}{p} = \left[\ln{p}\right]_{p_0}^p = \ln{p} - \ln{p_0} = \ln{\dfrac{p}{p_0}} = -\lambda \int_0^z = -\lambda z
 $$
 
 que por fim nos conduz à lei de Halley

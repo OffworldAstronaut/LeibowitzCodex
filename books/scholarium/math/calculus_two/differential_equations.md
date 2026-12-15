@@ -1,5 +1,7 @@
 # Equações Diferenciais
 
+<!--TODO: ADICIONAR INFORMAÇÕES COM BASE COM GUIDORIZZI VOL. 3: EQUAÇÕES DIFERENCIAIS DE 1ª ORDEM; EQUAÇÕES DIFERENCIAIS LINEARES DE ORDEM N, COM COEFICIENTES CONSTANTES; SISTEMAS DE DUAS E TRÊS EQUAÇÕES DIFERENCIAIS LINEARES DE 1ª ORDEM E COEFICIENTES CONSTANTES; EQUAÇÕES DIFERENCIAIS LINEARES DE 2ª ORDEM, COM COEFICIENTES VARIÁVEIS; TEOREMAS DE EXISTÊNCIA E UNICIDADE DE SOLUÇÕES PARA EQUAÇÕES DIFERENCIAIS DE 1ª E 2º ORDENS; TIPOS ESPECIAIS DE EQUAÇÕES-->
+
 # Introdução 
 
 Dizemos que equações diferenciais são equações cujas incógnitas não são escalares, mas sim funções. Essas equações são formadas por derivadas (por isso <b>diferenciais</b>) em conjunto com outros termos. 
