@@ -86,7 +86,7 @@ O sistema binário (ou "de base 2") é chamado assim pois utiliza apenas dois d�
 
 Explanados os componentes básicos de um computador e sua linguagem de preferência em razão desses componentes básicos, podemos nos aprofundar em suas demais partes.
 
-Todo computador possui uma <b>memória</b> (ou <b>memória de trabalho</b>) para guardar instruções em curso e os dados necessários para sua execução. Além disso, duas outras unidades ainda existem: a <b>unidade aritmética</“> realiza cálculos simples (as quatro operações) enquanto a <b>unidade de controle</b> coordena o funcionamento das outras duas pela passagem das instruções da memória para a unidade aritmética e vice-versa. Essas três unidades formam a <b>unidade central de processamento</b> do computador, conhecida popularmente pela sua sigla anglófona: CPU. 
+Todo computador possui uma <b>memória</b> (ou <b>memória de trabalho</b>) para guardar instruções em curso e os dados necessários para sua execução. Além disso, duas outras unidades ainda existem: a <b>unidade aritmética</b> realiza cálculos simples (as quatro operações) enquanto a <b>unidade de controle</b> coordena o funcionamento das outras duas pela passagem das instruções da memória para a unidade aritmética e vice-versa. Essas três unidades formam a <b>unidade central de processamento</b> do computador, conhecida popularmente pela sua sigla anglófona: CPU. 
 
 Nota-se que todo dispositivo que permite a entrada de informações no computador é chamado <b>dispositivo de entrada</b> enquanto todos aqueles que permitem a escrita de informação para algum meio externo são chamados <b>dispositivos de saída</b>. 
 
