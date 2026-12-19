@@ -187,5 +187,84 @@
         content.parentNode.insertBefore(toc, content);
       })();
     </script>
+    <script>
+      /* Numeração das listagens Markdown sem alterar o conteúdo de <code>. */
+      (() => {
+        "use strict";
+
+        const selector = ".book-content pre > code";
+        const languageNames = {
+          pseudocode: "Pseudocódigo",
+          pseudocodigo: "Pseudocódigo",
+          fortran: "FORTRAN",
+        };
+
+        function enhance(code) {
+          const pre = code.parentElement;
+          if (!pre || pre.classList.contains("codex-numbered")) return;
+
+          const source = code.textContent.replace(/\r\n?/g, "\n");
+          // O Markdown costuma acrescentar uma quebra de linha final.
+          const lines = source.replace(/\n$/, "").split("\n").length;
+          const digits = Math.max(2, String(lines).length);
+
+          const gutter = document.createElement("span");
+          gutter.className = "codex-line-numbers";
+          gutter.setAttribute("aria-hidden", "true");
+          gutter.textContent = Array.from({ length: lines }, (_, i) =>
+            String(i + 1).padStart(digits, "0"),
+          ).join("\n");
+
+          const language = Array.from(code.classList)
+            .find((name) => name.startsWith("language-"))
+            ?.slice(9);
+          const label = languageNames[language] || language;
+          const title =
+            pre.dataset.caption ||
+            code.dataset.caption ||
+            (label ? "Listagem — " + label : "Listagem de código");
+
+          // Reutiliza uma figura existente, caso o livro já tenha uma legenda.
+          let figure = pre.parentElement;
+          if (figure.tagName !== "FIGURE") {
+            figure = document.createElement("figure");
+            pre.before(figure);
+            figure.append(pre);
+          }
+          figure.classList.add("codex-code-listing");
+
+          if (!figure.querySelector(":scope > figcaption")) {
+            const caption = document.createElement("figcaption");
+            caption.textContent = title;
+            figure.prepend(caption);
+          }
+
+          pre.classList.add("codex-numbered");
+          pre.prepend(gutter);
+        }
+
+        function scan(root) {
+          if (root.nodeType !== Node.ELEMENT_NODE && root !== document) return;
+          if (root.matches?.(selector)) enhance(root);
+          root.querySelectorAll(selector).forEach(enhance);
+        }
+
+        function init() {
+          scan(document);
+          // Suporta livros cujo Markdown é inserido via JavaScript.
+          new MutationObserver((records) => {
+            for (const record of records) {
+              for (const node of record.addedNodes) scan(node);
+            }
+          }).observe(document.body, { childList: true, subtree: true });
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", init, { once: true });
+        } else {
+          init();
+        }
+      })();
+    </script>
   </body>
 </html>

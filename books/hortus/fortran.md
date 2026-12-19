@@ -199,6 +199,7 @@ Vale notar que ao escrevermos um código em FORTRAN, o compilador não irá dife
 10. "IEEE Annals of the History of Computing (DOI: 10.1109/MAHC.2020.3038431)". <i>IEEE Computer Society</i>. (<a href="https://doi.ieeecomputersociety.org/10.1109/MAHC.2020.3038431" target="_blank">Acesse aqui</a>)
 11. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
 12. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
+13. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html">Acesse aqui</a>)
 
 [^1]: No FORTRAN 77, as variáveis só podiam ter no máximo seis letras em seus nomes!
 [^2]: Nas versões mais antigas do FORTRAN, escrever "C" ou "c" ou ainda "+" reservava uma linha para comentários. 
