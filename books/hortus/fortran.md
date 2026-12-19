@@ -116,7 +116,7 @@ Por fim, é importante ter em mente qeu os programas a serem escritos devem ser 
 
 Um possível algoritmo para isso é o seguinte: 
 
-```
+```pseudocode
 LER PAR TEMP_ESCALA 
 SE ESCALA FOR FAHRENHEIT, CONVERTA PARA CELCIUS E IMPRIMA
 CASO CONTRÁRIO, CONVERTA PARA FAHRENHEIT E IMPRIMA
@@ -134,7 +134,7 @@ Existem diferentes maneiras de realizar essa representação. São duas as mais 
 
 Os pseudocódigos representam os algoritmos pela utilização de frases curtas na linguagem usual (inglês, português, ...) para a escrita das instruções, cadeias de decisão e laços de repetição necessários num algoritmo. O algoritmo anterior para o problema de conversão de temperaturas pode ser considerado um pseucódigo, embora não muito bem estruturado. Como segundo exemplo, podemos citar um pseucódigo para um algoritmo que verifica a paridade de um número inteiro. 
 
-```
+```pseudocode
 DECLARAR n: INTEIRO
 n <- 17; 
 SE n MOD 2 = 0 LOGO 
