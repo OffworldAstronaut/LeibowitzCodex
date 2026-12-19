@@ -108,11 +108,68 @@ A linguagem presente nesse documento foi a primeira linguagem de programação e
 
 Diferenciamos linguagens de alto ou baixo nível a partir do nível de abstração que esta emprega: quanto mais alto, mais próximo da linguagem humana; quanto mais baixo, mais próximos da <b>linguagem de máquina</b>, o binário. Das linguagens de programação existentes, as de nível mais baixo possível são as <i>linguagens assembly</i>, que permitem a manipulação bit a bit da memória do computador. 
 
-# Designs de programas 
+Algo importante para se ter em mente é que não importa a linguagem utilizada, seu computador só apenas irá efetuar combinações de algumas poucas operações: leitura e escrita de dados, operações aritméticas, decisões (por operações lógicas) e organização interna de dados. 
 
-# Seu primeiro contato com o FORTRAN 77 
+Dessa forma, um programador será tão mais habilidoso quanto este for mais capaz em escrever algoritmos que simplifiquem problemas como combinações dessas instruções. Com efeito, um programa será útil na resolução de um problema se o esforço para escrevê-lo for menor que o esforço humano para solucionar o problema sem ele. 
+
+Por fim, é importante ter em mente qeu os programas a serem escritos devem ser gerais, resolvendo completamente o problema proposto independentemente de valores numéricos arbitrários. Para ilustrar esse requerimento e um possível esqueleto de programa, considere o seguinte problema: dado um conjunto de temperaturas (com cada uma podendo estar em °C ou °F), o computador deverá convertê-las para a outra escala. 
+
+Um possível algoritmo para isso é o seguinte: 
+
+```
+LER PAR TEMP_ESCALA 
+SE ESCALA FOR FAHRENHEIT, CONVERTA PARA CELCIUS E IMPRIMA
+CASO CONTRÁRIO, CONVERTA PARA FAHRENHEIT E IMPRIMA
+REPITA ATÉ NÃO HOUVER MAIS PARES 
+PARE A EXECUÇÃO
+```
+
+Veja que nosso programa é geral e conciso, solucionando completamente o problema proposto. Como mencionado anteriormente, essa estrutura de instruções encadeadas é chamada <b>algoritmo</b>.
+
+# Pseudocódigos
+
+Representar algoritmos antes de escrever o código que será enviado para o computador é indispensável para uma boa qualidade de trabalho, mantendo-o claro e eficiente. A razão para tal é que a representação prévia permite o rascunho e o planejamento efetivo do algoritmo, que poderá ser revisado indefinidas vezes. 
+
+Existem diferentes maneiras de realizar essa representação. São duas as mais comuns: fluxogramas e pseudocódigos. FLuxogramas são diagramas estruturados que representam caminhos de decisão por meio de símbolos e setas, sendo úteis e visuais para programas menores. Entretanto, para problemas mais complexos, seu uso é desencorajado em razão de sua verbosidade em favor da abordagem estruturada do pseudocódigo. 
+
+Os pseudocódigos representam os algoritmos pela utilização de frases curtas na linguagem usual (inglês, português, ...) para a escrita das instruções, cadeias de decisão e laços de repetição necessários num algoritmo. O algoritmo anterior para o problema de conversão de temperaturas pode ser considerado um pseucódigo, embora não muito bem estruturado. Como segundo exemplo, podemos citar um pseucódigo para um algoritmo que verifica a paridade de um número inteiro. 
+
+```
+DECLARAR n: INTEIRO
+n <- 17; 
+SE n MOD 2 = 0 LOGO 
+    IMPRIMA n, " é par"
+SE NÃO
+    IMPRIMA n, " é impar"
+FIM SE 
+PARAR EXECUÇÃO
+```
+
+# Seu primeiro contato com FORTRAN
+
+Previamente comentamso sobre a diferença da linguagem humana para a chamada <b>linguagem de máquina</b>, o binário. Esta tradução é feita por programas especiais chamados <b>compiladores</b>, que recebem o código-fonte, escrito por um human, e produzem seu equivalente em binário para execução. 
+
+Nota-se que algumas linguagens modernas, como o Python, são <b>interpretadas</b> ao invés de compiladas: o programa <b>interpretador</b> lê o código-fonte em tempo real e transmite a instrução equivalente em binário para a máquina. Embora isso permita uma grande versatilidade, a perda de performance frente às linguagens compiladas como C ou FORTRAN torna algumas aplicações inviáveis para o uso desse gênero de linguagens. 
+
+Assim como todo sistema de escrita tem seu conjunto de símbolos, o FORTRAN também o possui. Nesta linguagem, são válidas todas as letras do alfabeto e os dígitos decimais, além dos cinco símbolos aritméticos (+, -, /, * e **) além dos símbolos especiais (, ), ., =, ', $, : e o espaço.
+
+Dois elementos são fundamentais para a linguagem: <b>constantes</b> e <b>variáveis</b>. Ambos os construtos servem como representações de locais na memória do computador que dados poderão ser guardados. As constantes, como seu nome indica, não podem sofrer mudança nos dados armazenados ao longo da execução do programa. Estes espaços invariantes na memória podem tanto guardar texto como valores numéricos, sejam eles inteiros ou não. Os valores inteiros podem ainda ser sinalados ou não (o que permite a representação de números negativos), com os valores reais sendo também chamados <b>de ponto flutuante</b>. 
+
+As variáveis funcionam exatamente como as constantes, exceto qeu seu valor pode ser alterado durante a execução do programa. 
+
+Ao escrevermos uma constante ou uma variável no código-fonte, estamos empregando uma abstração de não precisar lembrar do endereço exato na memória que o dado está armazenado: podemos apenas utilizar o nome da variável/constante e o compilador fará o resto. 
+
+Ao confeccionar os nomes de nossas variáveis, é importante levar em conta que podemos utilizar apenas o alfabeto e os dígitos decimais, com o primeiro caractere precisando ser alfabético. Além disso, há um limite para o tamanho de suas variáveis: 63 caracteres na versão mais recente da linguagem.[^1] Como boa prática, os nomes devem ser o mais curtos possível, porém claros.
+
+Caso a variável inicie com as letras I, J, K, L, M ou N, esta será declarada imediatamente como um inteiro (``INTEGER``). Por outro lado, qualquer outra letra implicará no compilador interpretando a variável como real (``REAL``). Esse comportamento pode ser evitado pela instrução ``IMPLICIT NONE``, que será vista adiante. 
+
+Vale notar que ao escrevermos um código em FORTRAN, o compilador não irá diferenciar as letras minúsculas das maiúsculas: ainda assim, é recomendado manter um padrão uniforme de letras minúsculas ou MAIÚSCULAS para evitar confusão. 
+
+É uma boa prática a <i>documentação</i> de um código, especialmente em algoritmos mais longos ou complexos. Podemos reservar linhas para documentação (que serão ignoradas pelo compilador) ao escrever como primeiro caractere um ponto de exclamação (!). Estes pontos de exclamação podem ser também colocados numa linha de código sem problemas.[^2] 
 
 # Escrita e leitura em formato livre 
+
+
 
 # Aritmética 
 
@@ -142,3 +199,6 @@ Diferenciamos linguagens de alto ou baixo nível a partir do nível de abstraç�
 10. "IEEE Annals of the History of Computing (DOI: 10.1109/MAHC.2020.3038431)". <i>IEEE Computer Society</i>. (<a href="https://doi.ieeecomputersociety.org/10.1109/MAHC.2020.3038431" target="_blank">Acesse aqui</a>)
 11. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
 12. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
+
+[^1]: No FORTRAN 77, as variáveis só podiam ter no máximo seis letras em seus nomes!
+[^2]: Nas versões mais antigas do FORTRAN, escrever "C" ou "c" ou ainda "+" reservava uma linha para comentários. 
