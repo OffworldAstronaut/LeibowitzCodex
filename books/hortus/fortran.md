@@ -151,7 +151,7 @@ Previamente comentamso sobre a diferença da linguagem humana para a chamada <b>
 
 Nota-se que algumas linguagens modernas, como o Python, são <b>interpretadas</b> ao invés de compiladas: o programa <b>interpretador</b> lê o código-fonte em tempo real e transmite a instrução equivalente em binário para a máquina. Embora isso permita uma grande versatilidade, a perda de performance frente às linguagens compiladas como C ou FORTRAN torna algumas aplicações inviáveis para o uso desse gênero de linguagens. 
 
-Assim como todo sistema de escrita tem seu conjunto de símbolos, o FORTRAN também o possui. Nesta linguagem, são válidas todas as letras do alfabeto e os dígitos decimais, além dos cinco símbolos aritméticos (+, -, /, * e **) além dos símbolos especiais (, ), ., =, ', $, : e o espaço.
+Assim como todo sistema de escrita tem seu conjunto de símbolos, o FORTRAN também o possui. Nesta linguagem, são válidas todas as letras do alfabeto e os dígitos decimais, além dos cinco símbolos aritméticos (+, -, /, * e **) além dos símbolos especiais (, ), ., =, ', $, : e o espaço.[^1]
 
 Dois elementos são fundamentais para a linguagem: <b>constantes</b> e <b>variáveis</b>. Ambos os construtos servem como representações de locais na memória do computador que dados poderão ser guardados. As constantes, como seu nome indica, não podem sofrer mudança nos dados armazenados ao longo da execução do programa. Estes espaços invariantes na memória podem tanto guardar texto como valores numéricos, sejam eles inteiros ou não. Os valores inteiros podem ainda ser sinalados ou não (o que permite a representação de números negativos), com os valores reais sendo também chamados <b>de ponto flutuante</b>. 
 
@@ -159,17 +159,119 @@ As variáveis funcionam exatamente como as constantes, exceto qeu seu valor pode
 
 Ao escrevermos uma constante ou uma variável no código-fonte, estamos empregando uma abstração de não precisar lembrar do endereço exato na memória que o dado está armazenado: podemos apenas utilizar o nome da variável/constante e o compilador fará o resto. 
 
-Ao confeccionar os nomes de nossas variáveis, é importante levar em conta que podemos utilizar apenas o alfabeto e os dígitos decimais, com o primeiro caractere precisando ser alfabético. Além disso, há um limite para o tamanho de suas variáveis: 63 caracteres na versão mais recente da linguagem.[^1] Como boa prática, os nomes devem ser o mais curtos possível, porém claros.
+Ao confeccionar os nomes de nossas variáveis, é importante levar em conta que podemos utilizar apenas o alfabeto e os dígitos decimais, com o primeiro caractere precisando ser alfabético. Além disso, há um limite para o tamanho de suas variáveis: 63 caracteres na versão mais recente da linguagem.[^2] Como boa prática, os nomes devem ser o mais curtos possível, porém claros.
 
 Caso a variável inicie com as letras I, J, K, L, M ou N, esta será declarada imediatamente como um inteiro (``INTEGER``). Por outro lado, qualquer outra letra implicará no compilador interpretando a variável como real (``REAL``). Esse comportamento pode ser evitado pela instrução ``IMPLICIT NONE``, que será vista adiante. 
 
 Vale notar que ao escrevermos um código em FORTRAN, o compilador não irá diferenciar as letras minúsculas das maiúsculas: ainda assim, é recomendado manter um padrão uniforme de letras minúsculas ou MAIÚSCULAS para evitar confusão. 
 
-É uma boa prática a <i>documentação</i> de um código, especialmente em algoritmos mais longos ou complexos. Podemos reservar linhas para documentação (que serão ignoradas pelo compilador) ao escrever como primeiro caractere um ponto de exclamação (!). Estes pontos de exclamação podem ser também colocados numa linha de código sem problemas.[^2] 
+É uma boa prática a <i>documentação</i> de um código, especialmente em algoritmos mais longos ou complexos. Podemos reservar linhas para documentação (que serão ignoradas pelo compilador) ao escrever como primeiro caractere um ponto de exclamação (!). Estes pontos de exclamação podem ser também colocados numa linha de código sem problemas.[^3] 
 
 # Escrita e leitura em formato livre 
 
+Nesta seção iremos nos concentrar na captação e na impressão de dados sem nos atermos muito às intricácias da formatação. Abaixo temos um programa bem simples que lê dois números (um real e um inteiro) e os imprime na ordeim inversa. 
 
+```fortran
+PROGRAM INOUT1 
+
+! ESTE PROGRAMA LÊ UM VALOR REAL E UM INTEIRO E OS IMPRIME NA ORDEM INVERSA 
+
+READ (*, *) REAL1, INT1 
+WRITE (*, *) INT1, REAL1 
+
+END PROGRAM INOUT1 
+```
+
+Note que pela palavra ``PROGRAM`` reservar a linha para o nome do programa, este não possui tipo de dado algum e nem pode ser utilizado novamente no restante do código-fonte. 
+
+De forma bastante intuitiva, as palavras reservadas ``READ`` e ``WRITE`` instruem o sistema a esperar a entrada ou imprimir valores como saída. Por exemplo, na linha 4 do código anterior, dois números são esperados para serem alocados nas variáveis ``REAL1`` e ``INT1``.
+
+
+Uma estrutura similar ocorre com o comando ``WRITE``, que também pode ser utilizado para escrever texto junto com valores. O programa abaixo serve como exemplo: 
+
+```fortran
+PROGRAM ANIVERSARIO
+
+IMPLICIT NONE 
+
+! ESTE PROGRAMA PERGUNTA A IDADE DO USUARIO E RETORNA FELIZ ANIVERSARIO COM SUA IDADE
+
+INTEGER :: IDADE
+
+READ (*, *) IDADE
+WRITE (*, *) "FELIZ ANIVERSARIO! SUA IDADE (EM ANOS): ", IDADE
+
+END PROGRAM ANIVERSARIO
+```
+
+A construção ``(*, *)`` é uma herança da idade dinossáurica da linguagem que estamos lidando: enquanto o asterisco é um símbolo coringa que indica que o computador irá ler ou escrever da primeira fonte disponível (o teclado ou a interface de linha de comando), outros números são utilizados para indicar outras fontes como discos rígidos, CDs, disquetes... 
+
+Atualmente, números são utilizados nas instruções ``READ`` e ``WRITE`` para a especificação de arquivos que serão lidos ou escritos, similarmente ao realizado por outras linguagens como C. De fato, para ler/escrever para algum arquivo utilizamos a instrução ``OPEN``. 
+
+A sintaxe básica do comando ``OPEN`` é da forma ``OPEN(unit=number, file='file_name', status='choice_here', options)``. O número referenciado em ``unit`` será o mesmo empregado na espeficação de ``READ`` e ``WRITE`` (como será visto adiante); ``file_name`` se refere ao nome ou caminho do arquivo a ser lido/criado. As opções para ``status`` são ``old``, ``new`` e ``unknown``: a primeira indica ao sistema que o arquivo já existe e portnato não deve ser criado, a segunda informa que o arquivo deve ser imediatamente criado. Nas ``options``, podemos, por exemplo, declarar um arquivo como ``read_only`` para que este não seja acidentalmente modificado. 
+
+De forma similar, a sintaxe dos comandos ``READ`` e ``WRITE`` é da forma ``READ/WRITE(unit_number, format, options) var1, var2, ...``. Nestes casos, as ``options`` disponíveis são ``END=label``, ``ERR=label`` e ``IOSTAT=integer_var``. Nos dois primeiros casos, o programa irá pular para uma linha específica ao chegar no fim do arquivo ou encontrar algum erro, respectivamente. ``IOSTAT`` retornará um número a depender da execução: zero, caso erro algum tenha acontecido; negativo, caso o fim do arquivo tenha sido encontrado e positivo, caso algum erro tenha sido encontrado durante a execução. Neste último caso, o valor positivo é o código de erro específico. 
+
+Abaixo temos três exemplos que ilustram a utilização do ``OPEN``, do ``READ`` e do ``WRITE``. 
+
+```fortran
+PROGRAM WRITE_EXAMPLE
+
+IMPLICIT NONE
+
+INTEGER :: UNIT_NUM = 10
+REAL :: pi = 3.14159
+
+! ABRE (OU CRIA) O ARQUIVO PARA ESCRITA 
+OPEN(unit=UNIT_NUM, file='hello.txt', status='replace', action='write')
+
+! ESCREVE NO ARQUIVO COM FORMATAÇÃO PADRÃO
+write(UNIT_NUM, *) 'Hello, Fortran!'
+write(UNIT_NUM, *) 'The value of pi is:', pi
+
+! FECHA O ARQUIVO APÓS TERMINAR A ESCRITA
+close(UNIT_NUM)
+
+! ESCREVE NA TELA 
+PRINT *, 'File written successfully.'
+END PROGRAM WRITE_EXAMPLE
+```
+
+```fortran
+PROGRAM READ_EXAMPLE
+
+IMPLICIT NONE
+INTEGER :: UNIT_NUM = 10
+CHARACTER(len=50) :: LINE1, LABEL
+REAL :: PI_VAL
+
+! ABRE O ARQUIVO PARA LEITURA
+OPEN(unit=UNIT_NUM, file='hello.txt', status='old', action='read')
+
+! LÊ A PRIMEIRA LINHA
+READ(UNIT_NUM, '(A)') LINE1
+
+! LÊ O TEXTO E O NÚMERO DA SEGUNDA LINHA
+READ(UNIT_NUM, *) LABEL, PI_VAL
+
+CLOSE(UNIT_NUM)
+
+PRINT *, 'Line 1:', TRIM(LINE1)
+PRINT *, 'Number:', PI_VAL
+END PROGRAM READ_EXAMPLE
+```
+
+```fortran
+PROGRAM TERMINAL_IO
+IMPLICIT NONE
+INTEGER :: AGE
+
+WRITE (*, *) 'ENTER YOUR AGE:'
+READ (*, *) AGE
+
+WRITE (*, *) 'IN TEN YEARS, YOU WILL BE', AGE + 10
+END PROGRAM TERMINAL_IO
+```
 
 # Aritmética 
 
@@ -200,6 +302,8 @@ Vale notar que ao escrevermos um código em FORTRAN, o compilador não irá dife
 11. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
 12. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
 13. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html">Acesse aqui</a>)
+14. "FORTRAN 90+: FILE INPUT AND OUTPUT". <i>Georgia Institute of Technology</i>. (<a href="https://aeresources.gatech.edu/Fortran/Webpage/File_IO/Theory/File_IO.php" target="_blank">Acesse aqui</a>)
 
-[^1]: No FORTRAN 77, as variáveis só podiam ter no máximo seis letras em seus nomes!
-[^2]: Nas versões mais antigas do FORTRAN, escrever "C" ou "c" ou ainda "+" reservava uma linha para comentários. 
+[^1]: No FORTRAN 90, a versão mais recente e utilizada aqui, é completamente válido utilizar o <i>underscore</i>, "_".
+[^2]: No FORTRAN 77, as variáveis só podiam ter no máximo seis letras em seus nomes!
+[^3]: Nas versões mais antigas do FORTRAN, escrever "C" ou "c" ou ainda "+" reservava uma linha para comentários. 
