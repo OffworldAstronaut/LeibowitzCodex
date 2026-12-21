@@ -58,11 +58,11 @@ Konrad Zuse (1910-1995) foi um engenheiro alemão que, ao longo das décadas de 
 
 Dos previamente mencionados, o mais famoso provavelmente é o britânico Alan Turing (1912-1954), considerado por muitos como o verdadeiro "pai da computação". Turing publicou em 1936 um modelo de uma máquina, hoje conhecido por <i>máquina de Turing</i>, capaz de implementar qualquer algoritmo (a chamada tese de Church-Turing). Todos os computadores da atualidade são, em princípio, equivalentes à máquina de Turing em poder de computação, embora sua unidade central de processamento (UCP, CPU na sigla em inglês) seja organizada segundo a arquitetura de von Neumann, e não segundo o modelo da máquina de Turing. 
 
-Líder do projeto da bomba eletromecânica, baseado na bomba polonesa, teve um papel fundamental na vitória inglesa na Batalha do Atlântico ao quebrar a criptografia da rede de comunicação alemã, baseada na máquina Enigma. Turing morreu em 1954, por envenenamento com cianeto; o inquérito concluiu tratar-se de suicídio. Dois anos antes, havia sido condenado por "indecência grave" por ser homossexual — crime no Reino Unido da época — e submetido a um tratamento hormonal (a chamada castração química), imposto como alternativa à prisão. 
+Turing liderou o projeto da bomba eletromecânica (a <i>Bombe</i>), baseada na bomba polonesa, e teve um papel fundamental na vitória inglesa na Batalha do Atlântico ao quebrar a criptografia da rede de comunicação alemã, baseada na máquina Enigma. Turing morreu em 1954, por envenenamento com cianeto; o inquérito concluiu tratar-se de suicídio. Dois anos antes, havia sido condenado por "indecência grave" por ser homossexual — crime no Reino Unido da época — e submetido a um tratamento hormonal (a chamada castração química), imposto como alternativa à prisão. 
 
 Vannevar Bush (1890-1974) foi um engenheiro americano que dirigiu, durante a Segunda Guerra Mundial, o Escritório para Pesquisa Científica e Desenvolvimento (OSRD), responsável por coordenar a pesquisa científica militar americana e decisivo para o início do Projeto Manhattan. No campo da computação, Bush é lembrado por sua ideia do <i>Memex</i>, um aparato que possibilitaria o acesso a todo o conhecimento existente da humanidade, descrito no ensaio "As We May Think" (1945), ao final do conflito. A ideia de Bush influenciou os pioneiros do hipertexto; Tim Berners-Lee, ao criar a World Wide Web (HTTP, HTML e URLs) entre 1989 e 1991, concretizou algo próximo dessa visão. Note-se que a Web é um serviço que roda sobre a Internet — a rede de computadores baseada no protocolo TCP/IP —, e não se confunde com ela. 
 
-Além disso, entre 1927 e 1931, o engenheiro foi responsável pela construção, no MIT, de um analisador diferencial,  um computador analógico com o objetivo de solucionar equações diferenciais de até 18 variáveis independentes. Essa contribuição primeva colocou Bush como um dos pioneiros da computação. 
+Além disso, entre 1927 e 1931, o engenheiro foi responsável pela construção, no MIT, de um analisador diferencial, um computador analógico com o objetivo de solucionar equações diferenciais de até 18 variáveis independentes. Essa contribuição primeva colocou Bush como um dos pioneiros da computação. 
 
 Entre tantas outras personalidades e acontecimentos, destaca-se como um dos grandes marcos da computação moderna a criação do ENIAC (<i>Electronic Numerical Integrator and Computer</i>, Integrador e Computador Numérico Eletrônico), frequentemente citado como o primeiro computador digital eletrônico, programável e de propósito geral do mundo (o britânico Colossus, de 1943-44, era eletrônico e programável, mas de propósito específico: a criptoanálise).
 
@@ -94,7 +94,7 @@ Daqui podemos pensar que nosso computador está completo. Entretanto, surge um p
 
 Atualmente, os maiores representantes dessa memória são os discos rígidos (HDD, <i>Hard Disk Drive</i>) e os discos de estado sólido (SSD, <i>Solid State Drive</i>). No passado, CDs, disquetes e fitas magnéticas foram amplamente utilizados como memória permanente de computadores. Dessa forma, podemos contrastar a memória permanente com a memória padrão do computador previamente comentada, denominada <b>memória volátil</b>.
 
-O que seria então o <b>software</b> de um computador? Definimos como <i>software</i> todo <i>programa</i>, isto é, toda sequência de instruções que pode ser executada num computador — isto é, um algoritmo (uma sequência finita e bem definida de passos para resolver um problema) escrito numa forma que o computador consegue interpretar e executar. 
+O que seria então o <b>software</b> de um computador? Definimos como <i>software</i> todo <i>programa</i>, isto é, toda sequência de instruções que pode ser executada num computador, ou seja, um algoritmo (uma sequência finita e bem definida de passos para resolver um problema) escrito numa forma que o computador consegue interpretar e executar. 
 
 Dos softwares considerados, o conjunto destes necessários para controlar o hardware de um computador é chamado <b>software de sistema operacional</b> ou simplesmente <b>sistema operacional</b>. Outros programas não necessários para o funcionamento do computador mas que assistem o usuário em determinadas tarefas são chamados <b>aplicações</b>, <b>programas de aplicação</b> ou simplesmente <b>aplicativos</b>. 
 
@@ -104,7 +104,7 @@ Perceba que para enviar instruções para um computador precisamos escrever <b>p
 
 Para escrever programas para um computador precisamos utilizar as chamadas <b>linguagens de programação</b>. A utilidade destas linguagens reside em adicionar uma certa camada de abstração entre o computador — que "compreende" apenas binário, como discutido anteriormente — e a mente humana: os primeiros programadores tiveram que aprender binário. 
 
-A linguagem presente nesse documento foi a primeira linguagem de alto nível amplamente utilizada no mundo: FORTRAN (<i>FORmula TRANslator</i>, "tradutor de fórmulas") foi desenvolvida na IBM por uma equipe liderada por John Backus, com manual publicado em 1956 e primeiro compilador entregue em 1957, sendo exemplo de uma linguagem de <b>alto nível</b>. 
+A linguagem presente nesse documento foi a primeira linguagem de alto nível amplamente utilizada no mundo. FORTRAN (<i>FORmula TRANslator</i>, "tradutor de fórmulas") foi desenvolvida na IBM por uma equipe liderada por John Backus, com manual publicado em 1956 e primeiro compilador entregue em 1957. 
 
 Diferenciamos linguagens de alto ou baixo nível a partir do nível de abstração que esta emprega: quanto mais alto, mais próximo da linguagem humana; quanto mais baixo, mais próximos da <b>linguagem de máquina</b>, o binário. Abaixo das linguagens de alto nível estão as <i>linguagens assembly</i>, que usam mnemônicos para as instruções do processador e dão controle direto sobre registradores e memória; o nível mais baixo de todos é a própria linguagem de máquina. 
 
@@ -186,7 +186,7 @@ A opção ``-Wall`` ativa avisos úteis e ``-o`` define o nome do executável.
 
 # Escrita e leitura em formato livre 
 
-Nesta seção iremos nos concentrar na captação e na impressão de dados sem nos atermos muito às intricácias da formatação. Abaixo temos um programa bem simples que lê dois números (um real e um inteiro) e os imprime na ordeim inversa. 
+Nesta seção iremos nos concentrar na captação e na impressão de dados sem nos atermos muito às intricácias da formatação. Abaixo temos um programa bem simples que lê dois números (um real e um inteiro) e os imprime na ordem inversa. 
 
 ```fortran
 PROGRAM INOUT1 
@@ -303,50 +303,59 @@ END PROGRAM TERMINAL_IO
 Essa seção será dedicada a todos os possíveis tratamentos aritméticos que poderemos conduzir em FORTRAN, afinal, apenas ler e escrever valores não nos levará muito longe. O programa a seguir ilustra a adição entre dois números, $A$ e $B$.
 
 ```fortran
-PROGRAM ADD 
-! LER DOIS VALORES REAIS, SOMA-LOS E IMPRIMIR O RESULTADO 
+PROGRAM ADD
 
-READ (*, *) A, B 
-X = A + B 
+IMPLICIT NONE
+
+! LER DOIS VALORES REAIS, SOMA-LOS E IMPRIMIR O RESULTADO
+
+REAL :: A, B, X
+
+READ (*, *) A, B
+X = A + B
 WRITE (*, *) A, ' + ', B, ' = ', X
 
 END PROGRAM ADD
 ```
 
-Em razão de sua natureza científica, FORTRAN possui uma representação matemática muito próxima da álgebra usual, como é possível ver no código acima. As operações restantes de subtração, multiplicação, divisão e exponencial poderiam ser feitas, respectivamente, com os escritos ``X = A - B``, ``X = A * B``, ``X = A / B`` e ``X = A ** B``.
+Em razão de sua natureza científica, FORTRAN possui uma representação matemática muito próxima da álgebra usual, como é possível ver no código acima. As operações restantes de subtração, multiplicação, divisão e exponenciação poderiam ser feitas, respectivamente, com os escritos ``X = A - B``, ``X = A * B``, ``X = A / B`` e ``X = A ** B``.
 
-É importante mencionar que o sinal ``=`` não significa "igual a", mas sim "recebe": estamos guardando um valor numa determinada região da memória do computador que é identificada com a variável utilizada. Assim, não é valido escrever ``A + B = X``, por exemplo. Por fim, todas as operações irão seguir a ordem de prioridade usual da aritmética: parênteses, exponenciação, multiplicação (ou divisão) e finalmente soma (ou subtração).[^4]
+É importante mencionar que o sinal ``=`` não significa "igual a", mas sim "recebe": estamos guardando um valor numa determinada região da memória do computador que é identificada com a variável utilizada. Assim, não é válido escrever ``A + B = X``, por exemplo. Por fim, todas as operações irão seguir a ordem de prioridade usual da aritmética: parênteses, exponenciação, multiplicação (ou divisão) e finalmente soma (ou subtração). Operações de mesma prioridade são executadas da esquerda para a direita, exceto a exponenciação, que é feita da direita para a esquerda: ``2**3**2`` vale ``2**9``, isto é, 512. Além disso, ``-A**2`` equivale a ``-(A**2)``.[^4]
 
-Um cuidado especial deve ser tomado ao misturar valores inteiros e reais em operações. Tentar guardar um valor inteiro numa variável decimal não acarreta problemas, mas o contrário provoca o fenômeno do <b>truncamento</b>: todos os valores após a vírgula são descartados, retando apenas a parte inteira. Além disso, a divisão entre dois números inteiro retorna um número inteiro, sem a parte decimal. 
+Um cuidado especial deve ser tomado ao misturar valores inteiros e reais em operações. Tentar guardar um valor inteiro numa variável real não acarreta problemas, mas o contrário provoca o fenômeno do <b>truncamento</b>: todos os dígitos após o ponto decimal são descartados, restando apenas a parte inteira (sem arredondamento: ``3.99`` vira ``3`` e ``-3.99`` vira ``-3``). Além disso, a divisão entre dois números inteiros retorna um número inteiro, sem a parte decimal: ``7/2`` vale ``3`` e ``1/2`` vale ``0``. Numa expressão que mistura os dois tipos, o inteiro é convertido para real antes da operação; por isso ``5.0/9.0`` vale aproximadamente ``0.5556``, mas ``5/9`` vale ``0``. 
 
-FORTRAN também possui uma série de funções matemáticas intrínsecas que podem ser utilizadas normalmente. São elas: 
+FORTRAN também possui uma série de funções matemáticas intrínsecas que podem ser utilizadas normalmente. As funções trigonométricas trabalham com ângulos em <b>radianos</b>. São elas: 
 
-| Função matemática                       | FORTRAN |
-|-----------------------------------------|---------|
-| $\|x\|$                                 | ABS(x)  |
-| $\sqrt{x}$                              | SQRT(x) |
-| $\sin{x}$                               | SIN     |
-| $\cos{x}$                               | COS     |
-| $\tan{x}$                               | TAN     |
-| $\arcsin{x}$                            | ASIN    |
-| $\arccos{x}$                            | ACOS    |
-| $\arctan{x}$                            | ATAN    |
-| $\log_{10}(x)$                          | ALOG10  |
-| $e^{x}$                                 | EXP     |
-| $\ln{x}$                                | ALOG    |
-| Converter real para inteiro             | IFIX    |
-| Converter inteiro para real             | FLOAT   |
-| Retornar resto da divisão inteira (mod) | MOD     |
+| Função matemática                       | FORTRAN     |
+|-----------------------------------------|-------------|
+| $\lvert x\rvert$                        | ABS(x)      |
+| $\sqrt{x}$                              | SQRT(x)     |
+| $\sin{x}$                               | SIN(x)      |
+| $\cos{x}$                               | COS(x)      |
+| $\tan{x}$                               | TAN(x)      |
+| $\arcsin{x}$                            | ASIN(x)     |
+| $\arccos{x}$                            | ACOS(x)     |
+| $\arctan{x}$                            | ATAN(x)     |
+| $\arctan{(y/x)}$ (quadrante correto)    | ATAN2(y, x) |
+| $\log_{10}(x)$                          | LOG10(x)    |
+| $e^{x}$                                 | EXP(x)      |
+| $\ln{x}$                                | LOG(x)      |
+| Converter real para inteiro (trunca)    | INT(x)      |
+| Arredondar real para o inteiro mais próximo | NINT(x) |
+| Converter inteiro para real             | REAL(i)     |
+| Retornar resto da divisão inteira (mod) | MOD(a, p)   |
+
+Os nomes ``ALOG``, ``ALOG10``, ``IFIX`` e ``FLOAT``, comuns em livros de FORTRAN 77, são nomes específicos que só funcionam com o tipo ``REAL`` simples (por exemplo, ``ALOG`` não aceita ``DOUBLE PRECISION``). Os nomes genéricos da tabela funcionam com qualquer precisão e são os recomendados.
 
 # Repetições e decisões 
 
-Por padrão, a unidade de controle enviará nossas instruções para as demais unidaes de forma sequencial. Entretanto, nos algoritmos, frequentemente desejamos quebrar esse fluxo natural por meio de duas formas: condicionais e estruturas de repetição. Esta seção será dedicada a todos os comandos que tornam isto possível. 
+Por padrão, a unidade de controle enviará nossas instruções para as demais unidades de forma sequencial. Entretanto, nos algoritmos, frequentemente desejamos quebrar esse fluxo natural por meio de duas formas: condicionais e estruturas de repetição. Esta seção será dedicada a todos os comandos que tornam isto possível. 
 
-É interessante iniciarmos nossa discussão com o ``GOTO``. O comando ``GOTO`` ordena ao computador que continue a execução do programa a partir de uma linha especificada. Por exemplo, escrever ``GOTO 150`` forçará as instruções a serem executadas de forma sequencial a partir da linha 150. Este é um exemplo de uma instrução de <b>bifurcação direta</b> (ou não-condicional) do programa. Caso não seja efetuada com atenção, pode gerar erros de lógica e inconsistências no interior do algoritmo.
+É interessante iniciarmos nossa discussão com o ``GOTO``. O comando ``GOTO`` ordena ao computador que continue a execução do programa a partir de um comando identificado por um <b>rótulo</b> (<i>label</i>): um número inteiro de até cinco dígitos escrito no início do comando. Por exemplo, escrever ``GOTO 150`` forçará as instruções a serem executadas de forma sequencial a partir do comando de rótulo 150, como em ``150 CONTINUE`` (o rótulo é apenas um identificador, não o número da linha no arquivo). Este é um exemplo de uma instrução de <b>bifurcação direta</b> (ou não-condicional) do programa. Caso não seja efetuada com atenção, pode gerar erros de lógica e inconsistências no interior do algoritmo. Em programas modernos, o ``GOTO`` é quase sempre substituído pelos laços ``DO``, que veremos adiante.
 
-Por outro lado, as estruturas condicionais, como bem esperado, bifurcam o programa com base numa condição lógica. No FORTRAN temos as estruturas ``IF-THEN-ELSE`` (se-então-senão) e ``IF-THEN-ELSEIF`` (se-então-senão-se) que avaliam expressões lógicas e executam as linhas de código em seu interior se estas foram verdadeiras.
+Por outro lado, as estruturas condicionais, como bem esperado, bifurcam o programa com base numa condição lógica. No FORTRAN temos as estruturas ``IF-THEN-ELSE`` (se-então-senão) e ``IF-THEN-ELSEIF`` (se-então-senão-se) que avaliam expressões lógicas e executam as linhas de código em seu interior se estas forem verdadeiras.
 
-A sintaxe básica de um bloco condicional é ``IF(expressão_lógica) THEN``. As expressões lógicas podem ser construídas a partir da combinação de qualquer expressão aritmética (números, variáveis, ...) com operadores relacionais e, para formar expressões maiores, operadores lógicos.[^5]
+A sintaxe básica de um bloco condicional é ``IF(expressão_lógica) THEN``, e o bloco termina com ``END IF`` (ou ``ENDIF``). As expressões lógicas podem ser construídas a partir da combinação de qualquer expressão aritmética (números, variáveis, ...) com operadores relacionais e, para formar expressões maiores, operadores lógicos.[^5]
 
 Dessa forma, os operadores relacionais e lógicos disponíveis são:
 
@@ -362,33 +371,39 @@ Dessa forma, os operadores relacionais e lógicos disponíveis são:
 | Conjunção lógica        | $\land$ |  `.AND.`  |
 | Disjunção lógica        | $\lor$  |  `.OR.`   |
 | Equivalência            | $\iff$  |  `.EQV.`  |
-| Negação da equivalência | -       |  `.NEQV.` |
+| Negação da equivalência | $\not\iff$ |  `.NEQV.` |
 
-Nota-se que estes operadores nesta tabela estão organizados em ordem decrescente de prioridade, com estes possuindo prioridade menor do que os operadores aritméticos discutidos na seção anterior.
+Nota-se que estes operadores estão organizados em ordem decrescente de prioridade, com todos eles possuindo prioridade menor do que os operadores aritméticos discutidos na seção anterior. Os seis operadores relacionais possuem a mesma prioridade entre si, assim como ``.EQV.`` e ``.NEQV.``; entre os operadores lógicos, a ordem é ``.NOT.``, ``.AND.``, ``.OR.`` e, por último, ``.EQV.``/``.NEQV.``.
 
 Abaixo temos dois exemplos de códigos que utilizam estruturas de repetição e decisão: a versão em FORTRAN do algoritmo de conversão de temperatura (previamente esboçado em pseudocódigo) e um contador de pessoas pelo seu sexo.
 
 ```fortran
-PROGRAM CONTADOR_TEMPERATURA
+PROGRAM CONVERSOR_TEMPERATURA
 
 IMPLICIT NONE
 
-INTEGER :: TEMP 
-INTEGER :: ITYPE
-REAL :: C
-REAL :: F 
+! LÊ PARES (ITYPE, TEMP). ITYPE = 1: TEMPERATURA EM FAHRENHEIT (CONVERTE PARA CELSIUS).
+! QUALQUER OUTRO VALOR DE ITYPE: TEMPERATURA EM CELSIUS (CONVERTE PARA FAHRENHEIT).
+! O PROGRAMA TERMINA QUANDO NÃO HÁ MAIS PARES NA ENTRADA.
 
-READ (*, *) ITYPE, TEMP
+INTEGER :: ITYPE, IOS
+REAL :: TEMP, C, F
 
-IF (ITYPE .EQ. 1) THEN 
-    C = (5.0/9.0) * (TEMP-32) 
-    WRITE (*, *) 'CELCIUS = ', C 
+10 READ (*, *, IOSTAT=IOS) ITYPE, TEMP
+
+IF (IOS .NE. 0) STOP
+
+IF (ITYPE .EQ. 1) THEN
+    C = (5.0/9.0) * (TEMP - 32.0)
+    WRITE (*, *) 'CELSIUS = ', C
 ELSE
-    F = (9.0/5.0) * TEMP + 32 
+    F = (9.0/5.0) * TEMP + 32.0
     WRITE (*, *) 'FAHRENHEIT = ', F
-ENDIF 
+ENDIF
 
 GOTO 10
+
+END PROGRAM CONVERSOR_TEMPERATURA
 ```
 
 ```fortran
@@ -396,13 +411,15 @@ PROGRAM CONTADOR_PESSOAS
 
 IMPLICIT NONE
 
+! ARQUIVO 'INPUT': UM CÓDIGO POR LINHA (1 = MENINO, 2 = MENINA, 9 = FIM DOS DADOS)
+
 INTEGER :: ISEX, NMENINOS = 0, NMENINAS = 0
-INTEGER :: U_IN, U_OUT
+INTEGER, PARAMETER :: U_IN = 10, U_OUT = 11
 
 OPEN(UNIT=U_IN, FILE='INPUT', STATUS='OLD', ACTION='READ')
 OPEN(UNIT=U_OUT, FILE='OUTPUT', STATUS='REPLACE', ACTION='WRITE')
 
-READ(U_IN, *) ISEX 
+11 READ(U_IN, *) ISEX 
 
 IF (ISEX .EQ. 9) THEN
     WRITE (U_OUT, *) 'NUMERO DE MENINOS = ', NMENINOS 
@@ -425,15 +442,15 @@ GOTO 11
 END PROGRAM CONTADOR_PESSOAS
 ```
 
-Nota-se que qualquer indentação ou espaço no código é indiferente para o compilador: as utilizamos apenas por questões de legibilidade humana. Além disso, perceba que as condicionais podem ser aninhadas umas dentro das outras e integradas com a expressão ``GOTO`` naturalmente. 
+Nota-se que, em formato livre, a indentação e os espaços extras entre os elementos do código são indiferentes para o compilador: os utilizamos apenas por questões de legibilidade humana (não é permitido, porém, inserir espaços no meio de nomes e palavras reservadas, como ``IN TEGER``; em formato fixo, a posição das colunas importa). Além disso, perceba que as condicionais podem ser aninhadas umas dentro das outras e integradas com a expressão ``GOTO`` naturalmente. 
 
 # Caracteres
 
-Definimos uma <b>constante</b> (ou <b>cadeia</b>) de caracteres como qualquer combinação de caracteres entre aspas. Utilizamos essas sequências para representar textos, conforme os comandos ``WRITE`` dos programas-exemplo vistos anteriormente. 
+Definimos uma <b>constante</b> (ou <b>cadeia</b>) de caracteres como qualquer combinação de caracteres entre apóstrofos ou aspas (``'texto'`` ou ``"texto"``; no FORTRAN 77, apenas apóstrofos). Para incluir um apóstrofo numa cadeia delimitada por apóstrofos, ele é escrito duas vezes: ``'IT''S'``. Utilizamos essas sequências para representar textos, conforme os comandos ``WRITE`` dos programas-exemplo vistos anteriormente. 
 
-Para guardar caracteres na memória, definimos uma variável do tipo ``CHARACTER``. Nas primeiras versões do FORTRAN, era inconcebível tratar variáveis que armazenassem cadeias de caracteres de forma <b>dinâmica</b>, isto é, de forma que o computador alocasse a quantidade necessária de memória de acordo com o tamanho da cadeia ao invés de um tamanho fixo. Entretanto, desde o FORTRAN 90, ambas as possibilidades existem.
+Para guardar caracteres na memória, definimos uma variável do tipo ``CHARACTER``, cujo comprimento é dado por ``LEN``: ``CHARACTER(LEN=10) :: NOME`` (no FORTRAN 77, escrevia-se ``CHARACTER*10 NOME``). Em Fortran, uma cadeia é um único valor (escalar) de comprimento fixo, e não um vetor de caracteres: trechos dela são acessados por <i>substrings</i>, como ``NOME(1:3)``. Nas primeiras versões do FORTRAN, era inconcebível tratar variáveis que armazenassem cadeias de caracteres de forma <b>dinâmica</b>, isto é, de forma que o computador alocasse a quantidade necessária de memória de acordo com o tamanho da cadeia ao invés de um tamanho fixo. Entretanto, desde o Fortran 2003, ambas as possibilidades existem.
 
-Ilustramos ambas nos códigos a seguir, originalmente disponibilizados na documentação oficial do FORTRAN 90: 
+Ilustramos ambas nos códigos a seguir, adaptados do tutorial da comunidade Fortran (referência 15). O segundo exemplo utiliza recursos do Fortran 2003 e, por isso, não é aceito se o compilador for forçado a um padrão mais antigo (por exemplo, com ``-std=f95``): 
 
 ```fortran
 PROGRAM STRING
@@ -462,10 +479,10 @@ IMPLICIT NONE
 CHARACTER(:), ALLOCATABLE :: FIRST_NAME 
 CHARACTER(:), ALLOCATABLE :: LAST_NAME 
 
-! alocação manual
+! alocação explícita, com ALLOCATE
 ALLOCATE(CHARACTER(4) :: FIRST_NAME)
 FIRST_NAME = 'JOHN'
-! alocação dinâmica
+! alocação automática na atribuição
 LAST_NAME = 'SMITH'
 
 PRINT *, FIRST_NAME//' '//LAST_NAME 
@@ -473,46 +490,69 @@ PRINT *, FIRST_NAME//' '//LAST_NAME
 END PROGRAM ALLOCATABLE_STRING
 ```
 
-Nota-se que as cadeias de caracteres estão sujeitas ao truncamento caso estas sejam armazenas em variáveis de tamanho insuficiente.
+Nota-se que as cadeias de caracteres estão sujeitas ao truncamento caso estas sejam armazenadas em variáveis de tamanho insuficiente (o excesso à direita é descartado). Se sobrar espaço, a variável é completada com espaços em branco; a função ``TRIM`` remove os espaços finais e ``LEN_TRIM`` informa o comprimento sem eles.
 
 # Formatação
 
-Podemos formatar a saída e a entrada de informação no computador através do comando ``FORMAT`` e seus diversos parâmetros. Por exemplo, ao escrever ``WRITE(*, 32) IVALUE`` e na linha 32 esscrever ``FORMAT(I3)``, a regra de formatação será aplicada à impressão da variável ``IVALUE``. 
+Podemos formatar a saída e a entrada de informação no computador através do comando ``FORMAT`` e seus diversos parâmetros. Por exemplo, ao escrever ``WRITE(*, 32) IVALUE`` e, em outra linha do programa, ``32 FORMAT(I3)``, a regra de formatação será aplicada à impressão da variável ``IVALUE``. O número 32 é o <b>rótulo</b> do comando ``FORMAT``, e não o número de uma linha do arquivo. 
 
-Neste exemplo, ``I3`` indica que o valor a ser impressso é um inteiro de, no máximo, três dígitos. Espaços podem ser levados em conta através do parâmetro ``nX``, com ``n`` sendo o número de espaços a serem impressos (p. ex. ``2X``, ``4X`` ou ``6X``).
+Neste exemplo, ``I3`` indica que o valor a ser impresso é um inteiro, escrito num campo de largura três (alinhado à direita e, se necessário, precedido de espaços; o sinal de menos também ocupa uma posição). Se o número não couber no campo, o compilador preenche todo o campo com asteriscos (``***``): o valor <i>não</i> é cortado. Espaços podem ser levados em conta através do parâmetro ``nX``, com ``n`` sendo o número de espaços a serem impressos (p. ex. ``2X``, ``4X`` ou ``6X``).
 
 Para ilustrar essas duas formatações possíveis, considere o programa-exemplo a seguir: 
 
 ```fortran
 PROGRAM FORMATANDO_NUMEROS
 
+IMPLICIT NONE
+
 INTEGER :: INT1
 
-INT1 = 1234567
-FORMAT(I3, I5, I7)
-FORMAT(I3, 5X, I5, 5X, I7)
+INT1 = 123
 
-WRITE(*, 6) INT1, INT1, INT1 ! resultado: 123123451234567
-WRITE(*, 7) INT1, INT1, INT1 ! resultado: 123     12345     1234567
+6 FORMAT(I3, I5, I7)
+7 FORMAT(I3, 5X, I5, 5X, I7)
+
+WRITE(*, 6) INT1, INT1, INT1 ! resultado: 123  123    123
+WRITE(*, 7) INT1, INT1, INT1 ! resultado: 123       123         123
 
 END PROGRAM FORMATANDO_NUMEROS
 ```
 
-E no caso da escrita de números reais? Isto pode ser feito ao substituir ``I`` no comando ``FORMAT`` por ``F``: a sintaxe padrão ``Fm.n`` indica que o número a ser impresso ocupará, no total, ``n`` espaços (incluindo a vírgula) e terá uma parte decimal de ``m`` dígitos de comprimento.
+Se, no programa acima, ``INT1`` valesse ``1234567``, a primeira linha de saída seria ``********1234567``: os campos ``I3`` e ``I5`` são estreitos demais e saem preenchidos com asteriscos.
 
-Ao imprimir cadeias de caracteres, escrevemos ``An`` indicando que ``n`` caracteres serão impressos. 
+E no caso da escrita de números reais? Isto pode ser feito ao substituir ``I`` no comando ``FORMAT`` por ``F``: a sintaxe padrão ``Fw.d`` indica que o número a ser impresso ocupará, no total, ``w`` espaços (incluindo o sinal e o ponto decimal) e terá ``d`` dígitos após o ponto decimal. Por exemplo, ``WRITE(*, '(F8.3)') 3.14159`` imprime ``   3.142`` (o valor é arredondado e alinhado à direita). Para notação científica, usa-se ``ES``: com ``ES12.4``, o número ``12345.678`` é impresso como ``  1.2346E+04``. Note que o formato também pode ser escrito diretamente no comando, entre apóstrofos, em vez de usar um ``FORMAT`` com rótulo, como já vimos em ``'(A)'``.
+
+Ao imprimir cadeias de caracteres, escrevemos ``An``, que reserva um campo de ``n`` caracteres (se a cadeia for maior, apenas os ``n`` primeiros caracteres aparecem; se for menor, ela é alinhada à direita); ``A``, sem número, usa o comprimento da própria cadeia. 
 
 # Vetores e matrizes
 
-As cadeias de caracteres vistas anteriormente são um caso particular do que conhecemos por <b>variáveis subscritas</b>, isto é, que possuem a capacidade de armazenar conjuntos de dados sob uma única etiqueta. É mais usual referir-se às variáveis escritas como <b>vetores</b> ou <i>arrays</i>, segundo a nomenclatura anglófona.
+Em muitos problemas, precisamos guardar conjuntos de dados sob uma única etiqueta: são as <b>variáveis subscritas</b>, cujos elementos são identificados por índices. É mais usual referir-se a elas como <b>vetores</b> (uma dimensão), <b>matrizes</b> (duas dimensões) ou, em geral, <i>arrays</i>, segundo a nomenclatura anglófona. Atenção: as cadeias de caracteres vistas anteriormente <i>não</i> são vetores de caracteres em Fortran (diferentemente de C): cada cadeia é um único valor com comprimento, e seus trechos são acessados por substrings.
 
-No nível físico do computador, o que estamos ordenando é que o sistema reserve uma certa quantidade especificada (alocação manual) ou não (alocação dinâmica) de espaços consecutivos na memória. Cada espaço será associado com um índice identificador, um número inteiro.
+No nível físico do computador, o que estamos ordenando é que o sistema reserve uma certa quantidade de espaços consecutivos na memória, cujo tamanho pode ser fixado na própria declaração (alocação <b>estática</b>) ou decidido durante a execução (alocação <b>dinâmica</b>, com o atributo ``ALLOCATABLE`` e o comando ``ALLOCATE``, como na seção anterior). Cada espaço será associado com um índice identificador, um número inteiro. Em matrizes, o Fortran armazena os elementos <i>por colunas</i> (o primeiro índice varia mais rápido), o oposto do C; isso importa para o desempenho ao percorrer matrizes grandes.
 
-Algo de se ter em mente é que todos os elementos de um vetor deverão ser do tipo declarado em sua inicialização, efetuada por meio do comando ``DIMENSION`` seguido, entre parênteses, do número de espaços na memória a serem reservados. Por exemplo, ``DIMENSION(10) :: ARRAY1`` reservará dez espaços na memória para a variável ``ARRAY1``.
+Algo de se ter em mente é que todos os elementos de um vetor deverão ser do mesmo tipo, definido em sua declaração, efetuada por meio do atributo ``DIMENSION`` seguido, entre parênteses, do número de espaços na memória a serem reservados. Por exemplo, ``REAL, DIMENSION(10) :: ARRAY1`` reservará dez espaços na memória para a variável real ``ARRAY1`` (``DIMENSION(10) :: ARRAY1`` sozinho não é uma declaração válida, pois falta o tipo). A forma equivalente ``REAL :: ARRAY1(10)`` também é aceita; no FORTRAN 77, escrevia-se ``REAL ARRAY1(10)``.
 
-Uma possibilidade curiosa é a capacidade de criar vetores com intervalos de índices customizados. Por exemplo, o comando ``REAL :: ARRAY(-1:5)`` cria um vetor de sete espaços e índices -1, 0, ..., 5. ``DIMENSION(7)``, por outro lado, cria um vetor de índices 0, ..., 6.
+Uma possibilidade curiosa é a capacidade de criar vetores com intervalos de índices customizados. Por exemplo, o comando ``REAL :: ARRAY(-1:5)`` cria um vetor de sete espaços e índices -1, 0, ..., 5. ``REAL, DIMENSION(7) :: V``, por outro lado, cria um vetor de índices 1, ..., 7: <b>por padrão, a numeração dos índices começa em 1</b> (e não em 0, como em C).
 
-Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices fora destes limites ou guardar mais dados que o vetor fornecido em ``DIMENSION`` não é permitido. Mais dimensões — até o momento estávamos discorrendo sobre vetores unidimensionais — são permitidas, desde que estas sejam especificadas na instrução de inicialização. Por exemplo, ``DIMENSION(10,5)`` inicializará uma matriz de dez linhas e cinco colunas. 
+```fortran
+PROGRAM INDICES
+
+IMPLICIT NONE
+
+REAL, DIMENSION(7) :: V       ! ÍNDICES 1, ..., 7
+REAL, DIMENSION(-1:5) :: W    ! ÍNDICES -1, 0, ..., 5
+REAL, DIMENSION(10, 5) :: M   ! 10 LINHAS E 5 COLUNAS
+
+PRINT *, LBOUND(V), UBOUND(V) ! resultado: 1 7
+PRINT *, LBOUND(W), UBOUND(W) ! resultado: -1 5
+PRINT *, SIZE(M), SHAPE(M)    ! resultado: 50 10 5
+
+END PROGRAM INDICES
+```
+
+``LBOUND`` e ``UBOUND`` retornam o menor e o maior índice, ``SIZE`` o número total de elementos e ``SHAPE`` as dimensões do vetor ou matriz.
+
+Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices fora destes limites ou guardar mais dados que o vetor comporta não é permitido pelo padrão. Na prática, porém, o compilador normalmente <i>não</i> avisa: o programa pode ler lixo ou sobrescrever outras variáveis sem qualquer mensagem de erro. Durante o desenvolvimento, compile com ``gfortran -Wall -fcheck=bounds`` para que os acessos fora dos limites sejam detectados na execução. Mais dimensões — até o momento estávamos discorrendo sobre vetores unidimensionais — são permitidas, desde que estas sejam especificadas na declaração (até sete no FORTRAN 77 e quinze desde o Fortran 2008). Por exemplo, ``REAL, DIMENSION(10,5) :: M`` declara uma matriz de dez linhas e cinco colunas. 
 
 # Laços DO
 
@@ -524,7 +564,7 @@ Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices
 
 # Referências
 
-1. SHILEY, John. Essentials of Fortran 77. 1984. <!-- VERIFICAR a grafia do nome do autor na folha de rosto do livro -->
+1. SHELLEY, John. <i>Essentials of Fortran 77</i>. Chichester: John Wiley, 1984.
 2. "ENIAC". <i>Penn Engineering — History & Heritage</i>. (<a href="https://www.engineering.upenn.edu/about/history-heritage/eniac/" target="_blank">Acesse aqui</a>)
 3. "Computer history: All about the ENIAC". <i>HP Tech Takes</i>. (<a href="https://www.hp.com/gb-en/tech-takes/desktops/explainer/computer-history-all-about-the-eniac.html" target="_blank">Acesse aqui</a>)
 4. "Charles Babbage". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/biography/Charles-Babbage" target="_blank">Acesse aqui</a>)
@@ -544,4 +584,4 @@ Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices
 [^2]: No FORTRAN 77, os nomes das variáveis só podiam ter no máximo seis caracteres (letras ou dígitos)!
 [^3]: Nas versões mais antigas do FORTRAN (formato fixo), escrever "C", "c" ou "*" na primeira coluna reservava a linha para comentários.
 [^4]: Em todos os casos os operadores aritméticos devem ser incluídos. Por exemplo, a escrita ``X = C(A+B)`` está errada em FORTRAN. Deve-se escrever ``X = C * (A+B)``. 
-[^5]: Desde o FORTRAN 90 é possível escrever ``==`` ao invés de ``.EQ.``. 
+[^5]: Desde o Fortran 90 é possível escrever os operadores relacionais com símbolos (``==``, ``/=``, ``>``, ``<``, ``>=`` e ``<=``) no lugar de ``.EQ.``, ``.NE.``, ``.GT.``, ``.LT.``, ``.GE.`` e ``.LE.``.
