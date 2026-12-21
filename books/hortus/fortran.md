@@ -427,11 +427,96 @@ END PROGRAM CONTADOR_PESSOAS
 
 Nota-se que qualquer indentação ou espaço no código é indiferente para o compilador: as utilizamos apenas por questões de legibilidade humana. Além disso, perceba que as condicionais podem ser aninhadas umas dentro das outras e integradas com a expressão ``GOTO`` naturalmente. 
 
-# Formatações em escrita e leitura
+# Caracteres
+
+Definimos uma <b>constante</b> (ou <b>cadeia</b>) de caracteres como qualquer combinação de caracteres entre aspas. Utilizamos essas sequências para representar textos, conforme os comandos ``WRITE`` dos programas-exemplo vistos anteriormente. 
+
+Para guardar caracteres na memória, definimos uma variável do tipo ``CHARACTER``. Nas primeiras versões do FORTRAN, era inconcebível tratar variáveis que armazenassem cadeias de caracteres de forma <b>dinâmica</b>, isto é, de forma que o computador alocasse a quantidade necessária de memória de acordo com o tamanho da cadeia ao invés de um tamanho fixo. Entretanto, desde o FORTRAN 90, ambas as possibilidades existem.
+
+Ilustramos ambas nos códigos a seguir, originalmente disponibilizados na documentação oficial do FORTRAN 90: 
+
+```fortran
+PROGRAM STRING
+! este programa ilustra a utilização de strings de tamanho fixo
+
+IMPLICIT NONE 
+
+CHARACTER(LEN=4) :: FIRST_NAME 
+CHARACTER(LEN=5) :: LAST_NAME 
+CHARACTER(10) :: FULL_NAME
+
+FIRST_NAME = 'JOHN' 
+LAST_NAME = 'SMITH' 
+
+FULL_NAME = FIRST_NAME//' '//LAST_NAME ! o símbolo '//' indica concatenação
+PRINT *, FULL_NAME
+
+END PROGRAM STRING
+```
+
+```fortran
+PROGRAM ALLOCATABLE_STRING 
+! este programa ilustra a utilização de strings de tamanho variável 
+IMPLICIT NONE
+
+CHARACTER(:), ALLOCATABLE :: FIRST_NAME 
+CHARACTER(:), ALLOCATABLE :: LAST_NAME 
+
+! alocação manual
+ALLOCATE(CHARACTER(4) :: FIRST_NAME)
+FIRST_NAME = 'JOHN'
+! alocação dinâmica
+LAST_NAME = 'SMITH'
+
+PRINT *, FIRST_NAME//' '//LAST_NAME 
+
+END PROGRAM ALLOCATABLE_STRING
+```
+
+Nota-se que as cadeias de caracteres estão sujeitas ao truncamento caso estas sejam armazenas em variáveis de tamanho insuficiente.
+
+# Formatação
+
+Podemos formatar a saída e a entrada de informação no computador através do comando ``FORMAT`` e seus diversos parâmetros. Por exemplo, ao escrever ``WRITE(*, 32) IVALUE`` e na linha 32 esscrever ``FORMAT(I3)``, a regra de formatação será aplicada à impressão da variável ``IVALUE``. 
+
+Neste exemplo, ``I3`` indica que o valor a ser impressso é um inteiro de, no máximo, três dígitos. Espaços podem ser levados em conta através do parâmetro ``nX``, com ``n`` sendo o número de espaços a serem impressos (p. ex. ``2X``, ``4X`` ou ``6X``).
+
+Para ilustrar essas duas formatações possíveis, considere o programa-exemplo a seguir: 
+
+```fortran
+PROGRAM FORMATANDO_NUMEROS
+
+INTEGER :: INT1
+
+INT1 = 1234567
+FORMAT(I3, I5, I7)
+FORMAT(I3, 5X, I5, 5X, I7)
+
+WRITE(*, 6) INT1, INT1, INT1 ! resultado: 123123451234567
+WRITE(*, 7) INT1, INT1, INT1 ! resultado: 123     12345     1234567
+
+END PROGRAM FORMATANDO_NUMEROS
+```
+
+E no caso da escrita de números reais? Isto pode ser feito ao substituir ``I`` no comando ``FORMAT`` por ``F``: a sintaxe padrão ``Fm.n`` indica que o número a ser impresso ocupará, no total, ``n`` espaços (incluindo a vírgula) e terá uma parte decimal de ``m`` dígitos de comprimento.
+
+Ao imprimir cadeias de caracteres, escrevemos ``An`` indicando que ``n`` caracteres serão impressos. 
 
 # Vetores e matrizes
 
+As cadeias de caracteres vistas anteriormente são um caso particular do que conhecemos por <b>variáveis subscritas</b>, isto é, que possuem a capacidade de armazenar conjuntos de dados sob uma única etiqueta. É mais usual referir-se às variáveis escritas como <b>vetores</b> ou <i>arrays</i>, segundo a nomenclatura anglófona.
+
+No nível físico do computador, o que estamos ordenando é que o sistema reserve uma certa quantidade especificada (alocação manual) ou não (alocação dinâmica) de espaços consecutivos na memória. Cada espaço será associado com um índice identificador, um número inteiro.
+
+Algo de se ter em mente é que todos os elementos de um vetor deverão ser do tipo declarado em sua inicialização, efetuada por meio do comando ``DIMENSION`` seguido, entre parênteses, do número de espaços na memória a serem reservados. Por exemplo, ``DIMENSION(10) :: ARRAY1`` reservará dez espaços na memória para a variável ``ARRAY1``.
+
+Uma possibilidade curiosa é a capacidade de criar vetores com intervalos de índices customizados. Por exemplo, o comando ``REAL :: ARRAY(-1:5)`` cria um vetor de sete espaços e índices -1, 0, ..., 5. ``DIMENSION(7)``, por outro lado, cria um vetor de índices 0, ..., 6.
+
+Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices fora destes limites ou guardar mais dados que o vetor fornecido em ``DIMENSION`` não é permitido. Mais dimensões — até o momento estávamos discorrendo sobre vetores unidimensionais — são permitidas, desde que estas sejam especificadas na instrução de inicialização. Por exemplo, ``DIMENSION(10,5)`` inicializará uma matriz de dez linhas e cinco colunas. 
+
 # Laços DO
+
+
 
 # Subrotinas
 
@@ -451,8 +536,9 @@ Nota-se que qualquer indentação ou espaço no código é indiferente para o co
 10. "IEEE Annals of the History of Computing (DOI: 10.1109/MAHC.2020.3038431)". <i>IEEE Computer Society</i>. (<a href="https://doi.ieeecomputersociety.org/10.1109/MAHC.2020.3038431" target="_blank">Acesse aqui</a>)
 11. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
 12. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
-13. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html">Acesse aqui</a>)
+13. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html" target="_blank">Acesse aqui</a>)
 14. "FORTRAN 90+: FILE INPUT AND OUTPUT". <i>Georgia Institute of Technology</i>. (<a href="https://aeresources.gatech.edu/Fortran/Webpage/File_IO/Theory/File_IO.php" target="_blank">Acesse aqui</a>)
+15. "Arrays and Strings". <i>Fortran Community</i>. (<a href="https://fortran-lang.org/learn/quickstart/arrays_strings/" target="_blank">Acesse aqui</a>)
 
 [^1]: No Fortran 90, versão utilizada aqui (a mais recente é o Fortran 2023), é válido utilizar o <i>underscore</i>, "_", além de outros caracteres como as aspas duplas (") e o ponto e vírgula (;).
 [^2]: No FORTRAN 77, os nomes das variáveis só podiam ter no máximo seis caracteres (letras ou dígitos)!
