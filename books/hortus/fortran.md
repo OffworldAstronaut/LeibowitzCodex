@@ -300,6 +300,45 @@ END PROGRAM TERMINAL_IO
 
 # Aritmética 
 
+Essa seção será dedicada a todos os possíveis tratamentos aritméticos que poderemos conduzir em FORTRAN, afinal, apenas ler e escrever valores não nos levará muito longe. O programa a seguir ilustra a adição entre dois números, $A$ e $B$.
+
+```fortran
+PROGRAM ADD 
+! LER DOIS VALORES REAIS, SOMA-LOS E IMPRIMIR O RESULTADO 
+
+READ (*, *) A, B 
+X = A + B 
+WRITE (*, *) A, ' + ', B, ' = ', X
+
+END PROGRAM ADD
+```
+
+Em razão de sua natureza científica, FORTRAN possui uma representação matemática muito próxima da álgebra usual, como é possível ver no código acima. As operações restantes de subtração, multiplicação, divisão e exponencial poderiam ser feitas, respectivamente, com os escritos ``X = A - B``, ``X = A * B``, ``X = A / B`` e ``X = A ** B``.
+
+É importante mencionar que o sinal ``=`` não significa "igual a", mas sim "recebe": estamos guardando um valor numa determinada região da memória do computador que é identificada com a variável utilizada. Assim, não é valido escrever ``A + B = X``, por exemplo. Por fim, todas as operações irão seguir a ordem de prioridade usual da aritmética: parênteses, exponenciação, multiplicação (ou divisão) e finalmente soma (ou subtração).[^4]
+
+Um cuidado especial deve ser tomado ao misturar valores inteiros e reais em operações. Tentar guardar um valor inteiro numa variável decimal não acarreta problemas, mas o contrário provoca o fenômeno do <b>truncamento</b>: todos os valores após a vírgula são descartados, retando apenas a parte inteira. Além disso, a divisão entre dois números inteiro retorna um número inteiro, sem a parte decimal. 
+
+FORTRAN também possui uma série de funções matemáticas intrínsecas que podem ser utilizadas normalmente. São elas: 
+
+| Função matemática                       | FORTRAN |
+|-----------------------------------------|---------|
+| $\|x\|$                                 | ABS(x)  |
+| $\sqrt{x}$                              | SQRT(x) |
+| $\sin{x}$                               | SIN     |
+| $\cos{x}$                               | COS     |
+| $\tan{x}$                               | TAN     |
+| $\arcsin{x}$                            | ASIN    |
+| $\arccos{x}$                            | ACOS    |
+| $\arctan{x}$                            | ATAN    |
+| $\log_{10}(x)$                          | ALOG10  |
+| $e^{x}$                                 | EXP     |
+| $\ln{x}$                                | ALOG    |
+| Converter real para inteiro             | IFIX    |
+| Converter inteiro para real             | FLOAT   |
+| Retornar resto da divisão inteira (mod) | MOD     |
+
+
 # Repetições e decisões 
 
 # Formatações em escrita e leitura
@@ -332,3 +371,4 @@ END PROGRAM TERMINAL_IO
 [^1]: No Fortran 90, versão utilizada aqui (a mais recente é o Fortran 2023), é válido utilizar o <i>underscore</i>, "_", além de outros caracteres como as aspas duplas (") e o ponto e vírgula (;).
 [^2]: No FORTRAN 77, os nomes das variáveis só podiam ter no máximo seis caracteres (letras ou dígitos)!
 [^3]: Nas versões mais antigas do FORTRAN (formato fixo), escrever "C", "c" ou "*" na primeira coluna reservava a linha para comentários.
+[^4]: Em todos os casos os operadores aritméticos devem ser incluídos. Por exemplo, a escrita ``X = C(A+B)`` está errada em FORTRAN. Deve-se escrever ``X = C * (A+B)``. 
