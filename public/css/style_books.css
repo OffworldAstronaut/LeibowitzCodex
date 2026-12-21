@@ -17,6 +17,9 @@
     --code-number: light-dark(#756955, #a39a89);
     --code-gutter: light-dark(#d0c8b8, #50483b);
     --code-font: "IBM Plex Mono", "Courier New", monospace;
+    --table-rule: light-dark(#a48b61, #82704d);
+    --table-header: light-dark(#e6dece, #26231e);
+    --table-stripe: light-dark(#ede7d9, #1c1b19);
     --selection-hl: light-dark(#7a4f1e53, rgba(245, 222, 179, 0.292));
 }
 
@@ -161,6 +164,99 @@ table {
 th,
 td {
     padding: 12px;
+}
+
+/* Tabelas científicas — cabeçalho em pergaminho e filete duplo.
+   Restringe o estilo às tabelas de conteúdo (não aos callouts). */
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) {
+    box-sizing: border-box;
+    width: 95%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 1.75em auto;
+    padding: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 0;
+    border-top: 4px double var(--table-rule);
+    border-bottom: 1px solid var(--table-rule);
+    border-radius: 0;
+    box-shadow: none;
+    background-color: var(--bg);
+    font-family: "Libertinus Math", Georgia, serif;
+    font-size: 0.96em;
+    line-height: 1.5;
+    text-align: left;
+    overflow-x: visible;
+}
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td) {
+    padding: 0.68em 1em;
+    border: 0;
+    text-align: start;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+/* Mantém os alinhamentos explícitos da sintaxe Markdown. */
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td)[align="left"] {
+    text-align: left;
+}
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td)[align="center"] {
+    text-align: center;
+}
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td)[align="right"] {
+    text-align: right;
+}
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) > thead th {
+    background-color: var(--table-header);
+    color: var(--link);
+    font-weight: bold;
+    border-bottom: 1px solid var(--table-rule);
+}
+
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) > tbody > tr:nth-child(even) {
+    background-color: var(--table-stripe);
+}
+
+/* Legendas opcionais de tabelas HTML. */
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) > caption {
+    caption-side: top;
+    padding-bottom: 0.55em;
+    font-family: "Libertinus Math", Georgia, serif;
+    font-size: 0.9em;
+    font-style: italic;
+    color: var(--link);
+    text-align: center;
+}
+
+/* Código inline em tabelas; expressões matemáticas mantêm sua fonte. */
+.book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td) code:not(pre code) {
+    font-family: var(--code-font);
+    font-size: 0.86em;
+    font-variant-numeric: tabular-nums;
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+/* Tabelas largas podem rolar horizontalmente em telas estreitas. */
+@media (max-width: 600px) {
+    .book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        font-size: 0.9em;
+    }
+
+    .book-content table:not(.callout-box-table):not(aside table):not(.callout-box-table table) :is(th, td) {
+        padding: 0.55em 0.75em;
+        overflow-wrap: normal;
+    }
 }
 
 blockquote {
@@ -510,6 +606,8 @@ sup a {
     }
 }
 
+/* Listagens científicas de código — Leibowitz Codex */
+
 .book-content .codex-code-listing {
     margin: 1.75em 0;
     min-width: 0;
@@ -572,6 +670,7 @@ sup a {
     text-align: left;
 }
 
+/* A coluna de números é criada pelo script de listagens. */
 .book-content pre.codex-numbered {
     display: flex;
     align-items: flex-start;

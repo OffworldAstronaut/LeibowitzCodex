@@ -338,8 +338,94 @@ FORTRAN também possui uma série de funções matemáticas intrínsecas que pod
 | Converter inteiro para real             | FLOAT   |
 | Retornar resto da divisão inteira (mod) | MOD     |
 
-
 # Repetições e decisões 
+
+Por padrão, a unidade de controle enviará nossas instruções para as demais unidaes de forma sequencial. Entretanto, nos algoritmos, frequentemente desejamos quebrar esse fluxo natural por meio de duas formas: condicionais e estruturas de repetição. Esta seção será dedicada a todos os comandos que tornam isto possível. 
+
+É interessante iniciarmos nossa discussão com o ``GOTO``. O comando ``GOTO`` ordena ao computador que continue a execução do programa a partir de uma linha especificada. Por exemplo, escrever ``GOTO 150`` forçará as instruções a serem executadas de forma sequencial a partir da linha 150. Este é um exemplo de uma instrução de <b>bifurcação direta</b> (ou não-condicional) do programa. Caso não seja efetuada com atenção, pode gerar erros de lógica e inconsistências no interior do algoritmo.
+
+Por outro lado, as estruturas condicionais, como bem esperado, bifurcam o programa com base numa condição lógica. No FORTRAN temos as estruturas ``IF-THEN-ELSE`` (se-então-senão) e ``IF-THEN-ELSEIF`` (se-então-senão-se) que avaliam expressões lógicas e executam as linhas de código em seu interior se estas foram verdadeiras.
+
+A sintaxe básica de um bloco condicional é ``IF(expressão_lógica) THEN``. As expressões lógicas podem ser construídas a partir da combinação de qualquer expressão aritmética (números, variáveis, ...) com operadores relacionais e, para formar expressões maiores, operadores lógicos.[^5]
+
+Dessa forma, os operadores relacionais e lógicos disponíveis são:
+
+| Operador                | Símbolo |  FORTRAN  |
+|-------------------------|---------|-----------|
+| Igualdade               | $=$     |  `.EQ.`   |
+| Não-igualdade           | $\neq$  |  `.NE.`   |
+| Maior que               | $\gt$   |  `.GT.`   |
+| Menor que               | $\lt$   |  `.LT.`   |
+| Maior ou igual a        | $\ge$   |  `.GE.`   |
+| Menor ou igual a        | $\le$   |  `.LE.`   |
+| Negação lógica          | $\lnot$ |  `.NOT.`  |
+| Conjunção lógica        | $\land$ |  `.AND.`  |
+| Disjunção lógica        | $\lor$  |  `.OR.`   |
+| Equivalência            | $\iff$  |  `.EQV.`  |
+| Negação da equivalência | -       |  `.NEQV.` |
+
+Nota-se que estes operadores nesta tabela estão organizados em ordem decrescente de prioridade, com estes possuindo prioridade menor do que os operadores aritméticos discutidos na seção anterior.
+
+Abaixo temos dois exemplos de códigos que utilizam estruturas de repetição e decisão: a versão em FORTRAN do algoritmo de conversão de temperatura (previamente esboçado em pseudocódigo) e um contador de pessoas pelo seu sexo.
+
+```fortran
+PROGRAM CONTADOR_TEMPERATURA
+
+IMPLICIT NONE
+
+INTEGER :: TEMP 
+INTEGER :: ITYPE
+REAL :: C
+REAL :: F 
+
+READ (*, *) ITYPE, TEMP
+
+IF (ITYPE .EQ. 1) THEN 
+    C = (5.0/9.0) * (TEMP-32) 
+    WRITE (*, *) 'CELCIUS = ', C 
+ELSE
+    F = (9.0/5.0) * TEMP + 32 
+    WRITE (*, *) 'FAHRENHEIT = ', F
+ENDIF 
+
+GOTO 10
+```
+
+```fortran
+PROGRAM CONTADOR_PESSOAS
+
+IMPLICIT NONE
+
+INTEGER :: ISEX, NMENINOS = 0, NMENINAS = 0
+INTEGER :: U_IN, U_OUT
+
+OPEN(UNIT=U_IN, FILE='INPUT', STATUS='OLD', ACTION='READ')
+OPEN(UNIT=U_OUT, FILE='OUTPUT', STATUS='REPLACE', ACTION='WRITE')
+
+READ(U_IN, *) ISEX 
+
+IF (ISEX .EQ. 9) THEN
+    WRITE (U_OUT, *) 'NUMERO DE MENINOS = ', NMENINOS 
+    WRITE (U_OUT, *) 'NUMERO DE MENINAS = ', NMENINAS
+
+    CLOSE(U_IN)
+    CLOSE(U_OUT)
+
+    STOP
+ELSE IF (ISEX .EQ. 1) THEN
+    NMENINOS = NMENINOS + 1 
+ELSE IF (ISEX .EQ. 2) THEN 
+    NMENINAS = NMENINAS + 1 
+ELSE
+    WRITE(U_OUT, *) 'CODIGO INVALIDO'
+ENDIF
+
+GOTO 11
+
+END PROGRAM CONTADOR_PESSOAS
+```
+
+Nota-se que qualquer indentação ou espaço no código é indiferente para o compilador: as utilizamos apenas por questões de legibilidade humana. Além disso, perceba que as condicionais podem ser aninhadas umas dentro das outras e integradas com a expressão ``GOTO`` naturalmente. 
 
 # Formatações em escrita e leitura
 
@@ -372,3 +458,4 @@ FORTRAN também possui uma série de funções matemáticas intrínsecas que pod
 [^2]: No FORTRAN 77, os nomes das variáveis só podiam ter no máximo seis caracteres (letras ou dígitos)!
 [^3]: Nas versões mais antigas do FORTRAN (formato fixo), escrever "C", "c" ou "*" na primeira coluna reservava a linha para comentários.
 [^4]: Em todos os casos os operadores aritméticos devem ser incluídos. Por exemplo, a escrita ``X = C(A+B)`` está errada em FORTRAN. Deve-se escrever ``X = C * (A+B)``. 
+[^5]: Desde o FORTRAN 90 é possível escrever ``==`` ao invés de ``.EQ.``. 
