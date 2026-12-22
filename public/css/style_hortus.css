@@ -72,6 +72,21 @@ body.dark::after {
               inset 0 0 10px rgba(61, 43, 31, 0.1);
 }
 
+.header-icon { 
+    margin: auto;
+}
+
+.header-emblem {
+  width: clamp(80px, 12vw, 135px);
+  height: auto;
+  flex-shrink: 0;
+  filter: sepia(0.4) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+}
+
+.dark-mode .header-emblem {
+  filter: sepia(0.45) brightness(0.88) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+}
+
 .header h1 {
     margin: 0;
     font-size: clamp(2rem, 4vw, 3rem);

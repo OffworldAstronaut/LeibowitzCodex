@@ -98,6 +98,17 @@ header {
     margin: auto;
 }
 
+.header-emblem {
+  width: clamp(80px, 12vw, 135px);
+  height: auto;
+  flex-shrink: 0;
+  filter: sepia(0.4) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+}
+
+.dark-mode .header-emblem {
+  filter: sepia(0.45) brightness(0.88) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+}
+
 /*título da página*/
 h1 {
     font-family: "Libertinus Math", "Georgia", sans-serif;
