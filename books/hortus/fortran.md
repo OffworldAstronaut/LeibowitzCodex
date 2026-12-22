@@ -72,7 +72,7 @@ Embora fosse originalmente projetado para automatizar o cálculo de tabelas de a
 
 <i>Técnicos operando o ENIAC. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Classic_shot_of_the_ENIAC.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
-O ENIAC é frequentemente utilizado como exemplo da miniaturização da tecnologia provocada pelo emprego de tecnologias como o transistor e os circuitos integrados: ocupava cerca de 167 m² (1.800 pés quadrados) de uma sala dedicada da Universidade da Pensilvânia, onde foi construído. A máquina pesava cerca de 27 toneladas, consumia 150 kW de potência elétrica e era formada por cerca de 17.500 tubos a vácuo, 70.000 resistores e 10.000 capacitores. <!-- VERIFICAR estes números nas referências 2 e 3 --> Como aniversário de 50 anos de sua construção, a Universidade reconstruiu o computador num circuito integrado do tamanho de uma moeda de um centavo de dólar.
+O ENIAC é frequentemente utilizado como exemplo da miniaturização da tecnologia provocada pelo emprego de tecnologias como o transistor e os circuitos integrados: ocupava cerca de 167 m² (1.800 pés quadrados) de uma sala dedicada da Universidade da Pensilvânia, onde foi construído. A máquina pesava cerca de 27 toneladas, consumia 150 kW de potência elétrica e era formada por cerca de 17.500 tubos a vácuo, 70.000 resistores e 10.000 capacitores. <!-- VERIFICAR estes números nas referências 3 e 4 --> Como aniversário de 50 anos de sua construção, a Universidade reconstruiu o computador num circuito integrado do tamanho de uma moeda de um centavo de dólar.
 
 Desde o ENIAC, muitas transformações ocorreram para que chegássemos ao estado atual da computação: novos algoritmos foram desenvolvidos para as mais variadas funções, supercomputadores foram desenhados e construídos nos mais diversos países, a popularização do computador pessoal (e portátil) aconteceu, a criação da Internet e muitos outros fenômenos. 
 
@@ -104,7 +104,9 @@ Perceba que para enviar instruções para um computador precisamos escrever <b>p
 
 Para escrever programas para um computador precisamos utilizar as chamadas <b>linguagens de programação</b>. A utilidade destas linguagens reside em adicionar uma certa camada de abstração entre o computador — que "compreende" apenas binário, como discutido anteriormente — e a mente humana: os primeiros programadores tiveram que aprender binário. 
 
-A linguagem presente nesse documento foi a primeira linguagem de alto nível amplamente utilizada no mundo. FORTRAN (<i>FORmula TRANslator</i>, "tradutor de fórmulas") foi desenvolvida na IBM por uma equipe liderada por John Backus, com manual publicado em 1956 e primeiro compilador entregue em 1957. 
+A linguagem presente nesse documento foi a primeira linguagem de alto nível amplamente utilizada no mundo. FORTRAN (<i>FORmula TRANslator</i>, "tradutor de fórmulas") foi desenvolvida na IBM por uma equipe liderada por John Backus, com manual publicado em 1956 e primeiro compilador entregue em 1957.
+
+Antes de prosseguir, vale uma observação sobre a grafia do nome da linguagem. Por ser a contração de <i>FORmula TRANslator</i>, o nome foi escrito em letras maiúsculas durante décadas — hábito reforçado pelo fato de que os cartões perfurados e muitos dos computadores da época sequer dispunham de letras minúsculas. Com a revisão de 1990, entretanto, o próprio documento da norma passou a escrever "Fortran", grafia que se manteve nas versões seguintes (Fortran 95, 2003, 2008, 2018 e 2023) e que é a adotada atualmente pela comunidade. Nestas notas, seguimos a convenção usual: escrevemos "FORTRAN" para nos referirmos às versões anteriores a 1990 (como o FORTRAN 66 e o FORTRAN 77) e "Fortran" para a linguagem em geral e para as versões de 1990 em diante. Trata-se de uma diferença puramente de convenção: como veremos, o compilador não distingue letras maiúsculas de minúsculas no código-fonte. 
 
 Diferenciamos linguagens de alto ou baixo nível a partir do nível de abstração que esta emprega: quanto mais alto, mais próximo da linguagem humana; quanto mais baixo, mais próximos da <b>linguagem de máquina</b>, o binário. Abaixo das linguagens de alto nível estão as <i>linguagens assembly</i>, que usam mnemônicos para as instruções do processador e dão controle direto sobre registradores e memória; o nível mais baixo de todos é a própria linguagem de máquina. 
 
@@ -145,15 +147,17 @@ FIM SE
 PARAR EXECUÇÃO
 ```
 
-# Seu primeiro contato com FORTRAN
+# Seu primeiro contato com Fortran
 
 Previamente comentamos sobre a diferença da linguagem humana para a chamada <b>linguagem de máquina</b>, o binário. Esta tradução é feita por programas especiais chamados <b>compiladores</b>, que recebem o código-fonte, escrito por um humano, e produzem seu equivalente em binário para execução. 
 
-Nota-se que algumas linguagens modernas, como o Python, são <b>interpretadas</b> ao invés de compiladas: o programa <b>interpretador</b> lê o código-fonte durante a execução e o traduz — instrução a instrução, ou por meio de uma representação intermediária chamada <i>bytecode</i> — em operações executadas pela máquina. Embora isso permita uma grande versatilidade, a perda de performance frente às linguagens compiladas como C ou FORTRAN torna algumas aplicações inviáveis para o uso desse gênero de linguagens (bibliotecas como o NumPy contornam parte do problema ao executar código compilado por baixo dos panos). 
+Nota-se que algumas linguagens modernas, como o Python, são <b>interpretadas</b> ao invés de compiladas: o programa <b>interpretador</b> lê o código-fonte durante a execução e o traduz — instrução a instrução, ou por meio de uma representação intermediária chamada <i>bytecode</i> — em operações executadas pela máquina. Embora isso permita uma grande versatilidade, a perda de performance frente às linguagens compiladas como C ou Fortran torna algumas aplicações inviáveis para o uso desse gênero de linguagens (bibliotecas como o NumPy contornam parte do problema ao executar código compilado por baixo dos panos). 
 
-Assim como todo sistema de escrita tem seu conjunto de símbolos, o FORTRAN também o possui. No FORTRAN 77, o conjunto de caracteres é formado pelas letras do alfabeto, pelos dígitos decimais e pelos caracteres especiais espaço, =, +, -, *, /, (, ), vírgula, ., $, ' e :. Os cinco operadores aritméticos são +, -, *, / e ** (exponenciação, formada por dois asteriscos).[^1]
+Assim como todo sistema de escrita tem seu conjunto de símbolos, o Fortran também o possui. No FORTRAN 77, o conjunto de caracteres é formado pelas letras do alfabeto, pelos dígitos decimais e pelos caracteres especiais espaço, =, +, -, *, /, (, ), vírgula, ., $, ' e :. Os cinco operadores aritméticos são +, -, *, / e ** (exponenciação, formada por dois asteriscos).[^1]
 
 Dois elementos são fundamentais para a linguagem: <b>constantes</b> e <b>variáveis</b>. Ambos os construtos servem como representações de locais na memória do computador em que dados poderão ser guardados. As constantes, como seu nome indica, não podem sofrer mudança nos dados armazenados ao longo da execução do programa. Estes espaços invariantes na memória podem tanto guardar texto como valores numéricos, sejam eles inteiros ou não. As constantes podem ser <i>literais</i> (como ``3.14`` ou ``'texto'``, escritas diretamente no código) ou <i>nomeadas</i>, declaradas com o atributo ``PARAMETER`` (por exemplo, ``REAL, PARAMETER :: PI = 3.14159``). Os valores inteiros (``INTEGER``) podem ser positivos ou negativos (em Fortran, todo inteiro tem sinal), com os valores reais (``REAL``) sendo também chamados <b>de ponto flutuante</b>. Além desses, existem os tipos ``DOUBLE PRECISION`` (real de precisão dupla, essencial em cálculos científicos), ``COMPLEX``, ``LOGICAL`` e ``CHARACTER``. 
+
+A diferença do ``REAL`` para o ``DOUBLE PRECISION`` é a quantidade de memória alocada e, em consequência, a precisão: tipicamente, 4 bytes (cerca de 7 dígitos decimais) para o primeiro e 8 bytes (cerca de 15 dígitos) para o segundo. Em termos de uso, os dois tipos são idênticos, mas os resultados numéricos não são: o acúmulo de milhões de somas em precisão simples, por exemplo, pode comprometer o resultado de uma simulação. Nota-se que até mesmo uma constante como ``3.14159`` é do tipo ``REAL``; para uma constante em precisão dupla, escrevemos ``3.14159D0``. O tipo ``COMPLEX`` representa números complexos e é declarado como uma dupla de números reais (p. ex. ``COMPLEX :: X = (2.0, 3.0)`` indica o número $2 + 3i$). Por fim, o tipo ``LOGICAL`` armazena os valores lógicos ``.TRUE.`` e ``.FALSE.``, sendo útil em algumas situações para a construção de bandeiras (<i>flags</i>). O tipo ``CHARACTER`` é utilizado para o tratamento de texto, que será visto mais adiante. 
 
 As variáveis funcionam exatamente como as constantes, exceto que seu valor pode ser alterado durante a execução do programa. 
 
@@ -163,7 +167,7 @@ Ao confeccionar os nomes de nossas variáveis, é importante levar em conta que 
 
 Caso a variável inicie com as letras I, J, K, L, M ou N, esta será declarada imediatamente como um inteiro (``INTEGER``). Por outro lado, qualquer outra letra implicará no compilador interpretando a variável como real (``REAL``). Esse comportamento pode ser evitado pela instrução ``IMPLICIT NONE``, que deve ser usada em todo programa: com ela, toda variável precisa ser declarada explicitamente, e o compilador aponta erros de digitação nos nomes. 
 
-Vale notar que ao escrevermos um código em FORTRAN, o compilador não irá diferenciar as letras minúsculas das maiúsculas: ainda assim, é recomendado manter um padrão uniforme de letras minúsculas ou MAIÚSCULAS para evitar confusão. 
+Vale notar que ao escrevermos um código em Fortran, o compilador não irá diferenciar as letras minúsculas das maiúsculas: ainda assim, é recomendado manter um padrão uniforme de letras minúsculas ou MAIÚSCULAS para evitar confusão. 
 
 É uma boa prática a <i>documentação</i> de um código, especialmente em algoritmos mais longos ou complexos. Podemos reservar linhas para documentação (que serão ignoradas pelo compilador) ao iniciá-las com um ponto de exclamação (!). Em formato livre, o ponto de exclamação pode também ser colocado no meio de uma linha, após um comando: tudo o que o segue é ignorado.[^3] 
 
@@ -300,7 +304,7 @@ END PROGRAM TERMINAL_IO
 
 # Aritmética 
 
-Essa seção será dedicada a todos os possíveis tratamentos aritméticos que poderemos conduzir em FORTRAN, afinal, apenas ler e escrever valores não nos levará muito longe. O programa a seguir ilustra a adição entre dois números, $A$ e $B$.
+Essa seção será dedicada a todos os possíveis tratamentos aritméticos que poderemos conduzir em Fortran, afinal, apenas ler e escrever valores não nos levará muito longe. O programa a seguir ilustra a adição entre dois números, $A$ e $B$.
 
 ```fortran
 PROGRAM ADD
@@ -318,15 +322,15 @@ WRITE (*, *) A, ' + ', B, ' = ', X
 END PROGRAM ADD
 ```
 
-Em razão de sua natureza científica, FORTRAN possui uma representação matemática muito próxima da álgebra usual, como é possível ver no código acima. As operações restantes de subtração, multiplicação, divisão e exponenciação poderiam ser feitas, respectivamente, com os escritos ``X = A - B``, ``X = A * B``, ``X = A / B`` e ``X = A ** B``.
+Em razão de sua natureza científica, Fortran possui uma representação matemática muito próxima da álgebra usual, como é possível ver no código acima. As operações restantes de subtração, multiplicação, divisão e exponenciação poderiam ser feitas, respectivamente, com os escritos ``X = A - B``, ``X = A * B``, ``X = A / B`` e ``X = A ** B``.
 
 É importante mencionar que o sinal ``=`` não significa "igual a", mas sim "recebe": estamos guardando um valor numa determinada região da memória do computador que é identificada com a variável utilizada. Assim, não é válido escrever ``A + B = X``, por exemplo. Por fim, todas as operações irão seguir a ordem de prioridade usual da aritmética: parênteses, exponenciação, multiplicação (ou divisão) e finalmente soma (ou subtração). Operações de mesma prioridade são executadas da esquerda para a direita, exceto a exponenciação, que é feita da direita para a esquerda: ``2**3**2`` vale ``2**9``, isto é, 512. Além disso, ``-A**2`` equivale a ``-(A**2)``.[^4]
 
 Um cuidado especial deve ser tomado ao misturar valores inteiros e reais em operações. Tentar guardar um valor inteiro numa variável real não acarreta problemas, mas o contrário provoca o fenômeno do <b>truncamento</b>: todos os dígitos após o ponto decimal são descartados, restando apenas a parte inteira (sem arredondamento: ``3.99`` vira ``3`` e ``-3.99`` vira ``-3``). Além disso, a divisão entre dois números inteiros retorna um número inteiro, sem a parte decimal: ``7/2`` vale ``3`` e ``1/2`` vale ``0``. Numa expressão que mistura os dois tipos, o inteiro é convertido para real antes da operação; por isso ``5.0/9.0`` vale aproximadamente ``0.5556``, mas ``5/9`` vale ``0``. 
 
-FORTRAN também possui uma série de funções matemáticas intrínsecas que podem ser utilizadas normalmente. As funções trigonométricas trabalham com ângulos em <b>radianos</b>. São elas: 
+Fortran também possui uma série de funções matemáticas intrínsecas que podem ser utilizadas normalmente. As funções trigonométricas trabalham com ângulos em <b>radianos</b>. São elas: 
 
-| Função matemática                       | FORTRAN     |
+| Função matemática                       | Fortran     |
 |-----------------------------------------|-------------|
 | $\lvert x\rvert$                        | ABS(x)      |
 | $\sqrt{x}$                              | SQRT(x)     |
@@ -353,13 +357,13 @@ Por padrão, a unidade de controle enviará nossas instruções para as demais u
 
 É interessante iniciarmos nossa discussão com o ``GOTO``. O comando ``GOTO`` ordena ao computador que continue a execução do programa a partir de um comando identificado por um <b>rótulo</b> (<i>label</i>): um número inteiro de até cinco dígitos escrito no início do comando. Por exemplo, escrever ``GOTO 150`` forçará as instruções a serem executadas de forma sequencial a partir do comando de rótulo 150, como em ``150 CONTINUE`` (o rótulo é apenas um identificador, não o número da linha no arquivo). Este é um exemplo de uma instrução de <b>bifurcação direta</b> (ou não-condicional) do programa. Caso não seja efetuada com atenção, pode gerar erros de lógica e inconsistências no interior do algoritmo. Em programas modernos, o ``GOTO`` é quase sempre substituído pelos laços ``DO``, que veremos adiante.
 
-Por outro lado, as estruturas condicionais, como bem esperado, bifurcam o programa com base numa condição lógica. No FORTRAN temos as estruturas ``IF-THEN-ELSE`` (se-então-senão) e ``IF-THEN-ELSEIF`` (se-então-senão-se) que avaliam expressões lógicas e executam as linhas de código em seu interior se estas forem verdadeiras.
+Por outro lado, as estruturas condicionais, como bem esperado, bifurcam o programa com base numa condição lógica. No Fortran temos as estruturas ``IF-THEN-ELSE`` (se-então-senão) e ``IF-THEN-ELSEIF`` (se-então-senão-se) que avaliam expressões lógicas e executam as linhas de código em seu interior se estas forem verdadeiras.
 
 A sintaxe básica de um bloco condicional é ``IF(expressão_lógica) THEN``, e o bloco termina com ``END IF`` (ou ``ENDIF``). As expressões lógicas podem ser construídas a partir da combinação de qualquer expressão aritmética (números, variáveis, ...) com operadores relacionais e, para formar expressões maiores, operadores lógicos.[^5]
 
 Dessa forma, os operadores relacionais e lógicos disponíveis são:
 
-| Operador                | Símbolo |  FORTRAN  |
+| Operador                | Símbolo |  Fortran  |
 |-------------------------|---------|-----------|
 | Igualdade               | $=$     |  `.EQ.`   |
 | Não-igualdade           | $\neq$  |  `.NE.`   |
@@ -375,7 +379,7 @@ Dessa forma, os operadores relacionais e lógicos disponíveis são:
 
 Nota-se que estes operadores estão organizados em ordem decrescente de prioridade, com todos eles possuindo prioridade menor do que os operadores aritméticos discutidos na seção anterior. Os seis operadores relacionais possuem a mesma prioridade entre si, assim como ``.EQV.`` e ``.NEQV.``; entre os operadores lógicos, a ordem é ``.NOT.``, ``.AND.``, ``.OR.`` e, por último, ``.EQV.``/``.NEQV.``.
 
-Abaixo temos dois exemplos de códigos que utilizam estruturas de repetição e decisão: a versão em FORTRAN do algoritmo de conversão de temperatura (previamente esboçado em pseudocódigo) e um contador de pessoas pelo seu sexo.
+Abaixo temos dois exemplos de códigos que utilizam estruturas de repetição e decisão: a versão em Fortran do algoritmo de conversão de temperatura (previamente esboçado em pseudocódigo) e um contador de pessoas pelo seu sexo.
 
 ```fortran
 PROGRAM CONVERSOR_TEMPERATURA
@@ -450,7 +454,7 @@ Definimos uma <b>constante</b> (ou <b>cadeia</b>) de caracteres como qualquer co
 
 Para guardar caracteres na memória, definimos uma variável do tipo ``CHARACTER``, cujo comprimento é dado por ``LEN``: ``CHARACTER(LEN=10) :: NOME`` (no FORTRAN 77, escrevia-se ``CHARACTER*10 NOME``). Em Fortran, uma cadeia é um único valor (escalar) de comprimento fixo, e não um vetor de caracteres: trechos dela são acessados por <i>substrings</i>, como ``NOME(1:3)``. Nas primeiras versões do FORTRAN, era inconcebível tratar variáveis que armazenassem cadeias de caracteres de forma <b>dinâmica</b>, isto é, de forma que o computador alocasse a quantidade necessária de memória de acordo com o tamanho da cadeia ao invés de um tamanho fixo. Entretanto, desde o Fortran 2003, ambas as possibilidades existem.
 
-Ilustramos ambas nos códigos a seguir, adaptados do tutorial da comunidade Fortran (referência 15). O segundo exemplo utiliza recursos do Fortran 2003 e, por isso, não é aceito se o compilador for forçado a um padrão mais antigo (por exemplo, com ``-std=f95``): 
+Ilustramos ambas nos códigos a seguir, adaptados do tutorial da comunidade Fortran (referência 16). O segundo exemplo utiliza recursos do Fortran 2003 e, por isso, não é aceito se o compilador for forçado a um padrão mais antigo (por exemplo, com ``-std=f95``): 
 
 ```fortran
 PROGRAM STRING
@@ -554,34 +558,598 @@ END PROGRAM INDICES
 
 Cuidados devem ser tomados com os limites impostos aos vetores: acessar índices fora destes limites ou guardar mais dados que o vetor comporta não é permitido pelo padrão. Na prática, porém, o compilador normalmente <i>não</i> avisa: o programa pode ler lixo ou sobrescrever outras variáveis sem qualquer mensagem de erro. Durante o desenvolvimento, compile com ``gfortran -Wall -fcheck=bounds`` para que os acessos fora dos limites sejam detectados na execução. Mais dimensões — até o momento estávamos discorrendo sobre vetores unidimensionais — são permitidas, desde que estas sejam especificadas na declaração (até sete no FORTRAN 77 e quinze desde o Fortran 2008). Por exemplo, ``REAL, DIMENSION(10,5) :: M`` declara uma matriz de dez linhas e cinco colunas. 
 
-# Laços DO
+# Laços DO e DO WHILE
 
+A instrução ``DO`` permite um maior controle da repetição nos programas ao condicioná-la a um contador: a mesma instrução (ou conjunto de instruções) será efetuada um número fixo de vezes. 
 
+Por exemplo, considere o seguinte código: 
 
-# Subrotinas
+```fortran
+PROGRAM LE_IDADES
 
-# Engenharia de suporte lógico
+IMPLICIT NONE
+
+! ESTE PROGRAMA LÊ 20 IDADES E AS GUARDA NO VETOR AGE
+
+INTEGER, DIMENSION(20) :: AGE
+INTEGER :: K
+
+DO 10 K = 1, 20
+    READ (*, *) AGE(K)
+10 CONTINUE
+
+WRITE (*, *) 'ULTIMA IDADE LIDA: ', AGE(20)
+
+END PROGRAM LE_IDADES
+```
+
+O que irá acontecer é a leitura das 20 idades guardadas em ``AGE``, com o contador ``K`` sendo incrementado de unidade em unidade. Note que cada comando ``READ`` consome uma nova linha da entrada, de modo que as idades devem ser digitadas uma por linha. A instrução ``CONTINUE`` — que na prática é uma instrução de "não faça nada" — apenas marca, por meio de seu rótulo (10, neste caso), o final do laço: ao alcançá-la, o ``DO`` incrementa o contador e decide se o bloco deve ser executado novamente. Quando ``K`` alcança 21, o laço de repetição é quebrado e a execução sequencial de instruções continua para além deste. 
+
+Nota-se que poderíamos muito bem omitir a instrução ``CONTINUE`` — rotulando diretamente o último comando do laço, com um pequeno custo de legibilidade — ou, desde o Fortran 90, substituí-la por ``END DO``, o que dispensa o rótulo:
+
+```fortran
+DO K = 1, 20
+    READ (*, *) AGE(K)
+END DO
+```
+
+Esta última forma é a recomendada atualmente. Embora o FORTRAN 77 permitisse que o contador da instrução ``DO`` fosse um número real, esta possibilidade foi removida do padrão no Fortran 95: os erros de arredondamento podem fazer com que o número de repetições seja diferente do esperado (um laço de 0.0 a 1.0 com passo 0.1, por exemplo, pode ser executado 10 ou 11 vezes, a depender do arredondamento). Dessa forma, o contador deve ser sempre um número inteiro, calculando-se o valor real a partir dele quando necessário.
+
+Com efeito, a sintaxe completa dessa palavra de ordem é ``DO [LABEL_FIM_LOOP] [LOOP_VAR] = M1, M2, M3``, com ``LABEL_FIM_LOOP`` sendo a etiqueta (<i>label</i>) que indica a linha final do laço ``DO`` (omitida quando o laço termina em ``END DO``); ``LOOP_VAR`` a variável-contador do laço, que deve ser um número inteiro; ``M1`` o valor inicial do contador; ``M2`` o valor final e ``M3`` o incremento a cada execução. 
+
+Caso ``M3`` seja omitido, seu valor é considerado automaticamente como a unidade; valores negativos são permitidos e produzem uma contagem regressiva. O número de repetições é calculado antes do início do laço, de modo que este pode inclusive não ser executado nenhuma vez (por exemplo, se ``M1`` for maior que ``M2`` e ``M3`` for positivo). Além disso, o contador não deve ser modificado no interior do laço. É importante mencionar que o laço ``DO`` pode ser encerrado prematuramente, antes do número de repetições estipulado ser realizado, por meio de uma instrução ``GOTO`` para fora do laço ou, desde o Fortran 90, da instrução ``EXIT``. Já a instrução ``CYCLE`` abandona apenas a repetição corrente, passando imediatamente à seguinte. Estes laços também podem ser aninhados, desde que não se sobreponham. O programa abaixo ilustra o passo do contador e as instruções ``CYCLE`` e ``EXIT``:
+
+```fortran
+PROGRAM LACOS_DO
+
+IMPLICIT NONE
+
+INTEGER :: K
+
+! PASSO POSITIVO
+DO K = 2, 10, 2
+    WRITE (*, *) 'K = ', K            ! resultado: 2, 4, 6, 8 e 10
+END DO
+
+! PASSO NEGATIVO (CONTAGEM REGRESSIVA)
+DO K = 3, 1, -1
+    WRITE (*, *) 'FALTAM ', K         ! resultado: 3, 2 e 1
+END DO
+
+! CYCLE PULA A REPETIÇÃO CORRENTE E EXIT ENCERRA O LAÇO
+DO K = 1, 10
+    IF (MOD(K, 2) .EQ. 0) CYCLE       ! IGNORA OS NÚMEROS PARES
+    IF (K .GT. 7) EXIT                ! PARA ANTES DE ESCREVER O 9
+    WRITE (*, *) 'IMPAR: ', K         ! resultado: 1, 3, 5 e 7
+END DO
+
+END PROGRAM LACOS_DO
+```
+
+O laço ``DO WHILE`` (também conhecido por ``DO`` condicional) é uma construção presente nas versões mais recentes do Fortran (como o F90). Como indica seu nome, funciona de forma semelhante a um laço ``DO``, porém sem um contador: o mesmo conjunto de instruções é repetido enquanto for válida a expressão lógica em seu interior, que é testada antes de cada repetição — dessa forma, o bloco pode inclusive nunca ser executado. É responsabilidade de quem programa garantir que a condição se torne falsa em algum momento, pois, caso contrário, o laço será infinito. A sintaxe básica é ``DO WHILE (expressão_lógica)``, com o bloco terminando em ``END DO``. O programa abaixo soma números inteiros lidos do teclado até que o valor 0 seja digitado: 
+
+```fortran
+PROGRAM SOMA_ATE_ZERO
+
+IMPLICIT NONE
+
+! LÊ NÚMEROS INTEIROS E OS SOMA ATÉ QUE O VALOR 0 SEJA DIGITADO
+
+INTEGER :: N, SOMA
+
+SOMA = 0
+READ (*, *) N
+
+DO WHILE (N .NE. 0)
+    SOMA = SOMA + N
+    READ (*, *) N
+END DO
+
+WRITE (*, *) 'SOMA = ', SOMA
+
+END PROGRAM SOMA_ATE_ZERO
+```
+
+Nota-se que o mesmo resultado pode ser obtido com um laço ``DO`` sem contador, que se repete indefinidamente até que uma instrução ``EXIT`` seja alcançada. Esta forma é conveniente quando o teste de parada ocorre no meio do bloco e substitui com vantagem os laços construídos com ``GOTO`` vistos anteriormente:
+
+```fortran
+SOMA = 0
+DO
+    READ (*, *) N
+    IF (N .EQ. 0) EXIT
+    SOMA = SOMA + N
+END DO
+```
+
+# Operações com vetores e matrizes
+
+Uma das grandes vantagens do Fortran, a partir da versão 90, é a possibilidade de operar sobre vetores e matrizes <i>inteiros</i> por meio de uma única instrução, sem a necessidade de escrever um laço ``DO`` para cada elemento. Além de aproximar o código da notação matemática usual, esta abordagem permite ao compilador otimizar as operações com mais facilidade. Esta seção será dedicada a essas operações: veremos como combinar vetores elemento a elemento, selecionar partes de vetores e matrizes, aplicar máscaras, calcular somas e produtos, e ainda efetuar o produto escalar, o produto matricial e deslocamentos.
+
+Nos exemplos a seguir, utilizamos a notação ``[ ... ]`` para escrever vetores literais, os chamados <b>construtores de vetores</b>.[^6]
+
+## Operações elemento a elemento
+
+Quando aplicamos um operador aritmético a vetores ou matrizes, a operação é efetuada <b>elemento a elemento</b>. Para isso, os operandos devem ser <b>conformes</b>, isto é, ter a mesma forma (``SHAPE``) — ou então um deles deve ser um escalar, que é aplicado a todos os elementos do outro. O mesmo vale para as funções intrínsecas que vimos anteriormente (``SQRT``, ``SIN``, ``EXP``, ...), ditas <b>elementais</b>, e para a atribuição. O programa abaixo serve como exemplo: 
+
+```fortran
+PROGRAM ELEMENTO_A_ELEMENTO
+
+IMPLICIT NONE
+
+REAL, DIMENSION(4) :: A = [1.0, 2.0, 3.0, 4.0]
+REAL, DIMENSION(4) :: B = [2.0, 2.0, 2.0, 2.0]
+REAL, DIMENSION(4) :: C
+
+C = A + B
+WRITE (*, *) C            ! resultado: 3.0 4.0 5.0 6.0
+
+C = A * B
+WRITE (*, *) C            ! resultado: 2.0 4.0 6.0 8.0
+
+C = A ** 2
+WRITE (*, *) C            ! resultado: 1.0 4.0 9.0 16.0
+
+C = SQRT(A)
+WRITE (*, *) C            ! resultado: 1.0 1.414 1.732 2.0 (aproximadamente)
+
+C = 10.0                  ! O ESCALAR É ATRIBUÍDO A TODOS OS ELEMENTOS
+WRITE (*, *) C            ! resultado: 10.0 10.0 10.0 10.0
+
+END PROGRAM ELEMENTO_A_ELEMENTO
+```
+
+É importante mencionar que o operador ``*`` aplicado a duas matrizes efetua o produto <i>elemento a elemento</i>, e não o produto matricial da álgebra linear, que veremos adiante.
+
+## Seções de vetores e matrizes
+
+Podemos selecionar uma parte de um vetor ou de uma matriz por meio da <b>notação de tripla</b> ``[INÍCIO]:[FIM]:[PASSO]``, com cada um dos três valores podendo ser omitido: sem ``INÍCIO`` e ``FIM``, são considerados os limites do vetor e, sem ``PASSO``, seu valor é considerado como a unidade. Em matrizes, a notação é aplicada separadamente a cada dimensão e o símbolo ``:`` sozinho seleciona toda uma linha ou coluna. O resultado dessa seleção, chamado <b>seção</b>, pode ser utilizado como qualquer outro vetor ou matriz. 
+
+Para escrever os exemplos a seguir, utilizamos também a função ``RESHAPE``, que reorganiza os elementos de um vetor numa matriz de forma especificada. Por padrão, ela preenche a matriz por colunas (lembre-se de que o Fortran armazena as matrizes dessa forma); o argumento ``ORDER = [2, 1]`` faz com que o preenchimento seja por linhas, mais próximo da notação usual.
+
+```fortran
+PROGRAM SECOES
+
+IMPLICIT NONE
+
+INTEGER, DIMENSION(8) :: V = [10, 20, 30, 40, 50, 60, 70, 80]
+INTEGER, DIMENSION(3, 3) :: M
+
+! LINHAS (1 2 3), (4 5 6) E (7 8 9)
+M = RESHAPE([1, 2, 3, 4, 5, 6, 7, 8, 9], [3, 3], ORDER = [2, 1])
+
+WRITE (*, *) V(2:4)         ! resultado: 20 30 40
+WRITE (*, *) V(:3)          ! resultado: 10 20 30
+WRITE (*, *) V(6:)          ! resultado: 60 70 80
+WRITE (*, *) V(::2)         ! resultado: 10 30 50 70
+WRITE (*, *) V(8:1:-1)      ! resultado: 80 70 60 50 40 30 20 10
+
+WRITE (*, *) M(2, :)        ! SEGUNDA LINHA: 4 5 6
+WRITE (*, *) M(:, 3)        ! TERCEIRA COLUNA: 3 6 9
+WRITE (*, *) M(1:2, 1:2)    ! SUBMATRIZ 2x2, EM ORDEM DE COLUNAS: 1 4 2 5
+
+END PROGRAM SECOES
+```
+
+Seções também podem aparecer no lado esquerdo de uma atribuição: ``V(1:3) = 0`` zera os três primeiros elementos de ``V``, sem alterar os demais.
+
+## Máscaras
+
+Os operadores relacionais que vimos anteriormente também podem ser aplicados a vetores e matrizes, produzindo um vetor ou uma matriz de valores lógicos de mesma forma — a chamada <b>máscara</b>. As funções ``COUNT``, ``ANY`` e ``ALL`` retornam, respectivamente, o número de elementos verdadeiros, se ao menos um elemento é verdadeiro e se todos os elementos são verdadeiros. 
+
+A máscara pode ainda ser utilizada para restringir uma atribuição: o comando ``WHERE`` (e seu bloco ``WHERE ... ELSEWHERE ... END WHERE``) efetua a atribuição apenas nos elementos em que a máscara é verdadeira, o que o torna ideal para evitar operações inválidas, como divisões por zero. Já a função ``MERGE(A, B, MASK)`` escolhe, elemento a elemento, o valor de ``A`` onde a máscara é verdadeira e o de ``B`` onde ela é falsa.
+
+```fortran
+PROGRAM MASCARAS
+
+IMPLICIT NONE
+
+REAL, DIMENSION(6) :: A = [3.0, -1.0, 0.0, 5.0, -2.0, 4.0]
+REAL, DIMENSION(6) :: B
+
+WRITE (*, *) A .GT. 0.0           ! resultado: T F F T F T
+WRITE (*, *) COUNT(A .GT. 0.0)    ! resultado: 3
+WRITE (*, *) ANY(A .LT. 0.0)      ! resultado: T
+WRITE (*, *) ALL(A .GT. 0.0)      ! resultado: F
+
+B = 0.0
+WHERE (A .NE. 0.0) B = 1.0 / A    ! EVITA A DIVISÃO POR ZERO
+
+WHERE (A .LT. 0.0)
+    A = 0.0                       ! SUBSTITUI OS VALORES NEGATIVOS POR ZERO
+END WHERE
+
+WRITE (*, *) A                    ! resultado: 3.0 0.0 0.0 5.0 0.0 4.0
+WRITE (*, *) B                    ! resultado: 0.333 -1.0 0.0 0.2 -0.5 0.25 (aproximadamente)
+
+WRITE (*, *) MERGE(1.0, -1.0, A .GT. 0.0)    ! resultado: 1.0 -1.0 -1.0 1.0 -1.0 1.0
+
+END PROGRAM MASCARAS
+```
+
+## Funções de redução
+
+As funções de <b>redução</b> recebem um vetor ou uma matriz e retornam um valor (ou um vetor de dimensão menor) que resume seus elementos. As principais são: 
+
+| Função                         | Retorna                                                         |
+|--------------------------------|-----------------------------------------------------------------|
+| ``SUM(A)``                     | soma dos elementos                                              |
+| ``PRODUCT(A)``                 | produto dos elementos                                           |
+| ``MAXVAL(A)`` e ``MINVAL(A)``  | maior e menor elementos                                         |
+| ``MAXLOC(A)`` e ``MINLOC(A)``  | posições do maior e do menor elementos (retornadas como vetores) |
+
+Todas elas aceitam ainda dois argumentos opcionais: ``DIM``, que indica a dimensão ao longo da qual a redução é efetuada (de modo que, numa matriz, o resultado é um vetor), e ``MASK``, que restringe a operação aos elementos em que uma máscara é verdadeira.
+
+```fortran
+PROGRAM REDUCOES
+
+IMPLICIT NONE
+
+REAL, DIMENSION(4) :: A = [3.0, 9.0, 2.0, 7.0]
+REAL, DIMENSION(2, 3) :: M
+
+! LINHAS (1 2 3) E (4 5 6)
+M = RESHAPE([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], [2, 3], ORDER = [2, 1])
+
+WRITE (*, *) SUM(A)                       ! resultado: 21.0
+WRITE (*, *) PRODUCT(A)                   ! resultado: 378.0
+WRITE (*, *) MAXVAL(A), MINVAL(A)         ! resultado: 9.0 2.0
+WRITE (*, *) MAXLOC(A), MINLOC(A)         ! resultado: 2 3
+
+WRITE (*, *) SUM(M)                       ! resultado: 21.0
+WRITE (*, *) SUM(M, DIM = 1)              ! SOMA DE CADA COLUNA: 5.0 7.0 9.0
+WRITE (*, *) SUM(M, DIM = 2)              ! SOMA DE CADA LINHA: 6.0 15.0
+WRITE (*, *) SUM(A, MASK = A .GT. 2.5)    ! SOMA DOS ELEMENTOS MAIORES QUE 2.5: 19.0
+
+END PROGRAM REDUCOES
+```
+
+## Produto escalar e produto matricial
+
+O <b>produto escalar</b> de dois vetores é calculado pela função ``DOT_PRODUCT(U, W)``, que equivale a ``SUM(U * W)`` para vetores reais ou inteiros. Já o <b>produto matricial</b> da álgebra linear é calculado pela função ``MATMUL(A, B)``, em que o número de colunas de ``A`` deve ser igual ao número de linhas de ``B``: o produto de uma matriz $2 \times 3$ por uma matriz $3 \times 2$, por exemplo, é uma matriz $2 \times 2$. A função ``MATMUL`` aceita também um vetor como um de seus argumentos, efetuando o produto matriz-vetor ou vetor-matriz. Por fim, a função ``TRANSPOSE(A)`` retorna a matriz transposta de ``A``. 
+
+```fortran
+PROGRAM PRODUTOS
+
+IMPLICIT NONE
+
+INTEGER, DIMENSION(3) :: U = [1, 2, 3]
+INTEGER, DIMENSION(3) :: W = [4, 5, 6]
+INTEGER, DIMENSION(2, 3) :: A
+INTEGER, DIMENSION(3, 2) :: B, AT
+INTEGER, DIMENSION(2, 2) :: C
+INTEGER :: I
+
+! A TEM LINHAS (1 2 3) E (4 5 6); B TEM LINHAS (7 8), (9 10) E (11 12)
+A = RESHAPE([1, 2, 3, 4, 5, 6], [2, 3], ORDER = [2, 1])
+B = RESHAPE([7, 8, 9, 10, 11, 12], [3, 2], ORDER = [2, 1])
+
+WRITE (*, *) DOT_PRODUCT(U, W)    ! resultado: 32, ISTO É, 1*4 + 2*5 + 3*6
+
+C = MATMUL(A, B)
+DO I = 1, 2
+    WRITE (*, *) C(I, :)          ! resultado: 58 64 (PRIMEIRA LINHA) E 139 154 (SEGUNDA LINHA)
+END DO
+
+WRITE (*, *) MATMUL(A, U)         ! PRODUTO MATRIZ-VETOR; resultado: 14 32
+
+AT = TRANSPOSE(A)
+DO I = 1, 3
+    WRITE (*, *) AT(I, :)         ! resultado: 1 4, DEPOIS 2 5 E, POR FIM, 3 6
+END DO
+
+END PROGRAM PRODUTOS
+```
+
+Nota-se que, para vetores e matrizes pequenos, estas funções são mais do que suficientes. Para matrizes grandes, entretanto, bibliotecas especializadas como a BLAS e a LAPACK costumam ser consideravelmente mais rápidas; o ``gfortran`` permite, inclusive, delegar o ``MATMUL`` a uma BLAS externa por meio da opção de compilação ``-fexternal-blas``.
+
+## Deslocamentos
+
+Em muitos problemas físicos, precisamos comparar cada elemento de um vetor com seus vizinhos. Isto pode ser feito por meio das funções de deslocamento ``CSHIFT`` e ``EOSHIFT``, ambas na forma ``FUNÇÃO(VETOR, SHIFT [, DIM])``. Num deslocamento ``SHIFT`` positivo, os elementos movem-se em direção ao início do vetor (isto é, o elemento de posição ``I + SHIFT`` passa para a posição ``I``); num deslocamento negativo, em direção ao final. A diferença entre as duas funções está no tratamento das extremidades: ``CSHIFT`` efetua um deslocamento <b>circular</b>, em que os elementos que saem por uma extremidade retornam pela outra; já ``EOSHIFT`` (<i>end-off shift</i>) descarta os elementos que saem e preenche os espaços vazios com zeros — ou com o valor especificado no argumento opcional ``BOUNDARY``. Em matrizes, o argumento ``DIM`` indica ao longo de qual dimensão o deslocamento é efetuado.
+
+O último comando do programa abaixo ilustra uma aplicação prática: numa cadeia circular de seis sítios, com uma partícula no sítio 1, a soma ``CSHIFT(PSI, 1) + CSHIFT(PSI, -1)`` fornece os vizinhos do sítio ocupado (o 2 e o 6, em razão das condições de contorno periódicas).
+
+```fortran
+PROGRAM DESLOCAMENTOS
+
+IMPLICIT NONE
+
+INTEGER, DIMENSION(5) :: V = [1, 2, 3, 4, 5]
+INTEGER, DIMENSION(6) :: PSI = [1, 0, 0, 0, 0, 0]
+
+WRITE (*, *) CSHIFT(V, 1)                    ! resultado: 2 3 4 5 1
+WRITE (*, *) CSHIFT(V, -1)                   ! resultado: 5 1 2 3 4
+WRITE (*, *) EOSHIFT(V, 1)                   ! resultado: 2 3 4 5 0
+WRITE (*, *) EOSHIFT(V, -2, BOUNDARY = 9)    ! resultado: 9 9 1 2 3
+
+WRITE (*, *) CSHIFT(PSI, 1) + CSHIFT(PSI, -1)    ! resultado: 0 1 0 0 0 1
+
+END PROGRAM DESLOCAMENTOS
+```
+
+Outra forma de efetuar deslocamentos, sem fronteiras periódicas, é utilizar seções do próprio vetor: ``F(3:N)`` é o vetor ``F`` deslocado de duas posições em relação a ``F(1:N-2)``, e ambos possuem o mesmo tamanho. Isto permite escrever, por exemplo, as derivadas primeira e segunda de uma função discretizada em pontos igualmente espaçados (diferenças finitas centrais) sem nenhum laço: 
+
+```fortran
+PROGRAM DIFERENCAS_FINITAS
+
+IMPLICIT NONE
+
+INTEGER, PARAMETER :: N = 5
+REAL, PARAMETER :: H = 1.0
+REAL, DIMENSION(N) :: X = [0.0, 1.0, 2.0, 3.0, 4.0]
+REAL, DIMENSION(N) :: F, DF, D2F
+
+F = X ** 2                  ! FUNÇÃO f(x) = x^2
+DF = 0.0
+D2F = 0.0
+
+! DERIVADAS NOS PONTOS INTERIORES
+DF(2:N-1) = (F(3:N) - F(1:N-2)) / (2.0 * H)
+D2F(2:N-1) = (F(3:N) - 2.0 * F(2:N-1) + F(1:N-2)) / H**2
+
+WRITE (*, *) DF(2:N-1)      ! resultado: 2.0 4.0 6.0
+WRITE (*, *) D2F(2:N-1)     ! resultado: 2.0 2.0 2.0
+
+END PROGRAM DIFERENCAS_FINITAS
+```
+
+# Procedimentos 
+
+Ao longo deste documento utilizamos um paradigma de programação chamado <b>programação procedural</b>, intimamente ligado à <b>programação estruturada</b>. Neste paradigma, organizamos nossos algoritmos como conjuntos de instruções chamadas <b>procedimentos</b> que convocam umas as outras para que estas tratem os dados recebidos de forma sequencial e que produzam, no fim, os dados desejados. 
+
+Na linguagem Fortran, dois principais tipos de procedimentos existem. São eles as subrotinas e as funções. Além destes, trataremos no fim desta seção dos <b>módulos</b>, unidades de programa introduzidas no Fortran 90 que agrupam variáveis, constantes e procedimentos.
+
+## Subrotinas 
+
+Definimos as <b>subrotinas</b> como procedimentos cujo objetivo é a produção de algum efeito colateral, como a modificação de variáveis ou a realização de operações de entrada e saída. Estes procedimentos especiais se apoiam na prática da <b>programação modular</b>, a subdivisão de um algoritmo monolítico em diversas partes menores (e autossuficientes) chamadas <b>módulos</b> (não confundir com os módulos de Fortran 90, previamente mencionados). Esta prática justifica-se na possibilidade (muitas vezes eficiente) de subdividir um problema complexo em um conjunto de problemas simples, possibilitando uma maior facilidade no planejamento, na implementação e na manutenção dos programas produzidos. 
+
+No contexto da linguagem Fortran, as subrotinas são unidades de programa independentes da rotina principal (isto é, aquela limitada por ``PROGRAM`` e ``END PROGRAM``), que podem inclusive ser compiladas separadamente, e são indicadas por ``SUBROUTINE [NOME DA SUBROTINA]``. Seu fim, similarmente à rotina principal, deve ser indicado por uma instrução ``END SUBROUTINE``, em geral precedida de um ``RETURN``. A instrução ``RETURN`` indica ao sistema para retornar imediatamente à unidade que chamou a subrotina (o que permite também encerrá-la antes de seu último comando) enquanto ``END`` indica ao compilador que o bloco da subrotina especificada chegou ao fim. 
+
+No interior da rotina principal (ou de qualquer outro procedimento), as subrotinas são invocadas através da instrução ``CALL [NOME DA SUBROTINA]``, seguida, entre parênteses, da lista de argumentos. 
+
+A consequência direta dessa independência é que cada unidade de programa possui seu próprio <b>escopo</b>: as variáveis declaradas na rotina principal não são visíveis na subrotina, e vice-versa, mesmo que possuam o mesmo nome. Como, então, realizar a comunicação de dados entre as subrotinas e entre as subrotinas e a rotina principal?
+
+Este problema é solucionado por meio dos <b>argumentos</b> (também chamados <b>parâmetros</b>) que podem ser passados para as subrotinas. Estes parâmetros são referenciados tanto na instrução ``CALL`` (sendo chamados <i>parâmetros verdadeiros</i> ou <i>argumentos reais</i>) como na definição das subrotinas (os chamados <i>parâmetros modelo</i> ou <i>argumentos formais</i>).
+
+Em Fortran, os argumentos são passados por <b>referência</b>: a subrotina trabalha diretamente sobre as posições de memória das variáveis da unidade que a chamou, de modo que alterar um parâmetro modelo altera o parâmetro verdadeiro correspondente. Por isso, é uma boa prática declarar a intenção de cada argumento por meio do atributo ``INTENT`` (``IN`` para argumentos apenas lidos, ``OUT`` para os apenas escritos e ``INOUT`` para os que são lidos e modificados), o que permite ao compilador apontar usos indevidos. Os tipos dos parâmetros verdadeiros e modelo devem coincidir. O programa abaixo calcula a média e o desvio padrão de um vetor por meio de uma subrotina; note que o tamanho ``N`` do vetor é passado como argumento para que o parâmetro modelo ``X`` possa ser dimensionado:
+
+```fortran
+PROGRAM MEDIA_E_DESVIO
+
+IMPLICIT NONE
+
+INTEGER, PARAMETER :: N = 8
+REAL, DIMENSION(N) :: X = [2.0, 4.0, 4.0, 4.0, 5.0, 5.0, 7.0, 9.0]
+REAL :: MEDIA, DESVIO
+
+CALL ESTATISTICA(N, X, MEDIA, DESVIO)
+
+WRITE (*, *) 'MEDIA = ', MEDIA, ' DESVIO PADRAO = ', DESVIO    ! resultado: 5.0 e 2.0
+
+END PROGRAM MEDIA_E_DESVIO
+
+SUBROUTINE ESTATISTICA(N, X, MEDIA, DESVIO)
+
+IMPLICIT NONE
+
+INTEGER, INTENT(IN) :: N
+REAL, DIMENSION(N), INTENT(IN) :: X
+REAL, INTENT(OUT) :: MEDIA, DESVIO
+
+INTEGER :: I
+REAL :: SOMA
+
+! MÉDIA ARITMÉTICA
+SOMA = 0.0
+DO I = 1, N
+    SOMA = SOMA + X(I)
+END DO
+MEDIA = SOMA / N
+
+! DESVIO PADRÃO (DIVIDINDO POR N)
+SOMA = 0.0
+DO I = 1, N
+    SOMA = SOMA + (X(I) - MEDIA)**2
+END DO
+DESVIO = SQRT(SOMA / N)
+
+RETURN
+END SUBROUTINE ESTATISTICA
+```
+
+O comando ``COMMON`` reserva um conjunto de variáveis que podem ser utilizadas por tantas rotinas quantas se queira, desde que o bloco ``COMMON`` seja copiado nelas; a correspondência entre as variáveis das diferentes rotinas é feita pela <i>posição</i> no bloco, e não pelo nome. É preferível evitar esta construção ao máximo por questões de simplicidade em favor da abordagem da utilização de parâmetros, entretanto, em algumas situações pode ser que o uso do bloco ``COMMON`` seja mais simples. No Fortran 90, aliás, a mesma funcionalidade é oferecida de forma mais segura pelos módulos, que veremos adiante. O programa abaixo ilustra um bloco ``COMMON`` de nome ``FISICA``, compartilhado entre a rotina principal e uma subrotina sem argumentos: 
+
+```fortran
+PROGRAM EXEMPLO_COMMON
+
+IMPLICIT NONE
+
+REAL :: G, MASSA
+COMMON /FISICA/ G, MASSA
+
+G = 9.8
+MASSA = 2.0
+
+CALL PESO
+
+END PROGRAM EXEMPLO_COMMON
+
+SUBROUTINE PESO
+
+IMPLICIT NONE
+
+REAL :: G, MASSA
+COMMON /FISICA/ G, MASSA
+
+WRITE (*, *) 'PESO = ', MASSA * G    ! resultado: aproximadamente 19.6
+
+RETURN
+END SUBROUTINE PESO
+```
+
+## Funções
+
+Ao contrário das subrotinas, as funções são procedimentos cujo propósito é retornar um valor após sua execução que pode ser armazenado, por exemplo. Nota-se que funções podem desempenhar o mesmo papel que subrotinas e vice-versa, mas essas são diferenciadas por questões de organização. 
+
+A sintaxe básica de uma função é da forma 
+
+```fortran
+[TIPO_RETORNO] FUNCTION [NOME_FUNÇÃO] ([PARÂMETROS])
+    [CÓDIGO]
+RETURN 
+END FUNCTION [NOME_FUNÇÃO]
+```
+
+O valor retornado pela função é aquele atribuído, no interior de seu código, ao próprio nome da função. Além disso, ao contrário das subrotinas, uma função não é invocada com ``CALL``, mas utilizada diretamente dentro de uma expressão, como em ``X = 2.0 * FATORIAL(3)``. Nota-se que, se a unidade que a chama possuir ``IMPLICIT NONE``, o tipo da função deve ser declarado também nela, como no exemplo abaixo, que calcula o fatorial de um número inteiro:
+
+```fortran
+PROGRAM USA_FATORIAL
+
+IMPLICIT NONE
+
+INTEGER :: FATORIAL    ! TIPO DA FUNÇÃO, DECLARADO NA UNIDADE QUE A CHAMA
+
+WRITE (*, *) '5! = ', FATORIAL(5)    ! resultado: 120
+
+END PROGRAM USA_FATORIAL
+
+INTEGER FUNCTION FATORIAL(N)
+
+IMPLICIT NONE
+
+INTEGER, INTENT(IN) :: N
+INTEGER :: I
+
+FATORIAL = 1
+DO I = 2, N
+    FATORIAL = FATORIAL * I
+END DO
+
+RETURN
+END FUNCTION FATORIAL
+```
+
+Um cuidado especial deve ser tomado com o tamanho do resultado: o fatorial de 13 já excede o maior valor que um ``INTEGER`` de 32 bits pode armazenar (2147483647) e, por isso, seria calculado incorretamente. Este fenômeno é chamado <b>estouro</b> (<i>overflow</i>).
+
+Funções nativas do Fortran são chamadas <b>funções intrínsecas</b>. Podemos citar exemplos como as funções ``SIN``, ``COS`` e ``SQRT``. Não é necessário declará-las, mas o comando ``INTRINSIC [NOME DA FUNÇÃO]`` deixa explícito que um nome se refere a uma função da própria linguagem, o que é útil quando desejamos passá-la como argumento para outro procedimento ou evitar confusão com uma função de mesmo nome definida por quem programa.
+
+Por fim, as chamadas <b>funções de comando</b> (<i>statement functions</i>) são funções declaradas em uma única linha, com o objetivo de simplificar cálculos repetidos numa mesma unidade de programa. Elas devem ser escritas depois das declarações e antes do primeiro comando executável, e podem utilizar as variáveis da unidade em que estão. Não devem ser confundidas com as chamadas <i>funções lambda</i> de outras linguagens, que são anônimas. O programa abaixo calcula a energia cinética $\frac{1}{2}mv^2$ de um corpo:
+
+```fortran
+PROGRAM FUNCAO_COMANDO
+
+IMPLICIT NONE
+
+REAL :: MASSA, V, EC
+
+EC(V) = 0.5 * MASSA * V**2     ! FUNÇÃO DE COMANDO
+
+MASSA = 2.0
+
+WRITE (*, *) 'EC = ', EC(3.0)    ! resultado: 9.0
+
+END PROGRAM FUNCAO_COMANDO
+```
+
+As funções de comando foram consideradas <i>obsolescentes</i> a partir do Fortran 95 (isto é, são mantidas apenas por compatibilidade) e não devem ser utilizadas em programas novos. Em seu lugar, utilizamos as <b>funções internas</b>, definidas dentro de uma unidade de programa após a instrução ``CONTAINS``, que também enxergam as variáveis dessa unidade:
+
+```fortran
+PROGRAM FUNCAO_INTERNA
+
+IMPLICIT NONE
+
+REAL :: MASSA
+
+MASSA = 2.0
+
+WRITE (*, *) 'EC = ', EC(3.0)    ! resultado: 9.0
+
+CONTAINS
+
+    REAL FUNCTION EC(V)
+        REAL, INTENT(IN) :: V
+        EC = 0.5 * MASSA * V**2
+    END FUNCTION EC
+
+END PROGRAM FUNCAO_INTERNA
+```
+
+## Módulos 
+
+Os módulos, introduzidos no Fortran 90, são construções simples definidas com o objetivo de simplificar a utilização de variáveis, parâmetros e subprogramas por diversos programas, sem a necessidade de copiá-las sempre. A estrutura básica de um módulo é da forma:
+
+```fortran
+MODULE [NOME_MÓDULO]
+    [ESPECIFICAÇÕES]
+CONTAINS
+    [PROCEDIMENTOS]
+END MODULE [NOME_MÓDULO]
+```
+
+com a parte ``CONTAINS`` sendo opcional. Além disso, para utilizar os módulos, escrevemos ``USE [NOME_MÓDULO]`` antes das declarações da unidade de programa. Por padrão, tudo o que é declarado num módulo é acessível por quem o utiliza; é possível restringir esse acesso com o atributo ``PRIVATE`` ou importar apenas parte do módulo com ``USE [NOME_MÓDULO], ONLY: [LISTA]``. Uma vantagem importante dos módulos é que o compilador passa a conhecer a forma exata de cada procedimento (seus argumentos e seus tipos) e pode verificar se as chamadas estão corretas. Considere o exemplo abaixo, em que um módulo reúne duas constantes físicas e uma função que as utiliza para calcular o período de um pêndulo simples, $T = 2\pi\sqrt{L/g}$:
+
+```fortran
+MODULE CONSTANTES_FISICAS
+
+IMPLICIT NONE
+
+REAL, PARAMETER :: PI = 3.14159265
+REAL, PARAMETER :: G = 9.80665
+
+CONTAINS
+
+    REAL FUNCTION PERIODO_PENDULO(L)
+        REAL, INTENT(IN) :: L
+        PERIODO_PENDULO = 2.0 * PI * SQRT(L / G)
+    END FUNCTION PERIODO_PENDULO
+
+END MODULE CONSTANTES_FISICAS
+
+PROGRAM PENDULO
+
+USE CONSTANTES_FISICAS
+
+IMPLICIT NONE
+
+REAL :: L
+
+L = 1.0
+
+WRITE (*, *) 'PERIODO (S) = ', PERIODO_PENDULO(L)    ! resultado: aproximadamente 2.006
+
+END PROGRAM PENDULO
+```
+
+Nota-se que o módulo deve ser compilado antes das unidades que o utilizam. No exemplo acima, ambos estão no mesmo arquivo, com o módulo escrito primeiro; caso estivessem em arquivos separados, compilaríamos com ``gfortran -o pendulo constantes.f90 pendulo.f90``, nesta ordem.
+
 
 # Referências
 
 1. SHELLEY, John. <i>Essentials of Fortran 77</i>. Chichester: John Wiley, 1984.
-2. "ENIAC". <i>Penn Engineering — History & Heritage</i>. (<a href="https://www.engineering.upenn.edu/about/history-heritage/eniac/" target="_blank">Acesse aqui</a>)
-3. "Computer history: All about the ENIAC". <i>HP Tech Takes</i>. (<a href="https://www.hp.com/gb-en/tech-takes/desktops/explainer/computer-history-all-about-the-eniac.html" target="_blank">Acesse aqui</a>)
-4. "Charles Babbage". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/biography/Charles-Babbage" target="_blank">Acesse aqui</a>)
-5. "Difference Engine". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/technology/Difference-Engine" target="_blank">Acesse aqui</a>)
-6. "A máquina de Turing e a computabilidade". <i>SciELO Brasil — Revista Latinoamericana de Psicopatologia Fundamental</i>. (<a href="https://www.scielo.br/j/rlpf/a/4cfGFz5ss7W8p56ZLtFQg7j/?lang=pt" target="_blank">Acesse aqui</a>)
-7. "Vannevar Bush". <i>Sigma Xi — William Procter Prize</i>. (<a href="https://www.sigmaxi.org/programs/prizes-awards/william-procter/award-winner/vannevar-bush" target="_blank">Acesse aqui</a>)
-8. "Proceedings of the IEEE (DOI: 10.1109/JPROC.2005.851230)". <i>IEEE Xplore</i>. (<a href="https://doi.org/10.1109/JPROC.2005.851230" target="_blank">Acesse aqui</a>)
-9. "Lee de Forest". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/biography/Lee-de-Forest" target="_blank">Acesse aqui</a>)
-10. "IEEE Annals of the History of Computing (DOI: 10.1109/MAHC.2020.3038431)". <i>IEEE Computer Society</i>. (<a href="https://doi.ieeecomputersociety.org/10.1109/MAHC.2020.3038431" target="_blank">Acesse aqui</a>)
-11. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
-12. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
-13. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html" target="_blank">Acesse aqui</a>)
-14. "FORTRAN 90+: FILE INPUT AND OUTPUT". <i>Georgia Institute of Technology</i>. (<a href="https://aeresources.gatech.edu/Fortran/Webpage/File_IO/Theory/File_IO.php" target="_blank">Acesse aqui</a>)
-15. "Arrays and Strings". <i>Fortran Community</i>. (<a href="https://fortran-lang.org/learn/quickstart/arrays_strings/" target="_blank">Acesse aqui</a>)
+2. ADAMS, Jeanne C. et al. <i>Fortran 90 Handbook: Complete ANSI/ISO Reference</i>. Nova Iorque: McGraw-Hill, 1992.
+3. "ENIAC". <i>Penn Engineering — History & Heritage</i>. (<a href="https://www.engineering.upenn.edu/about/history-heritage/eniac/" target="_blank">Acesse aqui</a>)
+4. "Computer history: All about the ENIAC". <i>HP Tech Takes</i>. (<a href="https://www.hp.com/gb-en/tech-takes/desktops/explainer/computer-history-all-about-the-eniac.html" target="_blank">Acesse aqui</a>)
+5. "Charles Babbage". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/biography/Charles-Babbage" target="_blank">Acesse aqui</a>)
+6. "Difference Engine". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/technology/Difference-Engine" target="_blank">Acesse aqui</a>)
+7. "A máquina de Turing e a computabilidade". <i>SciELO Brasil — Revista Latinoamericana de Psicopatologia Fundamental</i>. (<a href="https://www.scielo.br/j/rlpf/a/4cfGFz5ss7W8p56ZLtFQg7j/?lang=pt" target="_blank">Acesse aqui</a>)
+8. "Vannevar Bush". <i>Sigma Xi — William Procter Prize</i>. (<a href="https://www.sigmaxi.org/programs/prizes-awards/william-procter/award-winner/vannevar-bush" target="_blank">Acesse aqui</a>)
+9. "Proceedings of the IEEE (DOI: 10.1109/JPROC.2005.851230)". <i>IEEE Xplore</i>. (<a href="https://doi.org/10.1109/JPROC.2005.851230" target="_blank">Acesse aqui</a>)
+10. "Lee de Forest". <i>Encyclopædia Britannica</i>. (<a href="https://www.britannica.com/biography/Lee-de-Forest" target="_blank">Acesse aqui</a>)
+11. "IEEE Annals of the History of Computing (DOI: 10.1109/MAHC.2020.3038431)". <i>IEEE Computer Society</i>. (<a href="https://doi.ieeecomputersociety.org/10.1109/MAHC.2020.3038431" target="_blank">Acesse aqui</a>)
+12. "Konrad Zuse". <i>Technische Universität Berlin</i>. (<a href="https://www.tu.berlin/en/about/history/people-portraits/konrad-zuse" target="_blank">Acesse aqui</a>)
+13. "Konrad Zuse". <i>Deutsches Museum</i>. (<a href="https://www.deutsches-museum.de/en/forschung/forschungsinstitut/projekte-und-forschungsbereiche/projects/detail-page/konrad-zuse" target="_blank">Acesse aqui</a>)
+14. "Basic program structure". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/04_basic.html" target="_blank">Acesse aqui</a>)
+15. "FORTRAN 90+: FILE INPUT AND OUTPUT". <i>Georgia Institute of Technology</i>. (<a href="https://aeresources.gatech.edu/Fortran/Webpage/File_IO/Theory/File_IO.php" target="_blank">Acesse aqui</a>)
+16. "Arrays and Strings". <i>Fortran Community</i>. (<a href="https://fortran-lang.org/learn/quickstart/arrays_strings/" target="_blank">Acesse aqui</a>)
+17. "Operators and Flow Control". <i>Fortran Community</i>. (<a href="https://fortran-lang.org/learn/quickstart/operators_control_flow/" target="_blank">Acesse aqui</a>)
+18. "Common Blocks". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_77/13_common.html" target="_blank">Acesse aqui</a>)
+19. "Subprograms". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_77/11_subprograms.html" target="_blank">Acesse aqui</a>)
+20. "Functions and Subroutines". <i>University of Oxford</i>. (<a href="https://web.chem.ox.ac.uk/fortran/subprograms.html" target="_blank">Acesse aqui</a>)
+21. "Functions". <i>University of Utah</i>. (<a href="https://users.cs.utah.edu/~germain/PPS/Topics/functions.html" target="_blank">Acesse aqui</a>)
+22. "Modules". <i>Stanford University</i>. (<a href="https://web.stanford.edu/class/me200c/tutorial_90/09_modules.html" target="_blank">Acesse aqui</a>) 
 
 [^1]: No Fortran 90, versão utilizada aqui (a mais recente é o Fortran 2023), é válido utilizar o <i>underscore</i>, "_", além de outros caracteres como as aspas duplas (") e o ponto e vírgula (;).
 [^2]: No FORTRAN 77, os nomes das variáveis só podiam ter no máximo seis caracteres (letras ou dígitos)!
 [^3]: Nas versões mais antigas do FORTRAN (formato fixo), escrever "C", "c" ou "*" na primeira coluna reservava a linha para comentários.
-[^4]: Em todos os casos os operadores aritméticos devem ser incluídos. Por exemplo, a escrita ``X = C(A+B)`` está errada em FORTRAN. Deve-se escrever ``X = C * (A+B)``. 
+[^4]: Em todos os casos os operadores aritméticos devem ser incluídos. Por exemplo, a escrita ``X = C(A+B)`` está errada em Fortran. Deve-se escrever ``X = C * (A+B)``. 
 [^5]: Desde o Fortran 90 é possível escrever os operadores relacionais com símbolos (``==``, ``/=``, ``>``, ``<``, ``>=`` e ``<=``) no lugar de ``.EQ.``, ``.NE.``, ``.GT.``, ``.LT.``, ``.GE.`` e ``.LE.``.
+[^6]: No Fortran 90 e no Fortran 95, os construtores de vetores eram escritos com ``(/`` e ``/)``, como em ``(/ 1, 2, 3 /)``; a notação com colchetes foi introduzida no Fortran 2003. Os compiladores atuais aceitam ambas as formas.
