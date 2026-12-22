@@ -78,6 +78,14 @@ Desde o ENIAC, muitas transformações ocorreram para que chegássemos ao estado
 
 ## Hardware e software
 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/5e/JohnvonNeumann-LosAlamos.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>John von Neumann, imigrante húngaro, trabalhou no projeto Manhattan ao lado de Teller e Oppenheimer. Fotografia disponibilizada pelo Laboratório de Los Alamos, via <a href="https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.gif" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
 Denominamos <b>hardware</b> ("equipamento") como toda a estrutura física do computador, formada por diversos componentes. Embora múltiplas <b>arquiteturas</b> de computador existam, a discutida a seguir será a arquitetura de von Neumann (proposta pelo matemático John von Neumann em 1945, no relatório sobre o computador EDVAC), a mais utilizada atualmente, escolhida por sua simplicidade. 
 
 O que são estes componentes? Em nossos computadores, estes são <b>dispositivos de dois estados</b>. Um dispositivo de dois estados pode assumir apenas duas configurações, apenas uma por vez. A esta categoria pertencem, portanto, lâmpadas elétricas, chaves eletrônicas e outros circuitos simples. Um computador é formado por componentes de dois estados em razão da simplicidade de sua construção. Este emprego justifica a escolha do sistema binário de representação numérica, ao invés da base-10 de uso corrente (escolhida nos antigos computadores mecânicos como os de Babbage e até mesmo no ENIAC; o binário se consolidou em projetos posteriores, como o EDVAC). 
@@ -86,11 +94,27 @@ O sistema binário (ou "de base 2") é chamado assim pois utiliza apenas dois d�
 
 Explicados os componentes básicos de um computador e sua linguagem de preferência em razão desses componentes básicos, podemos nos aprofundar em suas demais partes.
 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/c/c9/ENIAC_Penn2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Fotografia do verso de um painel do ENIAC, repleto de tubos de vácuo. Estas estruturas eram a memória de trabalho do computador. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:ENIAC_Penn2.jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
 Todo computador possui uma <b>memória</b> (ou <b>memória de trabalho</b>) para guardar instruções em curso e os dados necessários para sua execução. Além disso, duas outras unidades ainda existem: a <b>unidade lógica e aritmética</b> (ULA) realiza cálculos simples (as quatro operações) e operações lógicas (comparações, E, OU, NÃO), enquanto a <b>unidade de controle</b> coordena o funcionamento da ULA e da memória, trazendo as instruções da memória e direcionando-as para a execução. A unidade de controle e a ULA formam a <b>unidade central de processamento</b> do computador, conhecida popularmente pela sua sigla anglófona: CPU, que se comunica com a memória. 
 
 Nota-se que todo dispositivo que permite a entrada de informações no computador é chamado <b>dispositivo de entrada</b> enquanto todos aqueles que permitem a escrita de informação para algum meio externo são chamados <b>dispositivos de saída</b>. 
 
 Daqui podemos pensar que nosso computador está completo. Entretanto, surge um problema: e se quisermos guardar alguma informação no computador para uso futuro, que dure mesmo após a máquina ser desligada? Para solucioná-lo, introduzimos a <b>memória permanente</b> do computador: os dados são escritos em algum dispositivo, geralmente em meios magnéticos ou de estado sólido, que permite seu armazenamento a longo prazo e leitura pelo computador quando estes forem necessários.
+
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d7/Magnetic-tape_data_storage.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Diferentes dispositivos de armazenamento por meio de fitas magnéticas. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Magnetic-tape_data_storage.jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 Atualmente, os maiores representantes dessa memória são os discos rígidos (HDD, <i>Hard Disk Drive</i>) e os discos de estado sólido (SSD, <i>Solid State Drive</i>). No passado, CDs, disquetes e fitas magnéticas foram amplamente utilizados como memória permanente de computadores. Dessa forma, podemos contrastar a memória permanente com a memória padrão do computador previamente comentada, denominada <b>memória volátil</b>.
 
@@ -103,6 +127,14 @@ Perceba que para enviar instruções para um computador precisamos escrever <b>p
 # Programação
 
 Para escrever programas para um computador precisamos utilizar as chamadas <b>linguagens de programação</b>. A utilidade destas linguagens reside em adicionar uma certa camada de abstração entre o computador — que "compreende" apenas binário, como discutido anteriormente — e a mente humana: os primeiros programadores tiveram que aprender binário. 
+
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/0/07/Fortran_acs_cover.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Capa do primeiro manual de FORTRAN publicado no mundo, datado de 1956. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Fortran_acs_cover.jpeg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 A linguagem presente nesse documento foi a primeira linguagem de alto nível amplamente utilizada no mundo. FORTRAN (<i>FORmula TRANslator</i>, "tradutor de fórmulas") foi desenvolvida na IBM por uma equipe liderada por John Backus, com manual publicado em 1956 e primeiro compilador entregue em 1957.
 
@@ -149,6 +181,14 @@ PARAR EXECUÇÃO
 
 # Seu primeiro contato com Fortran
 
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/a/a2/Saturn_Apollo_Program_%286760629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Fortran foi e ainda é a linguagem padrão para muitas tarefas científicas: a NASA foi (e em partes ainda é) uma grande utilizadora da linguagem. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Saturn_Apollo_Program_(6760629).jpg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
 Previamente comentamos sobre a diferença da linguagem humana para a chamada <b>linguagem de máquina</b>, o binário. Esta tradução é feita por programas especiais chamados <b>compiladores</b>, que recebem o código-fonte, escrito por um humano, e produzem seu equivalente em binário para execução. 
 
 Nota-se que algumas linguagens modernas, como o Python, são <b>interpretadas</b> ao invés de compiladas: o programa <b>interpretador</b> lê o código-fonte durante a execução e o traduz — instrução a instrução, ou por meio de uma representação intermediária chamada <i>bytecode</i> — em operações executadas pela máquina. Embora isso permita uma grande versatilidade, a perda de performance frente às linguagens compiladas como C ou Fortran torna algumas aplicações inviáveis para o uso desse gênero de linguagens (bibliotecas como o NumPy contornam parte do problema ao executar código compilado por baixo dos panos). 
@@ -174,6 +214,10 @@ Vale notar que ao escrevermos um código em Fortran, o compilador não irá dife
 ## Formato fixo e formato livre
 
 O FORTRAN 77 utiliza o chamado <b>formato fixo</b>, herdado dos cartões perfurados de 80 colunas: as colunas 1 a 5 são reservadas para rótulos numéricos (e a coluna 1 para comentários, com "C" ou "*"); um caractere qualquer diferente de espaço ou zero na coluna 6 indica que a linha continua a anterior; os comandos são escritos entre as colunas 7 e 72; e o que passar da coluna 72 é ignorado. A partir do Fortran 90, existe também o <b>formato livre</b>, sem restrição de colunas, com comentários iniciados por ``!`` e continuação de linha com ``&`` no fim da linha.
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d0/Fortran_punch_card_ESA.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+<i>Cartão perfurado da Agência Espacial Europeia com código FORTRAN datado da década de 70. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Fortran_punch_card_ESA.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
 Os exemplos destas notas estão em formato livre. Ao copiar código de livros de FORTRAN 77, será preciso adaptá-lo. Em geral, os compiladores tratam arquivos ``.f`` como formato fixo e arquivos ``.f90`` como formato livre.
 
