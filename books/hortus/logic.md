@@ -41,9 +41,9 @@ Ao voltarmos nossos olhos para as proposições compostas mais simples, podemos 
 
 $$
 \begin{align*}
-    C:\text{ Eu irei ao cinema} \\
-    T:\text{ Eu irei ao teatro} \\ 
-    C \land T: \text{ Eu irei ao cinema e ao teatro}
+    &C:\text{ Eu irei ao cinema} \\
+    &T:\text{ Eu irei ao teatro} \\ 
+    &C \land T: \text{ Eu irei ao cinema e ao teatro}
 \end{align*}
 $$
 
@@ -51,17 +51,17 @@ A disjunção é o resultado da relação de duas proposições por meio do cone
 
 $$
 \begin{align*}
-    C:\text{ Amanhã choverá} \\
-    V:\text{ Amanhã o prefeito virá à cidade} \\ 
-    C \lor V: \text{ Amanhã choverá ou o prefeito virá à cidade}
+    &C:\text{ Amanhã choverá} \\
+    &V:\text{ Amanhã o prefeito virá à cidade} \\ 
+    &C \lor V: \text{ Amanhã choverá ou o prefeito virá à cidade}
 \end{align*}
 $$
 
 $$
 \begin{align*}
-    P:\text{ Fillipe é paraibano} \\
-    A:\text{ Fillipe é alagoano} \\ 
-    P \oplus A: \text{ Fillipe é paraibano ou Fillipe é alagoano}
+    &P:\text{ Fillipe é paraibano} \\
+    &A:\text{ Fillipe é alagoano} \\ 
+    &P \oplus A: \text{ Fillipe é paraibano ou Fillipe é alagoano}
 \end{align*}
 $$
 
@@ -69,9 +69,9 @@ Caso duas proposições $A$ e $B$ estejam organizadas da forma "Se $A$, então $
 
 $$
 \begin{align*}
-    C:\text{ Amanhã choverá} \\
-    F:\text{ A calçada ficará molhada} \\ 
-    C \rightarrow F: \text{ Se amanhã choverá, então a calçada ficará molhada}
+    &C:\text{ Amanhã choverá} \\
+    &F:\text{ A calçada ficará molhada} \\ 
+    &C \rightarrow F: \text{ Se amanhã choverá, então a calçada ficará molhada}
 \end{align*}
 $$
 
@@ -79,9 +79,9 @@ Uma <b>bicondicional</b> é formada por proposições $A$ e $B$ na forma "$A$ se
 
 $$
 \begin{align*}
-    A:\text{ Dois é um número primo} \\
-    B:\text{ Dois não possui outros divisores além de um e ele próprio} \\ 
-    A \iff B: \text{ Dois é um número primo se, e somente se, dois não possui outros divisores além de um e ele próprio}
+    &A:\text{ Dois é um número primo} \\
+    &B:\text{ Dois não possui outros divisores além de um e ele próprio} \\ 
+    &A \iff B: \text{ Dois é um número primo se, e somente se, dois não possui outros divisores além de um e ele próprio}
 \end{align*}
 $$
 
@@ -89,8 +89,8 @@ Por fim, a <b>negação</b> não relaciona duas proposições, mas sim nega a af
 
 $$
 \begin{align*}
-    P:\text{ Eu gosto de macarrão} \\
-    \lnot P: \text{ Não é verdade que eu gosto de macarrão}
+    &P:\text{ Eu gosto de macarrão} \\
+    &\lnot P: \text{ Não é verdade que eu gosto de macarrão}
 \end{align*}
 $$
 
@@ -118,7 +118,7 @@ Abaixo estão, como exemplo, algumas tabelas verdade para algumas proposições 
 | F | V | V | V | V | V |
 | F | F | V | V | F | V |
 
-| $P$ | $Q$ | $\lnot P$ | $P \oplus Q$ | $\lnot P \oplus Q$ | $(P \oplus Q) \rightarrow (\lnot P \oplus Q) |
+| $P$ | $Q$ | $\lnot P$ | $P \oplus Q$ | $\lnot P \oplus Q$ | $(P \oplus Q) \rightarrow (\lnot P \oplus Q)$ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | V | V | F | F | V | V |
 | V | F | F | V | F | F |
