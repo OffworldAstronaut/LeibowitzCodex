@@ -28,7 +28,7 @@ Ao terminarmos nossa segunda escalada, conseguimos ver o vale do outro lado e, n
 
 <p style="text-align: center">⁂</p>
 
-Cada minuto daquela planície era insuportável. 
+<span title="O manuscrito a partir daqui se torna muito difícil de ler...">Cada minuto daquela planície era insuportável...</span>
 
 </aside>
 

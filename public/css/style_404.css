@@ -1,0 +1,111 @@
+:root {
+    color-scheme: light dark;
+
+    --bg: #f5f0e8;
+    --surface: #ede7d9;
+    --surface-hover: #e0d8c8;
+    --text: #1c1812;
+    --text-muted: rgba(28,24,18,0.75);
+    --border: rgba(28,24,18,0.15);
+    --link: #7a4f1e
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    color: var(--text);
+    background-image: url(../Tavernier_Jean_Mielot.jpg);
+}
+
+body::after { 
+    background-image: '';
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.error_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 460px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25),
+                inset 0 0 10px rgba(61,43,31,0.1);
+}
+
+h1, h2, .motto {
+    font-family: "Libertinus Math", Georgia, serif;
+    font-variant: small-caps;
+}
+
+h1 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+h2, .motto {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    margin: 10px 0;
+}
+
+.error_code {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.cat {
+    display: block;
+    width: 80%;
+    max-width: 200px;
+    height: auto;
+    margin: 15px 0;
+}
+
+.error_container > p {
+    line-height: 1.6;
+}
+
+.return_link {
+    background-color: var(--surface);
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 18px;
+    color: var(--link);
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--border);
+}
+
+.return_link:hover {
+    background-color: var(--surface-hover);
+}
+
+::selection {
+    background: var(--surface-hover);
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}

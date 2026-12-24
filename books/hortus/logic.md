@@ -94,7 +94,7 @@ $$
 \end{align*}
 $$
 
-Damos o nome <b>formalização</b> ao processo de tradução de proposições (relacionadas) para a linguagem formal que estamos estudando. Como visto anteriormente, nos servimos de letras latinas capitais, os símbolos associados a cada conectivo e os parênteses. Além disso, cada parêntese aberto deve ser fechado; os mais internos possuem maior prioridade na avaliação lógica. Quanto aos conectivos, sua disposição, em ordem decrescente de prioridade, é: $\lnot$; $\land$; $\lor$; $\rightarrow$ e $\leftarrow$. As proposições formalizadas são chamadas <b>fórmulas bem formadas</b>. 
+Damos o nome <b>formalização</b> ao processo de tradução de proposições (relacionadas) para a linguagem formal que estamos estudando. Como visto anteriormente, nos servimos de letras latinas capitais, os símbolos associados a cada conectivo e os parênteses. Além disso, cada parêntese aberto deve ser fechado; os mais internos possuem maior prioridade na avaliação lógica. Quanto aos conectivos, sua disposição, em ordem decrescente de prioridade, é: $\lnot$; $\land$; $\lor$; $\rightarrow$ e $\leftrightarrow$. As proposições formalizadas são chamadas <b>fórmulas bem formadas</b>. 
 
 # Tabelas-verdade 
 
@@ -111,7 +111,7 @@ Abaixo estão, como exemplo, algumas tabelas verdade para algumas proposições 
 | F | V | F | V | V | V | F |
 | F | F | F | F | F | V | V |
 
-| $P$ | $Q$ | $\lnot P$ | $P \rightarrow Q$ | $\lnot P \rightarrow Q$ | $(P \rightarrow Q) \lor (\not P \rightarrow Q)$ |
+| $P$ | $Q$ | $\lnot P$ | $P \rightarrow Q$ | $\lnot P \rightarrow Q$ | $(P \rightarrow Q) \lor (\lnot P \rightarrow Q)$ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | V | V | F | V | V | V |
 | V | F | F | F | V | V |
@@ -153,8 +153,8 @@ Proposições <b>tautológicas</b> (do grego <i>tautos</i>, "o mesmo") são semp
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | V | V | F | V | V | V |
 | V | F | F | F | F | V |
-| F | V | V | F | V | F |
-| F | F | V | F | V | F |
+| F | V | V | F | V | V |
+| F | F | V | F | V | V |
 
 Perceba pelo primeiro exemplo que podemos utilizar quantas proposições simples quisermos. Nossa única limitação é o papel.
 
