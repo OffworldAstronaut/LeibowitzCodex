@@ -206,9 +206,12 @@ function build() {
       restoreMath(rawHtml, stash)
     );
 
+    const isManuscript = data.layout === "manuscript";
+
     const page = fillTemplate(TEMPLATE, {
       CONTENT: html,
       TITLE: escapeHtml(title),
+      BOOK_CLASS: isManuscript ? "manuscript" : "",
     });
 
     const outPath = file.replace(BOOKS, OUT).replace(/\.md$/, ".html");
