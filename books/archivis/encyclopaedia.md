@@ -2,4 +2,5 @@
 layout: manuscript
 ---
 
-# Encyclopaedia
+# Encyclopædia
+

@@ -35,7 +35,7 @@ Corra, apresse-se, arme-se, e faça a vontade de Deus.
 
 <aside>
 
-![](https://upload.wikimedia.org/wikipedia/commons/3/31/Edwaert_Collier_-_Vanitas_-_Still_Life_with_Books_and_Manuscripts_and_a_Skull_-_Google_Art_Project.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/3/31/Edwaert_Collier_-_Vanitas_-_Still_Life_with_Books_and_Manuscripts_and_a_Skull_-_Google_Art_Project.jpg "Media Vita...")
 
 <i>"Tudo é vaidade". Pintura feita pelo irmão Bartolomeu de Finisterra. Inverno de 2875 AD.</i>
 

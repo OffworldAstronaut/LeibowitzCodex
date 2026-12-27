@@ -16,13 +16,13 @@ Isto, claro, foi há muitos anos atrás. Meus descentes de espírito não experi
 
 Muros pétreos circudavam nossa pequena chama. Não éramos nós a pequena lâmpada que deveria brilhar sobre toda a casa? Há muito tempo não vemos uma alma sequer! Não há mais cidades! Não há mais vilas! Não há mais quaisquer agrupamento de Adão sob o Sol! Fomos exterminados! Como poderemos viver num mundo deste, condenados a preservar o pouco do que sabemos contra o infinito que nunca poderemos saber... para ninguém? Como poderemos viver carregando o imenso peso de nossa transgressão? Será que iremos ensinar os Elementos de Filosofia para o Sol, as Leis de Ptolomeu para as árvores? 
 
-De que vale todo este suor e sangue? Em verdade... tudo. Estamos pagando os juros de nossa pena.
+De que vale todo este suor e sangue? Em verdade... tudo. Estamos <span class="marginalia" data-note="Ainda não há consenso teológico sobre a natureza do Diluvium Ignis." tabindex="0">pagando os juros</span> de nossa pena.
 
 </aside>
 
 <aside>
 
-![](https://upload.wikimedia.org/wikipedia/commons/6/6d/T.homas_Girtin_Lindisfarne_1798.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+![](https://upload.wikimedia.org/wikipedia/commons/6/6d/T.homas_Girtin_Lindisfarne_1798.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original "Dutos de água... aquedutos...?")
 
 <i>"Faísca". Óleo sobre tela. Bartolomeu de Finisterra. Inverno de 2877 AD.</i>
 
