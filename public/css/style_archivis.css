@@ -202,3 +202,46 @@ body.manuscript.dark {
   .manuscript .main { width: 100%; padding: 0; }
   .manuscript .book-content > aside:has(img) { break-inside: avoid; }
 }
+
+.manuscript .marginalia {
+    position: relative;
+    color: var(--manuscript-gold);
+    text-decoration: underline dotted;
+    text-underline-offset: 4px;
+    cursor: help;
+}
+
+.manuscript .marginalia::after {
+    content: attr(data-note);
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+
+    width: max-content;
+    max-width: min(300px, 80vw);
+    padding: 14px 18px;
+
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--manuscript-rule);
+    box-shadow: 0 4px 20px var(--shadow);
+
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.6;
+    text-align: left;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: 0.2s ease;
+    z-index: 100;
+}
+
+.manuscript .marginalia:hover::after,
+.manuscript .marginalia:focus::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
