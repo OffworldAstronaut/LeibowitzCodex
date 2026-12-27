@@ -10,7 +10,7 @@ Após as Completas, deu-se início ao Grande Silêncio. Instintivamente gesticul
 
 Lentamente girou o pequeno trinco. Estava só. Durante muitas luas adormecera tranquilamente naquela pequena cama, embora a palha do colchão incomodasse um pouco — tolerável, pois a outra opção seria estar vulnerável às nojentas criaturas que vagam nas fissuras das grossas paredes de pedra. Ultimamente, entretanto, seu espírito se recusava a adormecer. 
 
-Seus pensamentos flutuaram, cambalearam e depositaram-se sobre os campos. Mais especificamente, os campos de uva; as vinículas. Tão importante fruto, responsável pela produção do vinho, parte integral das Ofertas, parecia não vingar como deveria naquele ano.
+Seus pensamentos flutuaram, cambalearam e depositaram-se sobre os campos. Mais especificamente, os campos de uva; as videiras. Tão importante fruto, responsável pela produção do vinho, parte integral das Ofertas, parecia não vingar como deveria naquele ano.
 
 Mestre! Não temos vinho! Não temos vinho, Mestre! 
 

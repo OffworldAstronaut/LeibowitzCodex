@@ -93,7 +93,6 @@ body.manuscript.dark {
 .manuscript .nav-back button:hover { background: var(--surface-hover); }
 .manuscript a:focus-visible, .manuscript button:focus-visible {
   outline: 2px solid var(--manuscript-gold); outline-offset: 4px;
-  text-decoration: none;
 }
 .manuscript .book-content {
   padding-top: 0;
@@ -126,6 +125,7 @@ body.manuscript.dark {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .17em;
+  text-decoration: none;
 }
 
 .manuscript .book-content p:first-of-type::first-letter {
