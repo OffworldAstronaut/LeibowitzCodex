@@ -12,7 +12,7 @@ Ao folhear estes versos cuidadosamente no pergaminho, uma sensação aterradora 
 
 Novamente questionou-se sobre a natureza de Portugal. Forçou-se a lutar como Jacó contra o anjo de sua distração, que o desafiava a procurar a <a href="/books/archivis/encyclopaedia.html" target="_blank">enciclopédia</a> de Beato Leibowitz. Luz. Olhava para os vitrais da sala lentamente em busca de um pouco de meditação. Os finos raios dourados escorregavam lentamente pelas poeirentas correntes de ar da sala. Gostava da luz, sonhava com ela, com o dia que esta punição prometeica iria findar. 
 
-Seria justo considerar sua condição como punição? Tinha esperança que seu trabalho ajudaria almas; mentes futuras com corações renovados pelo Paráclito que <a href="https://upload.wikimedia.org/wikipedia/commons/5/5d/Castle_Bravo_Blast.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" target="_blank">incendiariam a Terra</a> com seu amor. Jacó perdeu a disputa, escorregou pelo fundo da salinha e, apoiando-se em um improvisado andaime, alcançou a enciclopédia. 
+Seria justo considerar sua condição como punição? Tinha esperança que seu trabalho ajudaria almas; mentes futuras com corações renovados pelo Paráclito que <a href="https://www.youtube.com/watch?v=T2I66dHbSRA" target="_blank">incendiariam a Terra</a> com seu amor. Jacó perdeu a disputa, escorregou pelo fundo da salinha e, apoiando-se em um improvisado andaime, alcançou a enciclopédia. 
 
 Portugal. Nome oficial: República Portuguesa. Pequeno país europeu localizado na chamada Península Ibérica. Possui como única fronteira terrestre a Espanha. Possui como longa fronteira marítima o Oceano Atlântico, o qual serviu como estímulo ao cultivo de excelentes habilidades de navegação. Os lusitanos lançaram-se ao mar em busca de... 
 
@@ -24,7 +24,7 @@ Fatigado e tomado por uma sensação de estupenda nulidade, sentou-se novamente 
 
 <aside>
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/13/Adalbert_Waagen_Klosterh%C3%BCgel_in_s%C3%BCdlicher_Landschaft.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/1/13/Adalbert_Waagen_Klosterh%C3%BCgel_in_s%C3%BCdlicher_Landschaft.jpg "A Esmeralda é linda, não é?")
 
 <i>Abadia de São Leibowitz vista da colina sul. Outono de 2675 AD. Pintura feita de forma conjunta pelo ateliê da Ordem.</i>
 

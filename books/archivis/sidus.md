@@ -1,3 +1,7 @@
+---
+layout: manuscript
+---
+
 # Sidus
 
 <aside>
@@ -32,10 +36,12 @@ Ao terminarmos nossa segunda escalada, conseguimos ver o vale do outro lado e, n
 
 </aside>
 
+<!--
 <aside>
 
-![](sidus.jpg)
+![](./sidus.jpg)
 
 <i></i>
 
 </aside>
+-->

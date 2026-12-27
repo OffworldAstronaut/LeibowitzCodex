@@ -1,3 +1,7 @@
+---
+layout: manuscript
+---
+
 # Litanie
 
 <aside>

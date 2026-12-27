@@ -1,3 +1,7 @@
+---
+layout: manuscript
+---
+
 # De Stellis Confluentibus
 
 <aside>

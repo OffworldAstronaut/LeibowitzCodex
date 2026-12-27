@@ -1,5 +1,4 @@
-/* Load after style_books.css. Opt in with <body class="manuscript">.
-   The existing .dark class remains the theme switch. */
+
 body.manuscript {
   color-scheme: light;
   --bg: #ede4d1;
@@ -94,6 +93,7 @@ body.manuscript.dark {
 .manuscript .nav-back button:hover { background: var(--surface-hover); }
 .manuscript a:focus-visible, .manuscript button:focus-visible {
   outline: 2px solid var(--manuscript-gold); outline-offset: 4px;
+  text-decoration: none;
 }
 .manuscript .book-content {
   padding-top: 0;
@@ -116,6 +116,7 @@ body.manuscript.dark {
   margin: 0 0 .7em;
   line-height: 1.75;
   overflow-wrap: break-word;
+  text-align: justify;
 }
 .manuscript .book-content > aside:not(:has(img)) > p + p {
   text-indent: 1.45em;
@@ -126,7 +127,7 @@ body.manuscript.dark {
   text-decoration-thickness: 1px;
   text-underline-offset: .17em;
 }
-/* Reset the book-wide drop-cap styling; apply only to the opening prose. */
+
 .manuscript .book-content p:first-of-type::first-letter {
   float: none;
   font-size: inherit;
@@ -147,7 +148,7 @@ body.manuscript.dark {
   padding: 0 .035em 0 0;
   text-shadow: none;
 }
-/* Plates: legacy image + italic caption, or an explicit figure/figcaption. */
+
 .manuscript .book-content > aside:has(> p > img, > img, > figure),
 .manuscript .book-content > figure {
   border-top: 4px double var(--manuscript-rule);
