@@ -34,6 +34,14 @@ Um verdadeiro copista deverá ser ágil como um gato. Enquanto fechamos a porta,
 
 <p style="text-align: center">⁂</p>
 
+Há bravura na lentidão e covardia na rapidez.
+
+<p style="text-align: center">⁂</p>
+
+Um bom escriba alcança sua missão pela técnica. Um excelente escriba alcança a técnica pela missão.
+
+<p style="text-align: center">⁂</p>
+
 Os antigos príncipes julgaram-se mais fortes do que aquele cuja espada expulsou-nos do Paraíso. Desta mesma espada foram vítimas.
 
 </aside>
@@ -42,6 +50,6 @@ Os antigos príncipes julgaram-se mais fortes do que aquele cuja espada expulsou
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/24/Manchester%2C_John_Rylands_Library_Ms_Greek_P_457_%28Papyrus_52%29_recto_John_18%2C_31-33.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original "Minhas palavras não passarão.")
 
-<i>Fragmento dos pophthegmata Patrum Ordinis Leibovicii datado de 2465. Escriba desconhecido.</i>
+<i>Fragmento dos Apophthegmata Patrum Ordinis Leibovicii datado de 2465. Escriba desconhecido.</i>
 
 </aside>
