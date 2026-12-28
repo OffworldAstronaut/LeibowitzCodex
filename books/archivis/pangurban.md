@@ -55,7 +55,7 @@ Sou escriba — a melhorar... <br>
 
 <aside>
 
-![](/books/archivis/pangurbanfull.jpeg "Mrrrow!")
+![](/books/archivis/images/pangurbanfull.jpeg "Mrrrow!")
 
 <i>Pangur Bán. Desenho feito pelo irmão Columba de Hibernia nas margens de seu Livro das Horas.</i>
 
