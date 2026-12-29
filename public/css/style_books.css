@@ -609,8 +609,7 @@ textarea,
     background: var(--selection-hl);
 }
 
-/* Drop Caps for main text */
-.book-content p:first-of-type::first-letter {
+.book-content > p:first-of-type::first-letter {
     font-family: "Libertinus Math", "Georgia", serif;
     font-weight: bold;
     float: left;
@@ -621,17 +620,6 @@ textarea,
     padding: 0.05em 0.08em 0 0.05em;
     color: var(--link);
     text-shadow: 1px 1px 0px var(--bg), 2px 2px 0px var(--border);
-}
-
-.book-content .footnotes p:first-of-type::first-letter {
-    float: none;
-    font-size: inherit;
-    line-height: inherit;
-    margin: 0;
-    padding: 0;
-    text-shadow: none;
-    font-weight: normal;
-    color: inherit;
 }
 
 @media (max-width: 480px) {
