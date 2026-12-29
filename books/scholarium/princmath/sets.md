@@ -1,144 +1,341 @@
-# Conjuntos 
+# Conjuntos
 
 # Introdução
 
-A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio é a sua importância fundamental na escrita da Matemática como conhecemos. De fato, toda a Matemática moderna é escrita nesta linguagem. 
+A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio reside em sua importância fundamental na escrita da Matemática como a conhecemos. De fato, a linguagem dos conjuntos permeia a Matemática moderna.
 
-É claro que, embora exista uma chamada <b>teoria dos conjuntos</b>, não iremos tratar dela aqui, preferindo uma abotdagem mais intuitiva. 
+É claro que, embora exista uma chamada <b>teoria dos conjuntos</b>, não iremos tratar dela aqui de maneira axiomática, preferindo uma abordagem mais intuitiva.
 
-Podemos introduzir a noção de conjuntos como uma coleção de objetos matemáticos, com estes objetos chamados <b>elementos</b> de um conjunto. Geralmente denotamos os conjuntos por letras maiúsculas, com os objetos mencionados préviamente <b>pertencendo</b> ($\in$) ou <b>não-pertencendo</b> ($\notin$) a um conjunto, isto é, sendo, ou não, um elemento deste. 
+Podemos introduzir a noção de conjunto como uma coleção de objetos matemáticos.
 
-A matemática moderna é escrita nessa linguagem por esta permitir tanto a precisão como a concisão necessárias. Por exemplo, ao invés de escrever "$x$ tal que $x$ é par", basta apenas escrever $x \in P$, com $P$ sendo o conjunto cujos elementos gozam da propriedade de serem pares, isto é, de serem divisíveis por dois. 
+<aside class="definition" data-title="Pertencimento">
 
-Ou seja, podemos representar as propriedades e as condições satisfeitas (ou não) de diversos objetos matemáticos com poucos símbolos! Além disso, os conjuntos possuem certas operações lógicas entre eles, como a <b>união</b> ou a <b>intersecção</b>, que permitem a administração e o estudo dessas propriedades e condições de forma cômoda.
-
-Como exemplo adicional de um conjunto, podemos citar o conjunto das soluções da equação $y^2 - 3y + 2 = 0$, ou, de outro modo, o conjunto de todos os números reais $y$ que satisfazem a condição imposta pela equação. Em linguagem de conjuntos, escrevemos 
-
-$$
-S = \{y \in \mathbb{R}|y^2 - 3y + 2 = 0\} = \{1, 2\}
-$$
-
-De tipos de conjuntos interessantes que valem nossa atenção inicial, podemos citar dois: os conjuntos unitários e o conjunto vazio. Chamamos <b>unitários</b> os conjuntos que possuem apenas um elemento, enquanto o conjunto <b>vazio</b> não possui elementos.
-
-Podemos facilmente representá-los pela propriedade lógica da <b>identidade</b> e pela <b>contradição</b>, respectivamente. Por exemplo, o conjunto de todos os elementos $x$ que são iguais a $x$ é unitário (pois apenas o próprio elemento matemático é igual a si próprio), enquanto o conjunto de todos os números que são pares e ímpares simultanemente é vazio, pois sua condição é uma contradição.
-
-# Inclusão
-
-Assim como podemos relacionar números ou outros objetos simples com conjuntos por uma relação de <b>pertencimento</b>, podemos relacionar conjuntos com outros conjuntos por uma relação de <b>inclusão</b>.
-
-Para introduzir a noção desta relação, vamos imaginar dois conjuntos $A$ e $B$. Se todo elemento de $A$ também for elemento de $B$, dizemos que $A$ <b>está contido em</b> ou então <b>é subconjunto de</b> $B$. Denotamos esta relação (de inclusão) por $A \subset B$. Por outro lado, quando $A$ não está contido em $B$, representados por $A \not\subset B$. 
-
-Desta relação podemos extrair algumas propriedades importantes. Dados três conjuntos $A$, $B$ e $C$, vale que: $A \subset A$, para todo $A$; se $A \subset B$ e $B \subset A$, então $A = B$; se $A \subset B$ e $B \subset C$, então $A \subset C$.
-
-Além disso, para todo conjunto $A$ temos que $\emptyset \subset A$ (o conjunto vazio é um subconjunto de qualquer outro). Esta propriedade motiva a definição de um chamado <b>subconjunto próprio</b>. Dizemos que um conjunto $A$ é um subconjunto próprio de um conjunto $B$ se, simultaneamente, $A \subset B$, $A \neq \emptyset$ e $A \neq B$.
-
-<aside>
-
-<b>Demonstração (o conjunto vazio é subconjunto de qualquer conjunto)</b> — Suponha, por hipótese, que isto é falso. Portanto, deve existir um conjunto tal que este não contenha o conjunto vazio. Logo, isso implica que há algum elemento do conjunto vazio que não pertence a um certo conjunto, entretanto, o conjunto vazio não possui elementos. Logo, temos que o conjunto vazio é subconjunto de qualquer conjunto, por absurdo.
+Os objetos de um conjunto são chamados <b>elementos</b> desse conjunto. Escrevemos $x \in A$ quando $x$ é um elemento de $A$ e $x \notin A$ quando $x$ não é um elemento de $A$.
 
 </aside>
 
+Geralmente denotamos os conjuntos por letras maiúsculas. A linguagem dos conjuntos permite tanto a precisão como a concisão necessárias à Matemática. Por exemplo, em vez de escrever "$x$ é um número inteiro par", basta escrever $x \in P$, com $P$ sendo o conjunto dos números inteiros pares, isto é, dos inteiros divisíveis por dois.
+
+Ou seja, podemos representar as propriedades e as condições satisfeitas (ou não) por diversos objetos matemáticos com poucos símbolos! Além disso, os conjuntos admitem certas operações, como a <b>união</b> ou a <b>intersecção</b>, que permitem a manipulação e o estudo dessas propriedades e condições de forma cômoda.
+
+<aside class="example" data-title="Conjunto de soluções de uma equação">
+
+Considere o conjunto das soluções reais da equação $y^2 - 3y + 2 = 0$, ou, de outro modo, o conjunto de todos os números reais $y$ que satisfazem a condição imposta pela equação. Em linguagem de conjuntos, escrevemos
+
+$$
+S = \{y \in \mathbb{R} \mid y^2 - 3y + 2 = 0\} = \{1, 2\}.
+$$
+
+</aside>
+
+Dentre os tipos de conjuntos que merecem nossa atenção inicial, podemos citar dois: os conjuntos unitários e o conjunto vazio.
+
+<aside class="definition" data-title="Conjuntos unitários e conjunto vazio">
+
+Chamamos <b>unitários</b> os conjuntos que possuem apenas um elemento. O conjunto <b>vazio</b>, denotado por $\emptyset$, não possui elementos.
+
+</aside>
+
+Podemos representá-los por meio de condições lógicas. Por exemplo, dado um número real fixo $a$, o conjunto de todos os números reais $x$ tais que $x = a$ é unitário, enquanto o conjunto de todos os números inteiros que são pares e ímpares simultaneamente é vazio, pois sua condição é uma contradição.
+
+$$
+\begin{align*}
+\{x \in \mathbb{R} \mid x = a\} &= \{a\} \\
+\{x \in \mathbb{Z} \mid x \text{ é par e ímpar}\} &= \emptyset
+\end{align*}
+$$
+
+# Inclusão
+
+Assim como podemos relacionar números ou outros objetos com conjuntos por uma relação de <b>pertencimento</b>, podemos relacionar conjuntos com outros conjuntos por uma relação de <b>inclusão</b>.
+
+<aside class="definition" data-title="Inclusão">
+
+Sejam $A$ e $B$ dois conjuntos. Se todo elemento de $A$ também for elemento de $B$, dizemos que $A$ <b>está contido em</b> ou então <b>é subconjunto de</b> $B$. Denotamos esta relação por $A \subset B$.
+
+$$
+A \subset B \iff \forall x\,(x \in A \implies x \in B)
+$$
+
+Por outro lado, quando $A$ não está contido em $B$, escrevemos $A \not\subset B$.
+
+</aside>
+
+<aside class="remark" data-title="Notação">
+
+Neste livro, empregamos $\subset$ para a inclusão em sentido amplo, admitindo a possibilidade de igualdade entre os conjuntos. É comum também encontrar o símbolo $\subseteq$ para expressar essa mesma relação.
+
+</aside>
+
+Desta relação podemos extrair algumas propriedades importantes.
+
+<aside class="proposition" data-title="Propriedades da inclusão">
+
+Dados três conjuntos $A$, $B$ e $C$, valem as seguintes propriedades:
+
+1. <b>Reflexividade:</b> $A \subset A$.
+2. <b>Antissimetria:</b> se $A \subset B$ e $B \subset A$, então $A = B$.
+3. <b>Transitividade:</b> se $A \subset B$ e $B \subset C$, então $A \subset C$.
+
+</aside>
+
+Além dessas propriedades, temos um caso particular da inclusão que merece nossa atenção.
+
+<aside class="proposition" data-title="Inclusão do conjunto vazio">
+
+O conjunto vazio é subconjunto de qualquer conjunto, isto é, $\emptyset \subset A$ para todo conjunto $A$.
+
+</aside>
+
+<aside class="proof" data-title="Inclusão do conjunto vazio">
+
+Suponhamos, por absurdo, que a proposição seja falsa. Portanto, deve existir um conjunto $A$ tal que $\emptyset \not\subset A$.
+
+Pela definição de inclusão, isso implica que existe algum elemento do conjunto vazio que não pertence a $A$. Entretanto, o conjunto vazio não possui elementos, o que constitui uma contradição.
+
+Logo, temos que $\emptyset \subset A$ para todo conjunto $A$.
+
+</aside>
+
+Uma vez que a inclusão admite a igualdade entre os conjuntos, é útil distinguirmos o caso em que um conjunto está contido em outro sem ser igual a este.
+
+<aside class="definition" data-title="Subconjunto próprio">
+
+Dizemos que um conjunto $A$ é um <b>subconjunto próprio</b> de um conjunto $B$ se, simultaneamente, $A \subset B$ e $A \neq B$. Denotamos essa relação por $A \subsetneq B$.
+
+</aside>
+
+Em particular, o conjunto vazio é um subconjunto próprio de todo conjunto não vazio.
+
 # Complementares
 
-Para começarmos a falar de complementares, temos que primeiro introduzir a noção de <b>conjunto universo</b>, geralmente denotado por $U$. Dizemos que o conjunto universo é um conjunto que fixamos e que contém todos os possíveis conjuntos e elementos de nossa consideração (por isso "Universo").
+Para começarmos a falar de complementares, temos que primeiro introduzir a noção de conjunto universo.
 
-Dessa forma, considere um conjunto $A \subset U$. Definimos o <b>conjunto complementar de $A$</b> ou simplesmente o <b>complementar</b> de $A$ como o conjunto formado por todos os elementos de $U$ que não estão em $A$. Podemos denotá-lo por $A^C$.
+<aside class="definition" data-title="Conjunto universo">
 
-Da complementaridade podemos verificar duas propriedades: todo conjunto é complementar de seu complementar; se um conjunto está contido em outro, seu complementar contém o complementar desse outro. 
+O <b>conjunto universo</b>, geralmente denotado por $U$, é um conjunto que fixamos e que contém todos os elementos de nossa consideração. Os conjuntos que consideramos nesse contexto são subconjuntos de $U$.
 
-Se utilizarmos da simbologia lógica, podemos expressar a primeira propriedade por $(A^C)^C = A$ e a segunda propriedade pela equivalência 
+</aside>
 
-$$
-A \subset B \iff B^C \subset A^C
-$$
+<aside class="definition" data-title="Complementar">
 
-Essa equivalência pode ser interepretada sob a visão das proposições lógicas. Sendo $P$ e $Q$ proposições, temos que vale 
+Considere um conjunto $A \subset U$. Definimos o <b>conjunto complementar de $A$</b>, ou simplesmente o <b>complementar</b> de $A$, como o conjunto formado por todos os elementos de $U$ que não estão em $A$. Denotamo-lo por $A^C$.
 
 $$
-P \implies Q \iff Q' \implies P'
+A^C = \{x \in U \mid x \notin A\}
 $$
 
-A afirmação $Q' \implies P'$ é chamada <b>contrapositiva</b> de $P \implies Q$. A utilização de contrapositiva pode ser útil na confecção de provas e visualização de teoremas. Por fim, como curiosidade, temos que $U^C = \emptyset$ e $\emptyset^C = U$.
+</aside>
+
+Da complementaridade podemos verificar duas propriedades: todo subconjunto de $U$ é o complementar de seu complementar e, caso um conjunto esteja contido em outro, seu complementar contém o complementar desse outro.
+
+<aside class="proposition" data-title="Propriedades da complementaridade">
+
+Sejam $A$ e $B$ subconjuntos de $U$. Valem as relações
+
+$$
+\begin{align*}
+(A^C)^C &= A \\
+A \subset B &\iff B^C \subset A^C.
+\end{align*}
+$$
+
+</aside>
+
+Esta última equivalência pode ser interpretada sob a visão das proposições lógicas. Sendo $P$ e $Q$ proposições, temos que vale
+
+$$
+(P \implies Q) \iff (\neg Q \implies \neg P).
+$$
+
+A afirmação $\neg Q \implies \neg P$ é chamada <b>contrapositiva</b> de $P \implies Q$. A utilização da contrapositiva pode ser útil na elaboração de demonstrações e na compreensão de teoremas.
+
+<aside class="remark" data-title="Complementares de U e do conjunto vazio">
+
+Relativamente ao universo $U$, temos que $U^C = \emptyset$ e $\emptyset^C = U$.
+
+</aside>
 
 # Reunião e intersecção
 
-Dados dois conjuntos $A$ e $B$, temos que a <b>reunião</b> ou <b>união</b> de $A$ e $B$ é o conjunto, denotado por $A \cup B$ que é formado por todos os elementos de $A$ e de $B$. Por outro lado, temos que o conjunto <b>intersecção</b> $A \cap B$ é formado por todos os elementos que estão simultaneamente em $A$ e em $B$. 
+<aside class="definition" data-title="Reunião e intersecção">
 
-É visível, portanto, que a união e a intersecção de conjuntos correspondem aos conectivos lógicos "ou" e "e". Como exemplo dessa relação, podemos construir o conjunto de todos os números naturais primos que também satisfazem $x^2 = 4$. 
+Dados dois conjuntos $A$ e $B$, temos que a <b>reunião</b> ou <b>união</b> de $A$ e $B$ é o conjunto, denotado por $A \cup B$, formado por todos os elementos que estão em $A$ ou em $B$ (ou em ambos).
 
-$$
-\begin{align*}
-    P &= \text{conjunto dos naturais primos} = \{1, 2, 3, 5, 7, 11, 13, 17, ...\} \\ 
-    Q &= \text{conjunto dos naturais que satisfazem a equação dada} = \{2\} \\
-    P \cap Q &= \{2\}
-\end{align*}
-$$
-
-Discorrendo um pouco sobre as propriedades das operações de união e intersecção, podemos ver que elas são comutativas e também associativas, valendo as relações 
+Por outro lado, o conjunto <b>intersecção</b>, denotado por $A \cap B$, é formado por todos os elementos que estão simultaneamente em $A$ e em $B$.
 
 $$
 \begin{align*}
-    A \cap B &= B \cap A \\ 
-    A \cup B &= B \cup A \\ 
-    (A \cup B) \cup C &= A \cup (B \cup C) \\
-    (A \cap B) \cap C &= A \cap (B \cap C)
+A \cup B &= \{x \mid x \in A \lor x \in B\} \\
+A \cap B &= \{x \mid x \in A \land x \in B\}
 \end{align*}
 $$
 
-Cada operação também é distributiva em relação a outra, valendo 
+</aside>
+
+É visível, portanto, que a união e a intersecção de conjuntos correspondem aos conectivos lógicos "ou" (inclusivo) e "e".
+
+<aside class="example" data-title="Intersecção de dois conjuntos">
+
+Vamos construir o conjunto de todos os números naturais primos que também satisfazem a equação $x^2 = 4$.
+
+Seja $P$ o conjunto dos números naturais primos e $Q$ o conjunto dos números naturais que satisfazem a equação dada. Temos que
 
 $$
 \begin{align*}
-    A \cap (B \cup C) &= (A \cap B) \cup (A \cap C) \\ 
-    A \cup (B \cap C) &= (A \cup B) \cap (A \cup C) 
+P &= \{2, 3, 5, 7, 11, 13, 17, \ldots\} \\
+Q &= \{2\} \\
+P \cap Q &= \{2\}.
 \end{align*}
 $$
 
-Além disso, valem a equivalência
+</aside>
 
-$$
-A \cup B = B \iff A \subset B \iff A \cap B = A
-$$
+Discorrendo um pouco sobre as propriedades das operações de união e intersecção, podemos ver que elas são comutativas e também associativas.
 
-e as implicações 
+<aside class="proposition" data-title="Comutatividade e associatividade">
+
+Dados três conjuntos $A$, $B$ e $C$, valem as relações
 
 $$
 \begin{align*}
-    A \subset B &\implies A \cup C \subset B \cup C \\ 
-    A \subset B &\implies A \cap C \subset B \cap C
+A \cap B &= B \cap A \\
+A \cup B &= B \cup A \\
+(A \cup B) \cup C &= A \cup (B \cup C) \\
+(A \cap B) \cap C &= A \cap (B \cap C).
 \end{align*}
 $$
 
-para todo conjunto $C$.
+</aside>
 
-Por fim, temos as chamadas <b>relações de De Morgan</b>, formalizadas pelo matemático inglês Augustus De Morgan. Sendo $A$ e $B$ conjuntos contidos no conjunto universo $U$, valem as relações 
+Cada operação também é distributiva em relação à outra.
+
+<aside class="proposition" data-title="Distributividade">
+
+Dados três conjuntos $A$, $B$ e $C$, valem as relações
 
 $$
 \begin{align*}
-    (A \cup B)^C &= A^C \cap B^C \\ 
-    (A \cap B)^C &= A^C \cup B^C
+A \cap (B \cup C) &= (A \cap B) \cup (A \cap C) \\
+A \cup (B \cap C) &= (A \cup B) \cap (A \cup C).
 \end{align*}
 $$
 
-que, na lógica proposicional, equivalem às proposições
+</aside>
+
+As operações de união e intersecção também permitem expressar a relação de inclusão.
+
+<aside class="proposition" data-title="União, intersecção e inclusão">
+
+Dados dois conjuntos $A$ e $B$, vale a equivalência
+
+$$
+A \cup B = B \iff A \subset B \iff A \cap B = A.
+$$
+
+Além disso, para todo conjunto $C$, valem as implicações
 
 $$
 \begin{align*}
-    \neg(P \lor Q) &\iff \neg P \land \neg Q \\ 
-    \neg(P \land Q) &\iff \neg P \lor \neg Q
+A \subset B &\implies A \cup C \subset B \cup C \\
+A \subset B &\implies A \cap C \subset B \cap C.
 \end{align*}
 $$
 
-# Igualdade 
+</aside>
 
-Por fim, é interessante discorrer um pouco sobre a noção de igualdade. Dos axiomas da lógica matemática, sabemos que um objeto é somente igual a si próprio. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ são apenas símbolos diferentes para expressar o mesmo objeto.
+Por fim, temos as chamadas <b>relações de De Morgan</b>, assim denominadas em referência ao matemático inglês Augustus De Morgan.
 
-Embora possa parecer pedantismo, tal esclarecimento é importante por questões de clareza de raciocínio. Por exemplo, dizer que dois ângulos são <b>iguais</b> indica na verdade que os "ângulos" na verdade são o mesmo, enquanto dizer que dois ângulos são <b>congruentes</b> indica que estes possuem a mesma medida.
+<aside class="theorem" data-title="Leis de De Morgan">
 
-Dessa relação de igualdade temos também algumas propriedades. A primeira é a chamada <b>reflexividade</b>, em que um objeto $a$ é igual a ele mesmo, sempre ($a = a$). A segunda é chamada simetria, expressa pela implicação $a = b \implies b = a$. Por fim, a última é chamada <b>transitividade</b>, expressa por $a = b$ e $b = c \implies a = c$; se um objeto é igual a outro e este outro é igual a um terceiro, então o primeiro é igual ao terceiro. 
+Sendo $A$ e $B$ conjuntos contidos no conjunto universo $U$, valem as relações
 
-A transitividade foi expressa como uma das noções básicas (axiomas) da geometria por Euclides, em seu famoso livro <i>Os Elementos</i>, escrito há mais de 2.000 anos.
+$$
+\begin{align*}
+(A \cup B)^C &= A^C \cap B^C \\
+(A \cap B)^C &= A^C \cup B^C.
+\end{align*}
+$$
 
-# Referências 
+</aside>
+
+Para demonstrarmos estas relações, podemos recorrer às leis de De Morgan da lógica proposicional, expressas pelas equivalências
+
+$$
+\begin{align*}
+\neg(P \lor Q) &\iff \neg P \land \neg Q \\
+\neg(P \land Q) &\iff \neg P \lor \neg Q.
+\end{align*}
+$$
+
+<aside class="proof">
+
+Seja $x \in U$. Aplicando as equivalências lógicas acima, temos, para a primeira relação,
+
+$$
+\begin{align*}
+x \in (A \cup B)^C
+&\iff x \notin A \cup B \\
+&\iff x \notin A \land x \notin B \\
+&\iff x \in A^C \land x \in B^C \\
+&\iff x \in A^C \cap B^C.
+\end{align*}
+$$
+
+E para a segunda relação,
+
+$$
+\begin{align*}
+x \in (A \cap B)^C
+&\iff x \notin A \cap B \\
+&\iff x \notin A \lor x \notin B \\
+&\iff x \in A^C \lor x \in B^C \\
+&\iff x \in A^C \cup B^C.
+\end{align*}
+$$
+
+Como essas equivalências valem para todo elemento de $U$, seguem as duas igualdades.
+
+</aside>
+
+# Igualdade
+
+Por fim, é interessante discorrer um pouco sobre a noção de igualdade. Sabemos que a igualdade exprime a identidade entre objetos matemáticos. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ designam o mesmo objeto.
+
+Embora possa parecer pedantismo, tal esclarecimento é importante por questões de clareza de raciocínio. Por exemplo, dois ângulos considerados como objetos geométricos distintos podem ser <b>congruentes</b> por possuírem a mesma medida, sem que sejam o mesmo objeto. Nesse caso, são iguais as suas medidas.
+
+<aside class="proposition" data-title="Propriedades da igualdade">
+
+Dados objetos matemáticos $a$, $b$ e $c$, a igualdade possui as seguintes propriedades:
+
+1. <b>Reflexividade:</b> $a = a$.
+2. <b>Simetria:</b> $a = b \implies b = a$.
+3. <b>Transitividade:</b> $(a = b \land b = c) \implies a = c$.
+
+</aside>
+
+A transitividade pode ser reconhecida em uma das noções comuns da geometria apresentadas por Euclides em seu famoso livro <i>Os Elementos</i>, escrito há mais de 2.000 anos.
+
+No caso particular dos conjuntos, a igualdade pode ser caracterizada por seus elementos.
+
+<aside class="remark" data-title="Igualdade entre conjuntos">
+
+Dois conjuntos são iguais se, e somente se, possuem exatamente os mesmos elementos, isto é,
+
+$$
+A = B \iff \forall x\,(x \in A \iff x \in B).
+$$
+
+Esse princípio é conhecido, na teoria axiomática dos conjuntos, como <b>axioma da extensão</b>.
+
+Em termos da relação de inclusão, podemos expressá-lo por
+
+$$
+A = B \iff (A \subset B \land B \subset A).
+$$
+
+</aside>
+
+# Referências
 
 1. LIMA, Elon Lages et al. A Matemática do Ensino Médio. 11. ed. Rio de Janeiro: SBM, 2016. v. 1. (Coleção Professor de Matemática; 13). ISBN 978-85-8337-090-1.

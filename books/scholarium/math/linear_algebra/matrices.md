@@ -48,10 +48,10 @@ Sejam $A$ e $B$ matrizes $m \times n$. Denotamos a matriz soma por $C = A + B$, 
 $$
 A + B =
 \begin{pmatrix}
-a_{11} + b_{11} & a_{12} + b_{12} & ... & a_{1n} + b_{1n} \\
-a_{21} + b_{21} & a_{22} + b_{22} & ... & a_{2n} + b_{2n} \\
-... & ... & ... & ... \\
-a_{m1} + b_{m1} & a_{m2} + b_{m2} & ... & a_{mn} + b_{mn}
+a_{11} + b_{11} & a_{12} + b_{12} & \dots & a_{1n} + b_{1n} \\
+a_{21} + b_{21} & a_{22} + b_{22} & \dots & a_{2n} + b_{2n} \\
+\dots & \dots & \dots & \dots \\
+a_{m1} + b_{m1} & a_{m2} + b_{m2} & \dots & a_{mn} + b_{mn}
 \end{pmatrix}
 $$
 
@@ -214,17 +214,17 @@ $$
 \lambda A =
 \lambda
 \begin{pmatrix}
-a_{11} & a_{12} & ... & a_{1n} \\
-a_{21} & a_{22} & ... & a_{2n} \\
-... & ... & ... & ... \\
-a_{m1} & a_{m2} & ... & a_{mn}
+a_{11} & a_{12} & \dots & a_{1n} \\
+a_{21} & a_{22} & \dots & a_{2n} \\
+\dots & \dots & \dots & \dots \\
+a_{m1} & a_{m2} & \dots & a_{mn}
 \end{pmatrix}
 =
 \begin{pmatrix}
-\lambda a_{11} & \lambda a_{12} & ... & \lambda a_{1n} \\
-\lambda a_{21} & \lambda a_{22} & ... & \lambda a_{2n} \\
-... & ... & ... & ... \\
-\lambda a_{m1} & \lambda a_{m2} & ... & \lambda a_{mn}
+\lambda a_{11} & \lambda a_{12} & \dots & \lambda a_{1n} \\
+\lambda a_{21} & \lambda a_{22} & \dots & \lambda a_{2n} \\
+\dots & \dots & \dots & \dots \\
+\lambda a_{m1} & \lambda a_{m2} & \dots & \lambda a_{mn}
 \end{pmatrix}
 $$
 
@@ -298,7 +298,7 @@ As demais propriedades demonstram-se analogamente.
 Dadas duas matrizes $A_{m \times n}$ e $B_{n \times p}$, definimos o produto $A \cdot B$ (também denotado por $AB$) como uma operação que produz uma matriz $C_{m \times p}$ com termo geral
 
 $$
-c_{ik} = \sum_{j = 1}^n a_{ij} \cdot b_{jk} = a_{i1} \cdot b_{1k} + ... + a_{in} \cdot b_{nk}
+c_{ik} = \sum_{j = 1}^n a_{ij} \cdot b_{jk} = a_{i1} \cdot b_{1k} + \dots + a_{in} \cdot b_{nk}
 $$
 
 De forma mais visual, temos que cada elemento $c_{ik}$ da nova matriz é formado a partir da multiplicação (e soma) elemento a elemento da linha $i$ da matriz $A$ e da coluna $k$ da matriz $B$.
@@ -448,11 +448,11 @@ Perceba que o produto entre matrizes possui um elemento neutro. Esta matriz espe
 $$
 I_n =
 \begin{pmatrix}
-1 & 0 & 0 & ... & 0 \\
-0 & 1 & 0 & ... & 0 \\
-0 & 0 & 1 & ... & 0 \\
-... & ... & ... & ... & ... \\
-0 & 0 & 0 & ... & 1
+1 & 0 & 0 & \dots & 0 \\
+0 & 1 & 0 & \dots & 0 \\
+0 & 0 & 1 & \dots & 0 \\
+\dots & \dots & \dots & \dots & \dots \\
+0 & 0 & 0 & \dots & 1
 \end{pmatrix}_{n \times n}
 $$
 
@@ -751,9 +751,9 @@ Considere um sistema linear $S$ de $m$ equações e $n$ incógnitas, da forma
 $$
 S :
 \begin{cases}
-a_{11}x_1 + ... + a_{1n}x_n = b_1 \\
-... \\
-a_{m1}x_1 + ... + a_{mn}x_n = b_m
+a_{11}x_1 + \dots + a_{1n}x_n = b_1 \\
+\dots \\
+a_{m1}x_1 + \dots + a_{mn}x_n = b_m
 \end{cases}
 $$
 
@@ -762,18 +762,18 @@ Note que, se formarmos as matrizes
 $$
 A =
 \begin{pmatrix}
-a_{11} & a_{12} & ... & a_{1n} \\
-a_{21} & a_{22} & ... & a_{2n} \\
-... & ... & ... & ... \\
-a_{m1} & a_{m2} & ... & a_{mn} \\
+a_{11} & a_{12} & \dots & a_{1n} \\
+a_{21} & a_{22} & \dots & a_{2n} \\
+\dots & \dots & \dots & \dots \\
+a_{m1} & a_{m2} & \dots & a_{mn} \\
 \end{pmatrix} \text{ } \text{ }
 X =
 \begin{pmatrix}
-x_1 \\ x_2 \\ ... \\ x_n
+x_1 \\ x_2 \\ \dots \\ x_n
 \end{pmatrix} \text{ } \text{ }
 B =
 \begin{pmatrix}
-b_1 \\ b_2 \\ ... \\ b_m
+b_1 \\ b_2 \\ \dots \\ b_m
 \end{pmatrix}
 $$
 
@@ -841,7 +841,7 @@ Convém delimitar de forma clara a diferença entre um processo de Markov (o mod
 
 <aside>
 
-<b>Definição (Processo de Markov, Boldrini)</b> — Um processo aleatório de Markov é um processo que pode assumir estados $a_1, ..., a_r$ de tal modo que a probabilidade de transição de um estado $a_j$ para um estado $a_i$ seja $p_{ij}$, um número que só depende de $a_j$ e $a_i$.
+<b>Definição (Processo de Markov, Boldrini)</b> — Um processo aleatório de Markov é um processo que pode assumir estados $a_1, \dots, a_r$ de tal modo que a probabilidade de transição de um estado $a_j$ para um estado $a_i$ seja $p_{ij}$, um número que só depende de $a_j$ e $a_i$.
 
 </aside>
 
@@ -993,7 +993,7 @@ Uma aplicação interessante dos processos de Markov é o estudo de problemas qu
 
 Como exemplo, vamos representar por $G$ o gene dominante e por $g$ o gene recessivo. Pelos nossos conhecimentos de genética mendeliana, definimos indivíduos $GG$ como dominantes neste alelo, híbridos se forem $Gg$ e recessivos caso $gg$.
 
-Ao escrever o quadro de Punnett de cada um dos possíveis cruzamentos ($GG \times GG$, $gg \times gg$, ...) e calcular as probabilidades dos alelos genéticos resultantes (da prole), podemos construir a tabela abaixo (denotando indivíduos dominantes por $d$, recessivos por $r$ e híbridos por $h$).
+Ao escrever o quadro de Punnett de cada um dos possíveis cruzamentos ($GG \times GG$, $gg \times gg$, \dots) e calcular as probabilidades dos alelos genéticos resultantes (da prole), podemos construir a tabela abaixo (denotando indivíduos dominantes por $d$, recessivos por $r$ e híbridos por $h$).
 
 $$
 \begin{array}{c|c}

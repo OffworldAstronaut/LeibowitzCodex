@@ -162,9 +162,9 @@ Veja que nosso programa é geral e conciso, solucionando completamente o problem
 
 # Pseudocódigos
 
-Representar algoritmos antes de escrever o código que será enviado para o computador é indispensável para uma boa qualidade de trabalho, mantendo-o claro e eficiente. A razão para tal é que a representação prévia permite o rascunho e o planejamento efetivo do algoritmo, que poderá ser revisado indefinidas vezes. 
+Em nosso contexto de aprendizes programadores, representar algoritmos é indispensável. Essa necessidade é motivada pelos seus frutos: um algoritmo previamente estruturado antes de ser enviado ao computador acelera o processo de correção de possíveis erros, mantendo-o claro e eficiente.
 
-Existem diferentes maneiras de realizar essa representação. São duas as mais comuns: fluxogramas e pseudocódigos. Fluxogramas são diagramas estruturados que representam caminhos de decisão por meio de símbolos e setas, sendo úteis e visuais para programas menores. Entretanto, para problemas mais complexos, seu uso é desencorajado em razão de sua verbosidade em favor da abordagem estruturada do pseudocódigo. 
+Esta representação pode ser efetuada de diversas maneiras. Das existentes, duas se destacam: os fluxogramas e os pseudocódigos. Fluxogramas (uma aglutinação de "fluxo" e "diagrama") são diagramas que representam caminhos de decisão por meio de caixas e setas, sendo especialmente úteis para a representação de algoritmos mais curtos. Entretanto, para problemas mais complexos, seu uso é desencorajado em razão de sua verbosidade em favor da abordagem estruturada do pseudocódigo. 
 
 Os pseudocódigos representam os algoritmos pela utilização de frases curtas na linguagem usual (inglês, português, ...) para a escrita das instruções, cadeias de decisão e laços de repetição necessários num algoritmo. O algoritmo anterior para o problema de conversão de temperaturas pode ser considerado um pseudocódigo, embora não muito bem estruturado. Como segundo exemplo, podemos citar um pseudocódigo para um algoritmo que verifica a paridade de um número inteiro. 
 

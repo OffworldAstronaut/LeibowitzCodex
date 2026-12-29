@@ -21,6 +21,15 @@
     --table-header: light-dark(#e6dece, #26231e);
     --table-stripe: light-dark(#ede7d9, #1c1b19);
     --selection-hl: light-dark(#7a4f1e53, rgba(245, 222, 179, 0.292));
+
+    --ink-foundation: light-dark(#3d6048, #8fb89a);
+    --ink-result: light-dark(#843e35, #d59486);
+    --ink-example: light-dark(#3d546d, #91adcc);
+    --ink-commentary: light-dark(#8b6b37, #c8ad73);
+    --ink-exploration: light-dark(#655371, #bba5cc);
+    --ink-proof: light-dark(#555555, #b5b5b5);
+
+    --ink-tint: 5%;
 }
 
 body {
@@ -148,17 +157,171 @@ button:hover {
     display: block;
 }
 
+/* Common structure */
+
 aside,
 .callout-box-table,
 table {
+    --accent: var(--border);
+
     padding: 20px;
     margin: 24px auto;
-    border: 2px solid var(--border);
+    border: 2px solid var(--accent);
     background-color: var(--bg);
     box-shadow: 4px 4px 8px var(--shadow);
     max-width: 100%;
     min-width: 95%;
-    overflow-x: scroll;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+/* Intellectual families */
+
+aside.definition,
+aside.axiom,
+aside.postulate {
+    --accent: var(--ink-foundation);
+}
+
+aside.theorem,
+aside.proposition,
+aside.lemma,
+aside.corollary {
+    --accent: var(--ink-result);
+}
+
+aside.example {
+    --accent: var(--ink-example);
+}
+
+aside.remark {
+    --accent: var(--ink-commentary);
+}
+
+aside.exercise,
+aside.conjecture {
+    --accent: var(--ink-exploration);
+}
+
+aside.proof {
+    --accent: var(--ink-proof);
+}
+
+/* Intellectual block pigmentation */
+
+aside:is(
+    .definition,
+    .axiom,
+    .postulate,
+    .theorem,
+    .proposition,
+    .lemma,
+    .corollary,
+    .example,
+    .remark,
+    .exercise,
+    .conjecture,
+    .proof
+) {
+    background-color: color-mix(
+        in srgb,
+        var(--bg),
+        var(--accent) var(--ink-tint)
+    );
+}
+
+/* Individual headings and geometry */
+
+aside.definition {
+    --heading: "Definição";
+    border-width: 1px 1px 1px 5px;
+}
+
+aside.axiom {
+    --heading: "Axioma";
+    border-width: 4px 1px;
+}
+
+aside.postulate {
+    --heading: "Postulado";
+    border-width: 4px 1px;
+}
+
+aside.theorem {
+    --heading: "Teorema";
+    border: 5px double var(--accent);
+}
+
+aside.proposition {
+    --heading: "Proposição";
+    border: 2px solid var(--accent);
+}
+
+aside.lemma {
+    --heading: "Lema";
+    border: 1px dashed var(--accent);
+}
+
+aside.corollary {
+    --heading: "Corolário";
+    border: 1px solid var(--accent);
+}
+
+aside.proof {
+    --heading: "Demonstração";
+    border-width: 1px 0;
+    box-shadow: none;
+}
+
+aside.example {
+    --heading: "Exemplo";
+    border-width: 0 0 0 3px;
+    box-shadow: none;
+}
+
+aside.remark {
+    --heading: "Observação";
+    border-width: 0 0 0 1px;
+    box-shadow: none;
+}
+
+aside.exercise {
+    --heading: "Exercício";
+    border: 2px dotted var(--accent);
+    box-shadow: none;
+}
+
+aside.conjecture {
+    --heading: "Conjectura";
+    border: 2px dashed var(--accent);
+}
+
+/* Automatic headings */
+
+aside::before {
+    content: var(--heading, none);
+    display: block;
+    color: var(--accent);
+    font-variant: small-caps;
+    font-weight: bold;
+    font-size: 1.1em;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+}
+
+/* Automatic headings with descriptive titles */
+
+aside[data-title]:not([data-title=""])::before {
+    content: var(--heading, "") " — " attr(data-title);
+}
+
+/* End-of-proof symbol */
+
+aside.proof::after {
+    content: "□";
+    display: block;
+    text-align: right;
+    margin-top: 12px;
 }
 
 th,
