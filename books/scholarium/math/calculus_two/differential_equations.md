@@ -15,12 +15,12 @@ $$
 é uma equação diferencial de primeira ordem. Por outro lado, a equação 
 
 $$
-\dfrac{d^2}{dt^2} + \dfrac{dx}{dt} = 2x 
+\dfrac{d^2x}{dt^2} + \dfrac{dx}{dt} = 2x 
 $$
 
-é uma equação de segunda ordem. Equações diferenciais ainda podem ser de <b>variáveis separáveis</b> (ou não), <b>lineares</b> (ou não), <b>homogêneas</b> (ou não) e <b>parcais</b> (ou não). Para nossos propósitos, estamos tratando apenas de equações diferenciais <b>ordinárias</b>, isto é, com a derivada regular — a função buscada é de uma única variável. 
+é uma equação de segunda ordem. Equações diferenciais ainda podem, ou não, ser de <b>variáveis separáveis</b>, <b>lineares</b>, <b>homogêneas</b> e/ou <b>parcais</b>. Para nossos propósitos, estamos tratando apenas de equações diferenciais <b>ordinárias</b>, isto é, com a derivada que mais estamos acostumados — a função buscada é de uma única variável. 
 
-Equações deste gênero são praticamente onipresentes em diversas ciências, principalmente a Física ou a Química: o princípio fundamental da dinâmica, a equação de Schrödinger, a lei de Faraday e muitas outras descrições matemáticas de nosso mundo são realizadas por meio de equações diferenciais. Dessa forma, justifica-se o estudo profundo deste gênero de equações matemáticas.
+Equações deste gênero são praticamente onipresentes em diversas ciências, principalmente na Física ou na Química: o princípio fundamental da dinâmica, a equação de Schrödinger, a lei de Faraday e muitas outras descrições matemáticas de nosso mundo são realizadas por meio de equações diferenciais. Dessa forma, justifica-se o estudo profundo deste gênero de equações matemáticas.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cd/James_Clerk_Maxwell_Statue_Equations.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
@@ -34,13 +34,13 @@ $$
 \dfrac{dx}{dt} = g(t)h(x)
 $$
 
-com $g$ e $h$ funções definidas nos intervalos $I_1$ e $I_2$, respectivamente. Funções $x(t)$ soluções desta equação são definidas num certo intervalo $I$ contido em $I_1$, de forma que para todo $t \in I$, seja válido que 
+com $g$ e $h$ funções definidas nos intervalos $I_1$ e $I_2$, respectivamente. Soluções desta equação, funções $x(t)$, são definidas num certo intervalo $I$ contido em $I_1$, de forma que para todo $t \in I$, seja válido que 
 
 $$
 x'(t) = g(t)h(x(t))
 $$
 
-Equações desta forma podem ter soluções constantes ou não. Para estudo do primeiro caso, considere inicialmente a seguinte função: 
+Equações desta forma podem ter soluções constantes ou não. Para o estudo do primeiro caso, considere inicialmente a seguinte função: 
 
 $$
 x(t) = a, t \in I_1
@@ -52,7 +52,7 @@ $$
 g(t)h(a) = 0 
 $$
 
-Como $g(t) \neq 0$ em todo $I_1$, temos que $h(a) = 0$. Logo, podemos notar uma relação de equivalência: uma função $x(t) = a$ com $t \in I_1$ se, e somente se, $a$ for raíz de $h(x) = 0$. 
+Como $g(t) \neq 0$ em todo $I_1$, temos que $h(a) = 0$. Logo, podemos notar uma relação de equivalência: uma função $x(t) = a$, com $t \in I_1$, é solução se e somente se $a$ for raiz de $h(x) = 0$. 
 
 E no caso de soluções não-constantes? Como poderemos determiná-las? Para continuarmos nosso raciocínio, considere o seguinte teorema: 
 
@@ -68,7 +68,7 @@ com $g: I_1 \to \mathbb{R}$ e $h: I_2 \to \mathbb{R}$. Além disso, $g$ e $h'$ s
 
 </aside>
 
-Suponha, então, que $g$ e $h$ satisfaçam as condições impostas neste teorema. COmo poderemos encontrar essas soluções não-constantes? Para isso, imagine uma função $x = x(t)$ solução da equação diferenciam em foco.
+Suponha, então, que $g$ e $h$ satisfaçam as condições impostas neste teorema. Como poderemos encontrar essas soluções não-constantes? Para isso, imagine uma função $x = x(t)$ solução da equação diferencial em foco.
 
 Sabemos que 
 
@@ -94,7 +94,7 @@ $$
 H(x(t)) = G(t) + k 
 $$
 
-Como $h(x) \neq 0$ em todo o intervalo $J$, além de ser contínua, segue que $\dfrac{1}{h(x)}$ mantém o mesmo sinal neste mesmo intervalo $J$. Consequententemente, $H$ é injetora neste intervalo e, portanto, inversível. Denotando por $\bar{H}$ a função inversa de $H$ em $J$, vemos que é consequência da definição de $H$ como primitiva de $g$ que 
+Como $h(x) \neq 0$ em todo o intervalo $J$, além de ser contínua, segue que $\dfrac{1}{h(x)}$ mantém o mesmo sinal neste mesmo intervalo $J$. Consequentemente, $H$ é injetora neste intervalo e, portanto, inversível. Denotando por $\bar{H}$ a função inversa de $H$ em $J$, vemos que é consequência da definição de $H$ como primitiva de $g$ que 
 
 $$
 x(t) = \bar{H}(G(t) + k), t \in I 
@@ -143,7 +143,7 @@ $$
 \end{align*}
 $$
 
-Note que $g(t) = t$ e $h'(x) = 2x$, atendendo aos requerimentos do teorema e consequentemente, a última equivalência é válida, fornecendo a família de soluções não-constantes da EDO.
+Note que $g(t) = t$ e $h'(x) = 2x$ atendem aos requisitos do teorema e, consequentemente, a última equivalência é válida, fornecendo a família de soluções não-constantes da EDO.
 
 </aside>
 
@@ -157,7 +157,7 @@ $$
 
 com $f$ e $g$ contínuas e definidas num mesmo intervalo $I$. 
 
-Se $f(t) = 0$ no intervalo definido, a equação se reduz a 
+Se $f(t) = 0$ no intervalo $I$, a equação se reduz a 
 
 $$
 \dfrac{dx}{dt} = xg(t)
@@ -166,10 +166,16 @@ $$
 e, consequentemente, sua solução geral é da forma 
 
 $$
-\int \dfrac{dx}{dt} \ dt = \int xg(t) \ dt \iff x = ke^{\int g(t) \ dt}, k \in \mathbb{R}
+\begin{align*}
+\dfrac{1}{x}\dfrac{dx}{dt} = g(t), \quad x \neq 0 \iff&
+\int \dfrac{1}{x} \ dx = \int g(t) \ dt \\
+\ln|x| = \int g(t) \ dt + C 
+\iff&|x| = e^C e^{\int g(t) \ dt} \\
+x = ke^{\int g(t) \ dt}, \quad k=e^C &\in \mathbb{R}
+\end{align*}
 $$
 
-Caso $f(t) \neq 0$ em $I$, é interessante perceber que 
+Agora, caso $f(t) \neq 0$ em $I$, é interessante perceber que 
 
 $$
 \begin{align*}
@@ -188,8 +194,8 @@ Multiplicando ambos os membros pelo chamado <b>fator integrante</b> $e^{-\int g(
 
 $$
 \begin{align*}
-    \left[\dfrac{dx}{dt} - xg(t)\right]e^{-\int g(t) \ dt} = f(t) e^{-\int g(t) \ dt} &\iff \dfrac{d}{dt}\left(xe^{-\int g(t) \ dt}\right) = f(t) e^{-\int g(t) \ dt} \\ 
-    &\iff x = ke^{\int g(t) \ dt} + e^{\int g(t) \ dt} \cdot \int f(t) e^{-\int g(t) \ dt} \ dt, k \in \mathbb{R}
+    \left[\dfrac{dx}{dt} - xg(t)\right]e^{-\int g(t) \ dt} &= f(t) e^{-\int g(t) \ dt} \\\iff \dfrac{d}{dt}\left(xe^{-\int g(t) \ dt}\right) &= f(t) e^{-\int g(t) \ dt} \\ 
+    \iff x = ke^{\int g(t) \ dt} + e^{\int g(t) \ dt} \cdot& \int f(t) e^{-\int g(t) \ dt} \ dt, k \in \mathbb{R}
 \end{align*}
 $$
 
@@ -261,16 +267,16 @@ $$
 a_nr^n + a_{n-1}r^{n-1} + \dots + a_1r + a_0 = 0 
 $$
 
-Esta equação é chamada <b>auxiliar</b> foi facilita a resolução da equação diferencial associada a ela. Bom, por que uma equação característica possui essa forma e como determiná-la? Considere uma equação diferencial linear e homogênea 
+Esta equação é chamada <b>auxiliar</b> porque facilita a resolução da equação diferencial associada a ela. Bom, por que uma equação característica possui essa forma e como determiná-la? Considere uma equação diferencial linear e homogênea 
 
 $$
-a_n \dfrac{d^n x}{dt^n} + a_{n-1} \dfrac{d^{n-1} x}{dt^n} + \dots + a_1 \dfrac{dx}{dt} + a_0 x = 0 
+a_n \dfrac{d^n x}{dt^n} + a_{n-1} \dfrac{d^{n-1} x}{dt^{n-1}} + \dots + a_1 \dfrac{dx}{dt} + a_0 x = 0 
 $$
 
 Note que, se $x = e^{rt}$, $\dfrac{d^n x}{dt^n} = r^n e^{rt}$. Assim, substituindo esta função na equação, obtemos: 
 
 $$
-a_n r^n e^{rt} + a_{n-1}r^{n-1} e^{rt} + \dots + a_1re^{rt} + a_0 e^{rt} = 0 \iff e^{rx}(a_nr^n + a_{n-1}r^{n-1} + \dots + a_0) = 0 
+a_n r^n e^{rt} + a_{n-1}r^{n-1} e^{rt} + \dots + a_1re^{rt} + a_0 e^{rt} = 0 \iff e^{rt}(a_nr^n + a_{n-1}r^{n-1} + \dots + a_0) = 0 
 $$
 
 Como $e^{rt} \neq 0$, temos que a única solução é se 
@@ -285,7 +291,7 @@ Esta é a equação característica. Note que uma solução para esta equação 
 
 <aside>
 
-<b>Teorema</b> — Suponha $\lambda_1$ e $\lambda_2$ raízes reais da equação característica. Logo, se $\lambda_1 \neq \lambda_2$, a solução geral da equação diferencial homogênea correspondente é da forma 
+<b>Teorema</b> — Suponha que $\lambda_1$ e $\lambda_2$ sejam raízes reais da equação característica. Logo, se $\lambda_1 \neq \lambda_2$, a solução geral da equação diferencial homogênea correspondente é da forma 
 
 $$
 x = Ae^{\lambda_1 t} + Be^{\lambda_2 t}
@@ -315,7 +321,7 @@ $$
 Logo, 
 
 $$
-\dfrac{d^2 x}{dt^2} + b \dfrac{dx}{dt} + cx = 0 \iff \dfrac{d^2 x}{dt^2} - (\lambda_1 + \lambda_2)\dfrac{dx}{dt} + \lambda_1 \lambda_2 = 0 
+\dfrac{d^2 x}{dt^2} + b \dfrac{dx}{dt} + cx = 0 \iff \dfrac{d^2 x}{dt^2} - (\lambda_1 + \lambda_2)\dfrac{dx}{dt} + \lambda_1 \lambda_2 x = 0 
 $$
 
 que, por sua vez, é equivalente a 
@@ -333,7 +339,7 @@ $$
 onde $u = \dfrac{dx}{dt} - \lambda_1 x$. Como $u = k_2 e^{\lambda_2 t}$, $x = x(t)$ será solução da equação diferencial de segunda ordem se, e somente se, 
 
 $$
-\dfrac{dx}{dt} - \lambda_1 = k_2 e^{\lambda_2 t}
+\dfrac{dx}{dt} - \lambda_1 x = k_2 e^{\lambda_2 t}
 $$
 
 Consequentemente, $x = x(t)$ será solução se, e somente se, for da forma 
@@ -425,7 +431,7 @@ Logo, toda função $x(t)$ formada pela combinação linear entre as funções $
 
 </aside>
 
-Para começar, temos primeiro que mostrar que, se $x = x(t), t \in \mathbb{R}$ é uma solução, então $\exists k \in mathbb{R}$ constante tal que $\forall t$, 
+Para começar, temos primeiro que mostrar que, se $x = x(t)$, com $t \in \mathbb{R}$, é uma solução, então $\exists k \in \mathbb{R}$ constante tal que $\forall t$, 
 
 $$
 [x'(t)]^2 + \omega^2 [x(t)]^2 = k
@@ -462,7 +468,7 @@ $$
 Note que se $f(t)$ e $x(t)$ são soluções, então $f(t) - x(t)$ também será. Como visto acima, $\exists k \in \mathbb{R}$ tal que $\forall t \in \mathbb{R}$ vale 
 
 $$
-[f'(t) - x'(t)]^2 + \omega^2[f(t) - x(t)] = k
+[f'(t) - x'(t)]^2 + \omega^2[f(t) - x(t)]^2 = k
 $$
 
 Como $f(0) = x(0)$ e $f'(0) = x'(0)$, podemos ver que $k = 0$. Logo, 
@@ -521,16 +527,16 @@ $$
 
 quando as raízes de sua característica não são mais números reais, mas sim, complexos.
 
-Sabemos que se as raízes $\lambda$ da equação característica forem reais e distintas, isto é, da forma 
+Sabemos que, se as raízes $\lambda$ da equação característica forem reais e distintas, isto é, da forma 
 
 $$
-\lambda = \dfrac{-b \pm \sqrt{\Delta t}}{2}
+\lambda = \dfrac{-b \pm \sqrt{\Delta}}{2}
 $$
 
 a solução geral será da forma 
 
 $$
-x = Ae^{\dfrac{-b + \sqrt{\Delta}}{2}} + Be^{\dfrac{-b - \sqrt{\Delta}}{2}}
+x = Ae^{\left(\dfrac{-b + \sqrt{\Delta}}{2}\right)t} + Be^{\left(\dfrac{-b - \sqrt{\Delta}}{2}\right)t}
 $$
 
 ou, equivalentemente, 
@@ -542,7 +548,7 @@ $$
 Podemos verificar que, se $\Delta \gt 0$, 
 
 $$
-Ae^{\dfrac{\sqrt{\Delta}}{2}t} + Be^{-\dfrac{\sqrt{\Delta}}{2}}
+Ae^{\dfrac{\sqrt{\Delta}}{2}t} + Be^{-\dfrac{\sqrt{\Delta}}{2}t}
 $$
 
 é a solução geral da equação diferencial 
@@ -630,7 +636,7 @@ Consequentemente, mostramos que $g(t)$ é solução de $\dfrac{d^2x}{dt^2} + \le
 Calculando $f'(t)$ e $f''(t)$ e substituindo os termos necessários na equação diferencial de segunda ordem, obtemos: 
 
 $$
-\left(\dfrac{b^2}{4}e^{-\dfrac{b}{2}t} g(t) - be^{-\dfrac{b}{2}t} g'(t) + e^{-\dfrac{b}{2}t} g'(t)\right) + b\left(e^{-\dfrac{b}{2}t}\left(-\dfrac{b}{2}g(t) + g'(t)\right)\right) + c\left(e^{-\dfrac{b}{2}t} g(t)\right) = 0
+\left(\dfrac{b^2}{4}e^{-\dfrac{b}{2}t} g(t) - be^{-\dfrac{b}{2}t} g'(t) + e^{-\dfrac{b}{2}t} g''(t)\right) + b\left(e^{-\dfrac{b}{2}t}\left(-\dfrac{b}{2}g(t) + g'(t)\right)\right) + c\left(e^{-\dfrac{b}{2}t} g(t)\right) = 0
 $$
 
 que, após simplificações, se reduz à forma 
@@ -682,7 +688,7 @@ $$
 \lambda = -\gamma \pm \sqrt{\gamma^2 - \omega^2}
 $$
 
-À partir da comparação entre $\gamma^2$ e $\omega^2$, podemos categorizar o movimento resultante em três variedades. 
+A partir da comparação entre $\gamma^2$ e $\omega^2$, podemos categorizar o movimento resultante em três variedades. 
 
 Caso $\gamma^2 \lt \omega^2$, o movimento é dito <b>oscilatório amortecido</b> (ou <b>oscilatório subcrítico</b>). Como as raízes da equação característica são complexas nesse caso, possuindo a forma 
 
@@ -744,7 +750,7 @@ $$
 
 é a <b>equação homogênea</b> associada a anterior. 
 
-Nosso objetivo agora é mostrar que, caso $x_P = x_P(t), t \in I$ for uma solução particular desta equação não-homogênea, sua solução geral $x = x(t)$ será da forma 
+Nosso objetivo agora é mostrar que, caso $x_P = x_P(t)$, com $t \in I$, seja uma solução particular desta equação não homogênea, sua solução geral $x = x(t)$ será da forma 
 
 $$
 x = x_H + x_P
@@ -762,7 +768,7 @@ $$
 \dfrac{d^2}{dt^2}[x(t) - x_P(t)] + b\dfrac{d}{dt}[x(t) - x_P(t)] + c[x(t) - x_P(t)] = \left[\dfrac{d^2 x}{dt^2} + b\dfrac{dx}{dt} + cx(t)\right] - \left[\dfrac{d^2x_P}{dt^2} + b\dfrac{dx_P}{dt} + cx_P\right] = f(t) - f(t) = 0
 $$
 
-Por outro lado, se $x = x(t), t \in I$ for tal que $x(t) - x_P(t)$ é solução da homogênea correspondente, $x = x(t)$ será solução da equação de segunda ordem. Isto pode ser demonstrado da seguinte maneira: 
+Por outro lado, se $x = x(t)$, com $t \in I$, for tal que $x(t) - x_P(t)$ é solução da homogênea correspondente, então $x = x(t)$ será solução da equação de segunda ordem. Isto pode ser demonstrado da seguinte maneira: 
 
 $$
 \begin{align*}
@@ -780,13 +786,13 @@ $$
 x = x_H + x_P 
 $$
 
-com $x_H$ sendo a solução geral da homogênea correspondente e $x_P$ uma solução partícular da equação não-homogênea.
+com $x_H$ sendo a solução geral da homogênea correspondente e $x_P$ uma solução particular da equação não-homogênea.
 
-O problema principal agora está em como encontrar uma solução partícular $x_P$. Felizmente, algumas destas já foram tabeladas para alguns formatos de equações. Abaixo está reproduzida a tabela de GUIDORIZZI (2011).
+O problema principal agora está em como encontrar uma solução particular $x_P$. Felizmente, algumas destas já foram tabeladas para alguns formatos de equações. Abaixo está reproduzida a tabela de GUIDORIZZI (2011).
 
-| $f(t)$               | Solução partícular                                                                                                                                                                                                                                           |
+| $f(t)$               | Solução particular                                                                                                                                                                                                                                           |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| $a_0 e^{\alpha t}$   | Se $\alpha$ não é raíz da equação característica, $x_P = me^{\alpha t}$<br>Se $\alpha$ é raíz simples, $x_P = mte^{\alpha t}$<br>Se $\alpha$ é raíz dupla, $x_P = mt^2 e^{\alpha t}$                                                                         |
+| $a_0 e^{\alpha t}$   | Se $\alpha$ não é raiz da equação característica, $x_P = me^{\alpha t}$<br>Se $\alpha$ é raiz simples, $x_P = mte^{\alpha t}$<br>Se $\alpha$ é raiz dupla, $x_P = mt^2 e^{\alpha t}$                                                                         |
 | $P(t)$               | Se $c \neq 0$, $x_P = P_1(t)$ onde $P_1(t)$ é um polinômio de mesmo grau que $P$<br>Se $c = 0$ e $b \neq 0$, $x_P = tP_1(t)$                                                                                                                                 |
 | $a_0 \cos{\alpha t}$ | Se $b \neq 0$, $x_P = m\cos{\alpha t} + n\sin{\alpha t}$<br>Se $b = 0$ e se $\cos{\alpha t}$ não for solução da homogênea, $x_P = m\cos{\alpha t}$.<br>Se $b = 0$ e se $\cos{\alpha t}$ for solução da homogênea, $x_P = mt\cos{\alpha t} + nt\sin{\alpha t}$ |
 
