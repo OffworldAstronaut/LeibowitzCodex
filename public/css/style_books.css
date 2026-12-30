@@ -22,12 +22,19 @@
     --table-stripe: light-dark(#ede7d9, #1c1b19);
     --selection-hl: light-dark(#7a4f1e53, rgba(245, 222, 179, 0.292));
 
-    --ink-foundation: light-dark(#3d6048, #8fb89a);
+    --ink-foundation: light-dark(#843e35, #d59486);
     --ink-result: light-dark(#843e35, #d59486);
+    --ink-example: light-dark(#843e35, #d59486);
+    --ink-commentary: light-dark(#843e35, #d59486);
+    --ink-exploration: light-dark(#843e35, #d59486);
+    --ink-proof: light-dark(#843e35, #d59486);
+
+    /* Cores previamente usadas
+    --ink-foundation: light-dark(#3d6048, #8fb89a);
     --ink-example: light-dark(#3d546d, #91adcc);
     --ink-commentary: light-dark(#8b6b37, #c8ad73);
     --ink-exploration: light-dark(#655371, #bba5cc);
-    --ink-proof: light-dark(#555555, #b5b5b5);
+    --ink-proof: light-dark(#555555, #b5b5b5);*/
 
     --ink-tint: 5%;
 }
@@ -318,7 +325,7 @@ aside[data-title]:not([data-title=""])::before {
 /* End-of-proof symbol */
 
 aside.proof::after {
-    content: "□";
+    content: "◻";
     display: block;
     text-align: right;
     margin-top: 12px;
