@@ -59,9 +59,9 @@ Em alguns problemas, em especial alguns problemas físicos, pode ser uma boa dec
 
 <i>Representação de um sistema de coordenadas esférico.</i>
 
-<aside>
+<aside class="proof" data-title="Sistema de coordenadas esféricas">
 
-<b>Demonstração (sistema de coordenadas esféricas)</b> — Considere um vetor $\vec{w} \in \mathbb{R}^3$ com origem em $(0,0,0)$ de forma que $||\vec{w}|| = r$. Perceba que este vetor pode ser rotacionado tanto no plano $yz$ como paralelamente ao plano $xy$, formando uma esfera de raio $r$. 
+Considere um vetor $\vec{w} \in \mathbb{R}^3$ com origem em $(0,0,0)$ de forma que $||\vec{w}|| = r$. Perceba que este vetor pode ser rotacionado tanto no plano $yz$ como paralelamente ao plano $xy$, formando uma esfera de raio $r$. 
 
 Note que a projeção do vetor $\vec{w}$ no plano $xy$ forma uma circunferência de raio $r\sin{\phi}$. Portanto, os pontos das projeções de todas as possíveis rotações do vetor $\vec{w}$ são da forma
 
@@ -93,9 +93,9 @@ Dessa forma, o vetor $\vec{w}$ é da forma $\vec{w} = (r\sin{\phi}\cos{\theta}, 
 
 Seguindo uma lógica similar às coordenadas esféricas, podemos definir um vetor $\vec{w}$ e, a partir de suas projeções no eixo vertical e no plano $xy$, descrever suas coordenadas em um cilindro. 
 
-<aside>
+<aside class="proof" data-title="Coordenadas cilíndricas">
 
-<b>Demonstração (coordenadas cilíndricas)</b> — Considere um vetor $\vec{w} \in \mathbb{R}^3$ com origem em $(0,0,0)$ de forma que $||\vec{w}|| = d$. Perceba que, ao mantermos a coordenada vertical de $\vec{w}$ livre enquanto rotacionamos este vetor ao redor do eixo das alturas, podemos descrever um cilindro de raio $r$ e altura variável. 
+Considere um vetor $\vec{w} \in \mathbb{R}^3$ com origem em $(0,0,0)$ de forma que $||\vec{w}|| = d$. Perceba que, ao mantermos a coordenada vertical de $\vec{w}$ livre enquanto rotacionamos este vetor ao redor do eixo das alturas, podemos descrever um cilindro de raio $r$ e altura variável. 
 
 Se considerarmos o ângulo entre o vetor $\vec{w}$ e o plano $xy$ como $\gamma = 90 - \phi$ e, seguindo os passos da projeção no plano $xy$ da demonstração anterior, poderemos escrever as coordenadas do vetor $\vec{w}$ na forma 
 
@@ -164,17 +164,11 @@ Por fim, perceba que, embora as relações demonstradas foram para vetores no pl
 
 O produto escalar entre dois vetores $\vec{a}$ e $\vec{b}$, também chamado "produto interno", é denotado por $\vec{a} \cdot \vec{b}$ e lido como "'a' interno 'b'". Uma notação alternativa pode ser escrita utilizando parênteses estilizados: $\vec{a} \cdot \vec{b} = \langle \vec{a}, \vec{b} \rangle$. 
 
-Esta operação é definida como  a soma do produto coordenada a coordenada dos vetores. Em notação de somatório, podemos escrever: 
+Esta operação é definida[^1] como  a soma do produto coordenada a coordenada dos vetores. Em notação de somatório, podemos escrever: 
 
 $$
 \vec{a} \cdot \vec{b} = \langle \vec{a}, \vec{b} \rangle = \sum_{i=1}^{N}a_ib_i = a_1b_1 + a_2b_2 + ... + a_nb_n
 $$
-
-<aside>
-
-Perceba que essa definição não permite apenas o cálculo do produto escalar no plano, mas também entre vetores do espaço tridimensional ou, mais ainda, N-dimensional.
-
-</aside>
 
 Esta operação também pode ser escrita alternativamente como:
 
@@ -333,7 +327,7 @@ Vale notar ainda que em relação ao produto misto vale $(\vec{u} \times \vec{v}
 
 Por fim, é possível mostrar que o módulo do produto misto entre três vetores do espaço é numericamente igual ao volume do paralelepípedo definido por eles. 
 
-<aside>
+<aside class="proof" data-title="Produto misto como volume de paralelepípedo">
 
 <b>Demonstração (produto misto como volume de paralelepípedo)</b> — Dados três vetores $\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3$, vemos que o paralelepípedo formado por eles possui base de área $||\vec{u} \times \vec{v}||$ e altura $h = ||\vec{w}|| \cdot \cos(\alpha)$, com $\alpha$ sendo o ângulo formado entre o vetor $\vec{w}$ e a altura do paralelepípedo ou entre este e o vetor oriundo do produto vetorial entre $\vec{u}$ e $\vec{v}$. 
 
@@ -394,7 +388,7 @@ são as equações paramétricas da reta que passa pelo ponto $(1,2)$ e possui a
 
 O mesmo raciocínio pode ser aplicado para o caso tridimensional. De fato, basta apenas considerar que o ponto e o vetor dados possuem agora três coordenadas.
 
-<aside>
+<aside class="remark" data-title="Vetores diretores">
 
 Dadas duas retas, é possível encontrar o ângulo entre elas a partir da equação do produto interno apresentada anteriormente, com os vetores considerados sendo os vetores que dão a direção de cada uma das retas. Por essa razão, eles recebem o nome de <b>vetores diretores</b> das retas.
 
@@ -479,9 +473,9 @@ No caso tridimensional, é possível determinar a distância entre um ponto e um
 
 Uma solução alternativa é escrever a distância de $P$ a todos os outros pontos da reta em função de um parâmetro $t$ — por meio das equações vetorial/paramétricas — e seguir por meio de derivadas.
 
-<aside>
+<aside class="proof" data-title="Distância entre ponto e reta, método do plano">
 
-<b>Demonstração (Distância entre ponto e reta, método do plano)</b> — Sejam uma reta $r$ delimitada por um ponto $A(x_a, y_a, z_a)$ e um vetor diretor $\vec{v} = (v_1, v_2, v_3)$ e um ponto $P(x_0, y_0, z_0) \in \mathbb{R^3}$. 
+Sejam uma reta $r$ delimitada por um ponto $A(x_a, y_a, z_a)$ e um vetor diretor $\vec{v} = (v_1, v_2, v_3)$ e um ponto $P(x_0, y_0, z_0) \in \mathbb{R^3}$. 
 
 Podemos construir um plano a partir do vetor diretor da reta e do ponto $P$ dado. Além disso, podemos construir as equações paramétricas da reta $r$ dada. Para encontrar o ponto de intersecção entre a reta e o plano construído, basta solucionar o sistema abaixo. 
 
@@ -539,9 +533,9 @@ e, portanto, esta é a distância entre o ponto e a reta dados.
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Distância entre ponto e reta, método por produto vetorial">
 
-<b>Demonstração (Distância entre ponto e reta, método por produto vetorial)</b> — Sejam $r$ uma reta definida pelo ponto $A(x_a, y_a, z_a)$ e pelo vetor diretor $\vec{v} = (v_1, v_2, v_3)$ e $P(x_0, y_0, z_0)$ um ponto qualquer do espaço. 
+Sejam $r$ uma reta definida pelo ponto $A(x_a, y_a, z_a)$ e pelo vetor diretor $\vec{v} = (v_1, v_2, v_3)$ e $P(x_0, y_0, z_0)$ um ponto qualquer do espaço. 
 
 Note que a altura do paralelogramo formado pelos vetores $\vec{v}$ e $\vec{AP}$ é igual a 
 
@@ -566,9 +560,9 @@ $$
 
 É fácil ver a razão por trás da primeira condição: coeficientes angulares distintos implica em que as retas são concorrentes e, portanto, possuem um ponto em comum. Dessa forma, sua distância é zero. Para o caso em que as retas são paralelas, isto será demonstrado a seguir. 
 
-<aside>
+<aside class="proof" data-title="Distância entre duas retas no mesmo plano">
 
-<b>Demonstração (distância entre duas retas no mesmo plano)</b> — Sejam duas retas paralelas $r: y = mx + b_1$ e $s: y = mx + b_2$ e uma perpendicular $g: -\dfrac{1}{m}x$. Encontrar a distância $d(r,s)$ implica em encontrar a distância entre os pontos de interseção da reta perpendicular com as paralelas dadas, isto é, os pontos $P(x_p, y_p)$ e $Q(x_q, y_q)$. Os pontos marcam, respectivamente, a interseção da perpendicular com as retas $r$ e $s$. 
+Sejam duas retas paralelas $r: y = mx + b_1$ e $s: y = mx + b_2$ e uma perpendicular $g: -\dfrac{1}{m}x$. Encontrar a distância $d(r,s)$ implica em encontrar a distância entre os pontos de interseção da reta perpendicular com as paralelas dadas, isto é, os pontos $P(x_p, y_p)$ e $Q(x_q, y_q)$. Os pontos marcam, respectivamente, a interseção da perpendicular com as retas $r$ e $s$. 
 
 Para encontrar as coordenadas do ponto $P(x_p, y_p)$, basta resolver o sistema
 
@@ -689,9 +683,9 @@ $$
 a_1(x_0 - x_1) + a_2(y_0 - y_1) + a_3(z_0 - z_1) + ||P||^2 - \langle C, P\rangle = 0 
 $$
 
-<aside>
+<aside class="proof" data-title="Equação do plano tangente a uma esfera">
 
-<b>Demonstração (equação do plano tangente a uma esfera)</b> — Um plano pode ser definido por um ponto do espaço e um vetor normal. Tomando o ponto como o ponto $P(x_1, y_1, z_1)$ pertencente à esfera e o vetor normal a este plano como o vetor $\vec{CP}=(x_1 - x_0, y_1 - y_0, z_1 - z_0)$, além de um ponto qualquer do espaço como $A = (a_1, a_2, a_3)$, podemos escrever a equação do plano como
+Um plano pode ser definido por um ponto do espaço e um vetor normal. Tomando o ponto como o ponto $P(x_1, y_1, z_1)$ pertencente à esfera e o vetor normal a este plano como o vetor $\vec{CP}=(x_1 - x_0, y_1 - y_0, z_1 - z_0)$, além de um ponto qualquer do espaço como $A = (a_1, a_2, a_3)$, podemos escrever a equação do plano como
 
 $$
 \begin{align*}
@@ -714,9 +708,9 @@ $$
 d(P, \alpha) = \dfrac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}
 $$
 
-<aside>
+<aside class="proof" data-title="Distância de um ponto a um plano">
 
-<b>Demonstração (distância de um ponto a um plano)</b> — Note que os três primeiros coeficientes da equação do plano são as coordenadas de seu vetor normal. Dessa forma, o vetor $\vec{v} = (A, B, C)$ é o vetor normal ao plano e o vetor diretor da reta perpendicular a este e que passa pelo ponto $P$. Dito isso, encontrar a distância entre o ponto $P$ e o ponto de intersecção da perpendicular com o plano solucionará nosso problema. 
+Note que os três primeiros coeficientes da equação do plano são as coordenadas de seu vetor normal. Dessa forma, o vetor $\vec{v} = (A, B, C)$ é o vetor normal ao plano e o vetor diretor da reta perpendicular a este e que passa pelo ponto $P$. Dito isso, encontrar a distância entre o ponto $P$ e o ponto de intersecção da perpendicular com o plano solucionará nosso problema. 
 
 Para encontrar o ponto procurado, precisamos solucionar o sistema de equações formado pelas equações paramétricas da reta e a equação do plano dado. 
 
@@ -776,12 +770,11 @@ $$
 d(\alpha, \beta) = |\langle \vec{v}, P \rangle + D_2| = |\langle \vec{v}, Q \rangle + D_1|
 $$
 
-
 ## Distância entre retas reversas 
 
 Dizemos que duas retas são <b>reversas</b> se elas não se intersectam por pertencerem ao mesmo plano no espaço. Para encontrar a distância entre essas retas, nos utilizamos dos conceitos de produto misto e sua interpretação geométrica. 
 
-<aside>
+<aside class="proof" data-title="Distância entre retas reversas">
 
 <b>Demonstração (distância entre retas reversas)</b> — Sejam as retas $r$ e $s$, definidas, respectivamente, pelos pontos $P(x_0, y_0, z_0)$ e $Q(x_1, y_1, z_1)$ e vetores diretores $\vec{u} = (u_1, u_2, u_3)$ e $\vec{v} = (v_1, v_2, v_3)$ retas reversas. Note que, pela interpretação geométrica do produto misto como o volume de um paralelepípedo, a distância $d(r, s)$ será a altura $h$ desse sólido definido pelos vetores $\vec{u}$, $\vec{v}$ e $\vec{PQ}$ e, portanto: 
 
@@ -799,3 +792,5 @@ $$
 
 1. LIMA, G.; SILVA. Geometria analitica. Rio de Janeiro. 2015.
 2. STEINBRUCH, Alfredo; WINTERLE, Paulo. Geometria Analítica. 2. ed. São Paulo: Makron Books, 2004.
+
+[^1]: Perceba que essa definição não permite apenas o cálculo do produto escalar no plano, mas também entre vetores do espaço tridimensional ou, mais ainda, N-dimensional.

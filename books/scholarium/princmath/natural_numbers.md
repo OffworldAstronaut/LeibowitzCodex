@@ -30,37 +30,37 @@ Finalizando nossa pequena distração, vamos retornar aos números naturais.
 
 # O conjunto dos naturais
 
-Peano, no início do século XX, formalizou o conjunto dos números naturais ($\mathbb{N}$). Este conjunto possui algumas propriedades queo definem, com essas propriedados sendo os <b>axiomas de Peano</b>. 
+Peano, no início do século XX, formalizou o conjunto dos números naturais ($\mathbb{N}$). Este conjunto possui algumas propriedades que o definem, com essas propriedados sendo os <b>axiomas de Peano</b>. 
 
-<aside>
+<aside class="axiom" data-title="Primeiro axioma de Peano">
 
-<b>1º Axioma de Peano</b> — Todo número natural tem um único sucessor;
-
-</aside>
-
-<aside>
-
-<b>2º Axioma de Peano</b> — Números naturais diferentes possuem sucessores diferentes;
+Todo número natural tem um único sucessor.
 
 </aside>
 
-<aside>
+<aside class="axiom" data-title="Segundo axioma de Peano">
 
-<b>3º Axioma de Peano</b> — Existe um único número natural chamado "um", representado pelo símbolo "1", que não é sucessor de nenhum outro.
+Números naturais diferentes possuem sucessores diferentes.
 
 </aside>
 
-<aside>
+<aside class="axiom" data-title="Terceiro axioma de Peano">
 
-<b>4º Axioma de Peano</b> — Seja $X$ um conjunto de números naturais. Se $1 \in X$ e se, além disso, o sucesso de todo elemento de $X$ ainda pertence a $X$, então $X = \mathbb{N}$.
+Existe um único número natural chamado "um", representado pelo símbolo $1$, que não é sucessor de nenhum outro.
+
+</aside>
+
+<aside class="axiom" data-title="Quarto axioma de Peano">
+
+Seja $X$ um conjunto de números naturais. Se $1 \in X$ e se, além disso, o sucesso de todo elemento de $X$ ainda pertence a $X$, então $X = \mathbb{N}$.
 
 </aside>
 
 Todas as demais propriedades dos números naturais podem ser demonstrados como consequência desses axiomas. Além disso, o <b>sistema de numeração decimal</b> permite a representação de todos os números naturais por meio de símbolos, os chamados <b>algarismos</b>. No Ocidente, é universal a utilização da iteração moderna dos algarismos indo-arábicos.
 
-<aside>
+<aside class="remark" data-title="Zero é um número natural?">
 
-<b>Observação:</b> ainda é um motivo de discussão se o número zero é um número natural. Diversos argumentos existem para sua inclusão ou para sua exclusão. No fim, a resposta depende de quem você pergunta e da sua definição para $\mathbb{N}$.
+Ainda é um motivo de discussão se o número zero é um número natural. Diversos argumentos existem para sua inclusão ou para sua exclusão. No fim, a resposta depende de quem você pergunta e da sua definição para $\mathbb{N}$.
 
 </aside>
 
@@ -70,13 +70,17 @@ O quarto axioma de Peano é conhecido por "axioma da indução". Essa denominaç
 
 Para demonstrações, esse axioma é geralmente enunciado em termos de propriedades, da seguinte forma: 
 
-<aside>
+<aside class="axiom" data-title="Quarto axioma de Peano (formulação alternativa)">
 
 Seja $P(n)$ uma propriedade relativa ao número natural $n$. Suponha que: i) $P(1)$ é válida; ii) Para todo $n \in \mathbb{N}$, $P(n)$ ser válida implica na validez de $P(n')$, com $n'$ sendo o sucessor de $n$. Logo, $P(n)$ é válida para todo $n$.
 
 </aside>
 
-Para ilustrar esse processo, vamos imaginar um exemplo. Vamos provar que, para todo natural $n$, vale a propriedade 
+Para ilustrar esse processo, vamos imaginar um exemplo.
+
+<aside class="example" data-title="Soma de Gauss">
+
+Vamos provar que, para todo natural $n$, vale a propriedade 
 
 $$
 P(n): 1 + 2 + ... + n = \dfrac{n(n+1)}{2}
@@ -102,7 +106,11 @@ $$
 P(k+1) = 1 + 2 + 3 + ... + k + (k+1) = \dfrac{(k+1)((k+1)+1)}{2}
 $$
 
-Ou seja, supondo que $P(k)$ é verdade para um natural qualquer, temos que $P(k+1)$ também é verdadeira. Como $P(1)$ é verdadeira, como observado, temos que $P(n)$ é válida para qualquer $n$. Interessante, não? Esse processo é frequentemente comparado com o ato de derrubar dominós alinhados em sequência.
+</aside>
+
+Ou seja, supondo que $P(k)$ é verdade para um natural qualquer, temos que $P(k+1)$ também é verdadeira. Como $P(1)$ é verdadeira, como observado, temos que $P(n)$ é válida para qualquer $n$.
+
+Interessante, não? Esse processo é frequentemente comparado com o ato de derrubar dominós alinhados em sequência.
 
 # Adição e multiplicação
 
@@ -120,27 +128,27 @@ No conjunto dos números naturais há uma relação entre dois elementos que cha
 
 Essa relação, $m \lt n$, ainda tem algumas propriedades. 
 
-<aside>
+<aside class="proposition" data-title="Transitividade">
 
-<b>1ª Propriedade (Transitividade)</b> — Se $m \lt n$ e $n \lt p$, então $m \lt p$. 
-
-</aside>
-
-<aside>
-
-<b>2ª Propriedade (Tricotomia)</b> — Dados $m, n \in \mathbb{N}$, somente uma das seguintes alternativas pode ser verdadeira: $m = n$, $m \lt n$ ou $n \lt m$. 
+Se $m \lt n$ e $n \lt p$, então $m \lt p$. 
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Tricotomia">
 
-<b>3ª Propriedade (Monotonicidade)</b> — Se $m \lt n$, então, para qualquer $p \in \mathbb{N}$, tem-se que $m + p \lt n +p$ e $mp \lt np$. 
+Dados $m, n \in \mathbb{N}$, somente uma das seguintes alternativas pode ser verdadeira: $m = n$, $m \lt n$ ou $n \lt m$. 
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Monotonicidade">
 
-<b>4ª Propriedade (Boa ordenação)</b> — Todo subconjunto não vazio $X \subset \mathbb{N}$ possui um menor elemento.
+Se $m \lt n$, então, para qualquer $p \in \mathbb{N}$, tem-se que $m + p \lt n +p$ e $mp \lt np$. 
+
+</aside>
+
+<aside class="proposition" data-title="Boa ordenação">
+
+Todo subconjunto não vazio $X \subset \mathbb{N}$ possui um menor elemento.
 
 </aside>
 
