@@ -61,9 +61,9 @@ Como $g(t) \neq 0$ em todo $I_1$, temos que $h(a) = 0$. Logo, podemos notar uma 
 
 E no caso de soluções não-constantes? Como poderemos determiná-las? Para continuarmos nosso raciocínio, considere o seguinte teorema: 
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja a equação diferencial 
+Seja a equação diferencial 
 
 $$
 \dfrac{dx}{dt} = g(t)h(x)
@@ -121,19 +121,15 @@ $$
 
 Caso $g$ e $h'$ satisfaçam as restrições do teorema anterior, teremos como resposta direta a família de soluções da EDO dada. 
 
-<aside>
+<aside class="example" data-title="Solução de EDO de primeira ordem de variáveis separáveis">
 
-<b>Exemplo</b> — Encontre as soluções da equação diferencial a seguir. 
+Encontre as soluções da equação diferencial a seguir. 
 
 $$
 \dfrac{dx}{dt} = x^2 t 
 $$
 
-</aside>
-
-<aside>
-
-<b>Solução</b> — Sendo a equação dada uma EDO de variáveis separáveis, é interessante inicialmente determinar suas soluções constantes e, em seguida, as soluções não constantes. 
+Sendo a equação dada uma EDO de variáveis separáveis, é interessante inicialmente determinar suas soluções constantes e, em seguida, as soluções não constantes. 
 
 Perceba que $h(x) = x^2$ e, portanto, $h(x) = 0 \iff x = 0$. Assim, $x(t) = 0$ é a única solução constante da EDO. 
 
@@ -204,7 +200,7 @@ $$
 \end{align*}
 $$
 
-<aside>
+<aside class="remark" data-title="Fator integrante">
 
 Um <b>fator integrante</b> é uma função arbitrária escolhida com o intuito de facilitar a resolução de uma equação diferencial dada.
 
@@ -264,7 +260,7 @@ $$
 
 que é a <b>equação característica</b> de equações diferenciais deste tipo. 
 
-<aside>
+<aside class="definition" data-title="Equação característica">
 
 Uma <b>equação característica</b>, também denominada <b>equação auxiliar</b>, de uma equação diferencial linear e homogênea é uma equação da forma 
 
@@ -294,9 +290,9 @@ Esta é a equação característica. Note que uma solução para esta equação 
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Suponha que $\lambda_1$ e $\lambda_2$ sejam raízes reais da equação característica. Logo, se $\lambda_1 \neq \lambda_2$, a solução geral da equação diferencial homogênea correspondente é da forma 
+Suponha que $\lambda_1$ e $\lambda_2$ sejam raízes reais da equação característica. Logo, se $\lambda_1 \neq \lambda_2$, a solução geral da equação diferencial homogênea correspondente é da forma 
 
 $$
 x = Ae^{\lambda_1 t} + Be^{\lambda_2 t}
@@ -312,9 +308,9 @@ Em ambos os casos, $A$ e $B$ são coeficientes reais.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Como $\lambda_1$ e $\lambda_2$ são raízes da equação $\lambda^2 + b\lambda + c = 0$, temos que estes valores satisfazem o sistema 
+Como $\lambda_1$ e $\lambda_2$ são raízes da equação $\lambda^2 + b\lambda + c = 0$, temos que estes valores satisfazem o sistema 
 
 $$
 \begin{cases}
@@ -407,9 +403,9 @@ também é solução da equação diferencial. De fato, podemos mostrar que <b>t
 
 Convém aqui inicialmente demonstrar a primeira "via" desta equivalência: toda função combinação linear destas funções trigonométricas é uma solução da equação diferencial dada. 
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja a equação diferencial: 
+Seja a equação diferencial: 
 
 $$
 \dfrac{d^2 x}{dt^2} + \omega^2 x = 0
@@ -419,7 +415,7 @@ Qualquer função $x(t) = A\cos{\omega t} + B\sin{\omega t}$, com $A, B \in \mat
 
 </aside>
 
-<aside>
+<aside class="proof">
 
 <b>Demonstração</b> — Substituindo $x(t)$ na equação, obtemos: 
 
@@ -490,9 +486,9 @@ $$
 
 com $A = a_0$ e $B = \dfrac{b_0}{\omega}$. Aqui está provada a relação contrária: se $x(t)$ é solução, esta será combinação linear de $\cos{\omega t}$ e $\sin{\omega t}$. 
 
-<aside>
+<aside class="example" data-title="Movimento harmônico simples">
 
-<b>Exemplo (Movimento harmônico simples)</b> — Considere o movimento de uma partícula sobre o eixo das abscissas regido pela equação 
+Considere o movimento de uma partícula sobre o eixo das abscissas regido pela equação 
 
 $$
 m\dfrac{d^2x}{dt^2} + kx = 0
@@ -562,9 +558,9 @@ $$
 \dfrac{d^2 x}{dt^2} - \dfrac{\Delta}{4}x = 0
 $$
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja a equação diferencial
+Seja a equação diferencial
 
 $$ 
 \dfrac{d^2 x}{dt^2} + b\dfrac{dx}{dt} + cx = 0 
@@ -598,9 +594,9 @@ com $A, B \in \mathbb{R}$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Considere $f$ e $g$ funções $\mathbb{R} \to \mathbb{R}$ de forma que 
+Considere $f$ e $g$ funções $\mathbb{R} \to \mathbb{R}$ de forma que 
 
 $$
 f(t) = e^{-\dfrac{b}{2}t} g(t), \forall t \in \mathbb{R}
@@ -674,9 +670,9 @@ com $\alpha = -\dfrac{b}{2}$.
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Movimentos oscilatórios amortecidos">
 
-<b>Exemplo (Movimentos oscilatórios amortecidos)</b> — Considere uma partícula de massa $m$ deslocando-se ao longo do eixo $x$ sob a ação de uma força elástica $\vec{F_K} = -kx\hat{i}$, com $k \gt 0$ e de uma força de <b>amortecimento</b> proporcional à velocidade dada por $\vec{F_A} = -c\dfrac{dx}{dt}\hat{i}$, com $c \gt 0$. 
+Considere uma partícula de massa $m$ deslocando-se ao longo do eixo $x$ sob a ação de uma força elástica $\vec{F_K} = -kx\hat{i}$, com $k \gt 0$ e de uma força de <b>amortecimento</b> proporcional à velocidade dada por $\vec{F_A} = -c\dfrac{dx}{dt}\hat{i}$, com $c \gt 0$. 
 
 Pelo princípio fundamental da dinâmica, temos que 
 
@@ -803,9 +799,9 @@ O problema principal agora está em como encontrar uma solução particular $x_P
 
 Uma nota importante é que caso $f(t) = a_0 \sin{\alpha t}$, deve-se prosseguir pelo mesmo método da última linha da tabela.
 
-<aside>
+<aside class="example" data-title="Princípio da superposição">
 
-<b>Exemplo (princípio da superposição)</b> — Considere a equação diferencial a seguir. 
+Considere a equação diferencial a seguir. 
 
 $$
 \dfrac{d^2x}{dt^2} + b\dfrac{dx}{dt} + cx = f_1(t) + f_2(t)

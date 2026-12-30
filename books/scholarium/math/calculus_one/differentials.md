@@ -40,9 +40,9 @@ O ato de tomar incrementos finitos e analisar sua razão para escalas infinitesi
 
 De forma bem interessante, é possível escrever as conhecidas regras de derivação na notação de diferenciais.    
 
-<aside>
+<aside class="proposition" data-title="Regras de derivação em diferenciais">
 
-<b>Teorema</b> — Sejam $f$ e $g$ funções definidas em um intervalo fechado $[a, b]$ possuindo diferenciais em um $x \in [a,b]$. Logo, $f + g$, $f-g$, $fg$ e $f/g$ possuem diferenciais nesse mesmo $x$, valendo
+Sejam $f$ e $g$ funções definidas em um intervalo fechado $[a, b]$ possuindo diferenciais em um $x \in [a,b]$. Logo, $f + g$, $f-g$, $fg$ e $f/g$ possuem diferenciais nesse mesmo $x$, valendo
 
 $$
 \begin{align*}
@@ -80,7 +80,7 @@ $$
 
 Além destas regras fundamentais, a regra da cadeia também pode ser escrita por meio de diferenciais. 
 
-<aside>
+<aside class="proposition">
 
 <b>Teorema</b> — Seja $y = F(x)$, com $x \in [a,b]$, definida como a composta das funções $y = f(u)$ e $u = g(x)$. Isto é, $F(x) = f \circ g$. 
 

@@ -2,6 +2,8 @@
 
 # Introdução 
 
+Este documento servirá como um compêndio de algumas regras, técnicas e práticas que podem ser úteis em algumas situações, acelerando o processo de derivação e economizando tempo e esforço. 
+
 Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
 
 # Pré-requisitos
@@ -10,11 +12,6 @@ Este manuscrito encontra-se razoavelmente completo, embora esteja passando por u
 - Derivação; 
 - Logaritmos;
 
-<aside>
-
-Este documento servirá como um compêndio de algumas regras, técnicas e práticas que podem ser úteis em algumas situações, acelerando o processo de derivação e economizando tempo e esforço. 
-
-</aside>
 
 # Derivação implícita
 

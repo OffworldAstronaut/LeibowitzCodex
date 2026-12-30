@@ -27,9 +27,9 @@ $$
 
 Se esse limite existe, então, a integral imprópria é dita <b>convergente</b>. Caso contrário, recebe a denominação <b>divergente</b>. Isto permanece válido para todos os outros casos que serão apresentados a seguir. 
 
-<aside>
+<aside class="example" data-title="Convergência e divergência de integral imprópria">
 
-<b>Exemplo</b> — Considere a integral imprópria 
+Considere a integral imprópria 
 
 $$
 \int_{a}^{\infty} \dfrac{1}{x^p} \ dx
@@ -61,7 +61,7 @@ $$
 
 analogamente. 
 
-<aside>
+<aside class="example" data-title="Convergência e divergência de integral imprópria">
 
 <b>Exemplo</b> — Considere a integral imprópria 
 
@@ -117,7 +117,7 @@ $$
 
 mostrando que, de fato, a relação deduzida anteriormente é válida independentemente do $a$ escolhido. 
 
-<aside>
+<aside class="example" data-title="Convergência e divergência de integral imprópria">
 
 <b>Exemplo</b> — Considere a integral imprópria à seguir. 
 
@@ -149,7 +149,7 @@ $$
 
 caso o limite exista. 
 
-<aside>
+<aside class="example" data-title="Convergência e divergência de integral imprópria">
 
 <b>Exemplo</b> — Considere a integral imprópria 
 

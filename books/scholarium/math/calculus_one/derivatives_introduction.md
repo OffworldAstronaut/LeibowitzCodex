@@ -2,7 +2,7 @@
 
 # Introdução 
 
-![São Paulo Metro](https://upload.wikimedia.org/wikipedia/commons/4/4b/Metro_de_S%C3%A3o_Paulo%2C_Sa%C3%BAde_Station%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Metro_de_S%C3%A3o_Paulo%2C_Sa%C3%BAde_Station%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i><span title="botão metrô" style="cursor:pointer" onclick="const a = this._a || (this._a = new Audio('/books/scholarium/math/calculus_one/images/metro-sao-paulo.mp3')); a.paused ? a.play() : a.pause();">🎶🎹🎶🎹</span>Próxima estação, next station, Butantã... (Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Metro_de_S%C3%A3o_Paulo,_Luz_Station,_Brazil.jpg" target="_blank">Wikimedia Commons</a>)</i>
 
@@ -45,7 +45,7 @@ Perceba que esse limite nos retornará uma função cuja variável ainda é $x$:
 
 Uma propriedade notável é que **toda função que é diferenciável**, isto é, possui uma derivada, é uma função contínua. O oposto, no entanto, nem sempre é verdade — muitas funções são contínuas mas não possuem derivadas, como por exemplo as **funções modulares**, que possuem limites laterais diferentes no ponto do “bico”.
 
-<aside>
+<aside class="remark" data-title="Derivadas de derivadas">
 
 É importante salientar que é perfeitamente possível que a derivada de uma função seja também diferenciável. A derivada da derivada é chamada “derivada segunda” de $f$, denotada por $f''$ ou $f^{(2)}$. A derivada dessa derivada é a “derivada terceira” e assim por diante. 
 

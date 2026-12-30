@@ -12,9 +12,9 @@ Este manuscrito encontra-se razoavelmente completo, embora esteja passando por u
 
 Para derivar funções inversas, primeiro precisamos ser introduzidos às noções de inversibilidade. Considere os seguintes teoremas.
 
-<aside>
+<aside class="definition" data-title="Função injetora">
 
-<b>Definição (Guidorizzi, função injetora)</b> — Dizemos que $f$ é uma <b>função injetora</b> se, para qualquer $s$ e $t$ pertencentes ao domínio de $f$ vale 
+Dizemos que $f$ é uma <b>função injetora</b> se, para qualquer $s$ e $t$ pertencentes ao domínio de $f$ vale 
 
 $$
 s \neq t \implies f(s) \neq f(t)
@@ -22,9 +22,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="definition" data-title="Função inversa">
 
-<b>Definição (Guidorizzi, função inversa)</b> — Suponha uma função $f$ injetora. Como para cada $x \in \text{Im}f$ existe um único $y \in D_f$ tal que $f(y) = x$, é possível definir uma função $g$ injetora tal que
+Suponha uma função $f$ injetora. Como para cada $x \in \text{Im}f$ existe um único $y \in D_f$ tal que $f(y) = x$, é possível definir uma função $g$ injetora tal que
 
 $$
 g(x) = y \iff f(y) = x
@@ -34,15 +34,15 @@ Se $f$ é tal que construir uma $g$ é possível, $f$ é denominada <b>inversív
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Derivada da função inversa">
 
-<b>Teorema (Guidorizzi, derivada da função inversa)</b> — Seja $f$ uma função inversível, com função inversa $g$. Se $f$ for derivável em $q = g(p)$, com $f'(q) \neq 0$, e se $g$ for contínua em $p$, então $g$ será derivável em $p$. 
+Seja $f$ uma função inversível, com função inversa $g$. Se $f$ for derivável em $q = g(p)$, com $f'(q) \neq 0$, e se $g$ for contínua em $p$, então $g$ será derivável em $p$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Note que vale a igualdade 
+Note que vale a igualdade 
 
 $$
 \dfrac{g(x)-g(p)}{x-p} = \dfrac{g(x)-g(p)}{f(g(x)) - f(g(p))} = \dfrac{1}{\dfrac{f(g(x)) - f(g(p))}{g(x)-g(p)}}, x \neq p
@@ -80,9 +80,9 @@ Para encontrar as funções inversas trigonométricas, podemos tanto aplicar o m
 
 ## Derivando a função arco seno
 
-<aside>
+<aside class="proof" data-title="Derivada do arco seno">
 
-<b>Demonstração (derivada do arco seno)</b> — Pelo teorema anterior, podemos escrever
+Pelo teorema anterior, podemos escrever
 
 $$
 \begin{align*}
@@ -101,9 +101,9 @@ $$
 
 ## Derivando a função arco cosseno 
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cosseno">
 
-<b>Demonstração (derivada do arco cosseno)</b> — Pelo teorema anterior, podemos escrever
+Pelo teorema anterior, podemos escrever
 
 $$
 \begin{align*}
@@ -122,9 +122,9 @@ $$
 
 ## Derivando a função arco tangente
 
-<aside>
+<aside class="proof" data-title="Derivada do arco tangente">
 
-<b>Demonstração (derivada do arco tangente)</b> — Pelo teorema anterior, podemos escrever 
+Pelo teorema anterior, podemos escrever 
 
 $$
 \begin{align*}
@@ -143,9 +143,9 @@ $$
 
 ## Derivando a função arco secante
 
-<aside>
+<aside class="proof" data-title="Derivada do arco secante">
 
-<b>Demonstração (derivada do arco secante)</b> — Pelo teorema anterior, podemos escrever: 
+Pelo teorema anterior, podemos escrever: 
 
 $$
 \begin{align*}
@@ -161,9 +161,9 @@ Este último passo é possível pela simplificação da primeira parcela e da ap
 
 ## Derivando a função arco cossecante 
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cossecante">
 
-<b>Demonstração (derivada do arco cossecante)</b> — Pelo teorema anterior, podemos escrever: 
+Pelo teorema anterior, podemos escrever: 
 
 $$
 \begin{align*}
@@ -178,9 +178,9 @@ Este último passo é realizado após a aplicação da regra da cadeia e da iden
 
 ## Derivando a função arco cotangente
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cotangente">
 
-<b>Demonstração (derivada do arco cotangente)</b> — Pelo teorema anterior, podemos escrever 
+Pelo teorema anterior, podemos escrever 
 
 $$
 \begin{align*}

@@ -26,9 +26,9 @@ Em um dos paradoxos, Aquiles aposta uma corrida contra uma tartaruga: no instant
 
 Esta narrativa motiva a definição de <b>série numérica</b>.
 
-<aside>
+<aside class="definition" data-title="Série numérica">
 
-<b>Definição (série numérica)</b> — Sejam $a_n, n \ge q, q \in \mathbb{N}$ uma sequência numérica. Definimos a sequência de termo geral 
+Sejam $a_n, n \ge q, q \in \mathbb{N}$ uma sequência numérica. Definimos a sequência de termo geral 
 
 $$
 s_n = \sum_{k=q}^n a_k, n \ge q 
@@ -108,9 +108,9 @@ $$
 \sum_{k=0}^\infty a_k
 $$
 
-<aside>
+<aside class="proposition" data-title="Multiplicação por constante">
 
-<b>Propriedade I (multiplicação por constante)</b> — Seja $\alpha \in \mathbb{R}$ dado. Se $\sum_{k=0}^\infty a_k$ for convergente, $\sum_{k=0}^\infty \alpha a_k$ será convergente e valerá:
+Seja $\alpha \in \mathbb{R}$ dado. Se $\sum_{k=0}^\infty a_k$ for convergente, $\sum_{k=0}^\infty \alpha a_k$ será convergente e valerá:
 
 $$
 \sum_{k=0}^\infty \alpha a_k = \alpha \sum_{k=0}^\infty a_k
@@ -118,9 +118,19 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Propriedade II (soma de séries)</b> — Se $\sum_{k=0}^\infty a_k$ e $\sum_{k=0}^\infty b_k$ forem convergentes, então $\sum_{k=0}^\infty (a_k + b_k)$ será convergente e valerá: 
+Por definição, temos: 
+
+$$
+\sum_{k=0}^{\infty} \alpha a_k = \lim_{n \to \infty} \sum_{k=0}^n \alpha a_k = \alpha \lim_{n \to \infty} \sum_{k=0}^{n} a_k = \alpha \sum_{k=0}^{\infty} a_k
+$$
+
+</aside>
+
+<aside class="proposition" data-title="Soma de séries">
+
+Se $\sum_{k=0}^\infty a_k$ e $\sum_{k=0}^\infty b_k$ forem convergentes, então $\sum_{k=0}^\infty (a_k + b_k)$ será convergente e valerá: 
 
 $$
 \sum_{k=0}^\infty (a_k+b_k) = \sum_{k=0}^\infty a_k + \sum_{k=0}^\infty b_k
@@ -128,31 +138,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Propriedade III (subdivisões)</b> — $\sum_{k=0}^\infty$ será convergente se e somente se $\forall p \in \mathbb{N}$ a série $\sum_{k = p}^{\infty} a_k$ for convergente. Além disso, se $\sum_{k=0}^{\infty}$ for convergente, 
-
-$$
-p \ge 1 \implies \sum_{k=0}^{\infty} a_k = \sum_{k=0}^{p-1} a_k + \sum_{k=p}^{\infty} a_k
-$$
-
-</aside>
-
-<aside>
-
-<b>Demonstração I (multiplicação por constante)</b> — Por definição, temos: 
-
-$$
-\sum_{k=0}^{\infty} \alpha a_k = \lim_{n \to \infty} \sum_{k=0}^n \alpha a_k = \alpha \lim_{n \to \infty} \sum_{k=0}^{n} a_k = \alpha \sum_{k=0}^{\infty} a_k
-$$
-
-Demonstrado.
-
-</aside>
-
-<aside>
-
-<b>Demonstração II (soma de séries)</b> — Por definição, temos: 
+Por definição, temos: 
 
 $$
 \begin{align*}
@@ -163,13 +151,21 @@ $$
 \end{align*}
 $$
 
-Demonstrado.
+</aside>
+
+<aside class="proposition" data-title="Subdivisões">
+
+$\sum_{k=0}^\infty$ será convergente se e somente se $\forall p \in \mathbb{N}$ a série $\sum_{k = p}^{\infty} a_k$ for convergente. Além disso, se $\sum_{k=0}^{\infty}$ for convergente, 
+
+$$
+p \ge 1 \implies \sum_{k=0}^{\infty} a_k = \sum_{k=0}^{p-1} a_k + \sum_{k=p}^{\infty} a_k
+$$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração III (subdivisões)</b> — Inicialmente, temos que, para $p \ge 1$ e $n \ge p$, vale: 
+Inicialmente, temos que, para $p \ge 1$ e $n \ge p$, vale: 
 
 $$
 \sum_{k=0}^n a_k = \sum_{k=0}^{p-1} a_k + \sum_{k=p}^{n} a_k
@@ -189,15 +185,15 @@ Desde que uma das séries seja convergente. Como consequência imediata, nessas 
 
 Pelo teorema a seguir, podemos estudar uma condição necessária para que uma série seja divergente analisando seu termo geral. 
 
-<aside> 
+<aside class="theorem" data-title="Critério do termo geral para divergência"> 
 
-<b>Teorema (critério do termo geral para divergência)</b> — Considere a série $\sum_{k=0}^{\infty} a_k$. Se $\lim_{k \to \infty} a_k \neq 0$ ou se $\lim_{k \to \infty}a_k$ não existir, então a série $\sum_{k=0}^{\infty}a_k$ será divergente.
+Considere a série $\sum_{k=0}^{\infty} a_k$. Se $\lim_{k \to \infty} a_k \neq 0$ ou se $\lim_{k \to \infty}a_k$ não existir, então a série $\sum_{k=0}^{\infty}a_k$ será divergente.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração (critério do termo geral para divergência)</b> — Por questões de simplicidade, este teorema é normalmente provado em sua forma contrapositiva, isto é, que se $\sum_{n=1}^{\infty} a_n$ converge, $\lim_{n \to \infty} a_n = 0$. 
+Por questões de simplicidade, este teorema é normalmente provado em sua forma contrapositiva, isto é, que se $\sum_{n=1}^{\infty} a_n$ converge, $\lim_{n \to \infty} a_n = 0$. 
 
 Se $s_n$ é a n-ésima soma parcial, pelo pressuposto que a série converge temos 
 
@@ -237,9 +233,9 @@ $$
 
 Note que a série harmônica é a aproximação superior desta integral, com os retângulos excedendo a área da curva. Como esta integral diverge (cf. <a href="/books/scholarium/math/calculus_two/improper_integrals.html" target="_blank">Integrais impróprias</a>), a série também deve divergir. Essa argumentação é um exemplo do chamado <b>teste da integral</b>: se conseguirmos comparar a série com uma integral imprópria, podemos muitas vezes determinar se esta converge ou diverge.
 
-<aside>
+<aside class="theorem" data-title="Teste da integral">
 
-<b>Teorema (teste da integral)</b> — Seja $f$ uma função contínua, positiva e decrescente em $[1, \infty)$ e seja $a_n = f(n)$. Logo, a série $\sum_{n=1}^{\infty} a_n$ é convergente se, e somente se, a integral imprópria 
+Seja $f$ uma função contínua, positiva e decrescente em $[1, \infty)$ e seja $a_n = f(n)$. Logo, a série $\sum_{n=1}^{\infty} a_n$ é convergente se, e somente se, a integral imprópria 
 
 $$
 \int_{1}^{\infty} f(x) \ dx 
@@ -275,9 +271,9 @@ $$
 
 De modo mais formal, escrevemos: 
 
-<aside>
+<aside class="theorem" data-title="Estimativa de erro de uma soma parcial">
 
-<b>Teorema (estimativa de erro de uma soma parcial)</b> — Suponha uma função $f(k) = a_k$ contínua, positiva e decrescente para $x \ge n$ e $\sum a_n$ convergente. Se $R_n = s - s_n$, então 
+Suponha uma função $f(k) = a_k$ contínua, positiva e decrescente para $x \ge n$ e $\sum a_n$ convergente. Se $R_n = s - s_n$, então 
 
 $$
 \int_{n + 1}^{\infty} f(x) \ dx \le R_n \le \int_{n}^{\infty} f(x) \ dx 
@@ -285,11 +281,11 @@ $$
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Aproximando séries">
 
-<b>Exemplo (Stewart 2013)</b> — Aproxime a soma da série $\sum 1/n^3$ usando a soma dos 10 primeiros termos e estime o erro envolvido nesta aproximação. Além disso, responda quantos termos são necessários para garantir uma precisão de 0,0005.
+Aproxime a soma da série $\sum 1/n^3$ usando a soma dos 10 primeiros termos e estime o erro envolvido nesta aproximação. Além disso, responda quantos termos são necessários para garantir uma precisão de 0,0005.
 
-<b>Solução</b> — Inicialmente, temos que $\sum_{n=1}^{\infty} \dfrac{1}{n^3} \approx s_10 = \sum_{n=1}^{\infty} \dfrac{1}{n^3} = 1.1975$. Pela desigualdade sobre o resto obtida anteriormente, temos $R_{10} \le \int_{10}^{\infty} \dfrac{1}{x^3} \ dx = 1/200$. Portanto, o resto é de no máximo, 0.005. Para encontrar quantos termos são necessários para que $R_n \le 0.0005$, podemos empregar a mesma desigualdade: 
+Inicialmente, temos que $\sum_{n=1}^{\infty} \dfrac{1}{n^3} \approx s_10 = \sum_{n=1}^{\infty} \dfrac{1}{n^3} = 1.1975$. Pela desigualdade sobre o resto obtida anteriormente, temos $R_{10} \le \int_{10}^{\infty} \dfrac{1}{x^3} \ dx = 1/200$. Portanto, o resto é de no máximo, 0.005. Para encontrar quantos termos são necessários para que $R_n \le 0.0005$, podemos empregar a mesma desigualdade: 
 
 $$
 \begin{align*}
@@ -312,15 +308,15 @@ que é uma estimativa mais precisa para a soma da série $s = s_n + R_n$.
 
 Chamamos <b>testes de comparação</b> os testes para convergência ou divergência que se fundamentam na comporação entre séries ou termos de séries. 
 
-<aside>
+<aside class="theorem" data-title="Teste de comparação">
 
-<b>Teorema (teste de comparação)</b> — Suponha que $\sum a_n$ e $\sum b_n$ séries de termos positivos. Logo, se $\sum b_n$ for convergente e $a_n \le b_n \forall n$, então $\sum a_n$ também será convergente. Além disso, se $\sum b_n$ for divergente e $a_n \ge b_n \forall n$, então $\sum a_n$ também será divergente.
+Suponha que $\sum a_n$ e $\sum b_n$ séries de termos positivos. Logo, se $\sum b_n$ for convergente e $a_n \le b_n \forall n$, então $\sum a_n$ também será convergente. Além disso, se $\sum b_n$ for divergente e $a_n \ge b_n \forall n$, então $\sum a_n$ também será divergente.
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teste de comparação de limite">
 
-<b>Teorema (teste de comparação de limite)</b> — Suponha $\sum a_n$ e $\sum b_n$ séries com termos positivos. Se 
+Suponha $\sum a_n$ e $\sum b_n$ séries com termos positivos. Se 
 
 $$
 \lim_{n \to \infty} \dfrac{a_n}{b_n} = 0
@@ -346,9 +342,11 @@ $$
 
 e, além disso, $a_n \le b_n$ para todo $n$, implicando em $R_n \le T_n$. 
 
-<aside>
+<aside class="example" data-title="Erro de soma parcial">
 
-<b>Exemplo</b> — Calcule o erro da soma parcial dos 100 primeiros termos da série $\sum 1 / (n^3 + 1)$. Como 
+Calcule o erro da soma parcial dos 100 primeiros termos da série $\sum 1 / (n^3 + 1)$. 
+
+Como 
 
 $$
 \dfrac{1}{n^3 + 1} \lt \dfrac{1}{n^3}
@@ -382,7 +380,7 @@ $$
 \sum_{k=1}^{\infty}(-1)^{k-1} \dfrac{1}{k} = 1 - \dfrac{1}{2}+\dfrac{1}{3}-\dfrac{1}{5}+\dfrac{1}{7}-\dots 
 $$
 
-<aside>
+<aside class="theorem" data-title="Critério de convergência para uma série alternada">
 
 <b>Teorema (Critério de convergência para uma série alternada)</b> — Considere a série alternada $\sum_{k=0}^{\infty}(-1)^k a_k$. Se a sequência $a_k$ for decrescente e $\lim_{k \to \infty}a_k = 0$, então a série alternada $\sum_{k=0}^{\infty}(-1)^k a_k$ será convergente.
 
@@ -390,25 +388,25 @@ $$
 
 De forma similar ao que investigamos anteriormente, podemos avaliar o erro de somas parciais em séries alternadas. 
 
-<aside>
+<aside class="theorem" data-title="Estimativa de séries alternadas">
 
-<b>Teorema (da estimativa de séries alternadas)</b> — Se $s = \sum (-1)^{n-1} a_n$ for a soma de uma série alternada que seja decrescente e $\lim_{n \to \infty} a_k = 0$, então $|R_n| = |s - s_n| \le b_{n+1}$.
+Se $s = \sum (-1)^{n-1} a_n$ for a soma de uma série alternada que seja decrescente e $\lim_{n \to \infty} a_k = 0$, então $|R_n| = |s - s_n| \le b_{n+1}$.
 
 </aside>
 
 Por fim, o estudo de séries alternadas motiva os conceitos de <b>convergência absoluta</b> e <b>convergência condicional</b>. Dada qualquer série $\sum a_n$, se a série correspondente $\sum |a_n|$ for convergente, a série original é dita <i>absolutamente convergente</i>. Por outro lado, se uma série converge mas não converge absolutamente, está é dita <i>condicionalmente convergente</i>.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se uma série $\sum a_n$ for absolutamente convergente, esta é convergente.
+Se uma série $\sum a_n$ for absolutamente convergente, esta é convergente.
 
 </aside>
 
 Dois testes relacionados a estes tipos de convergência são úteis de se ter em mente. 
 
-<aside>
+<aside class="theorem" data-title="Teste da razão">
 
-<b>Teorema (teste da razão)</b> — Dada uma série $\sum a_n$, temos que: 
+Dada uma série $\sum a_n$, temos que: 
 
 <ul>
 
@@ -422,9 +420,9 @@ Dois testes relacionados a estes tipos de convergência são úteis de se ter em
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teste da raiz">
 
-<b>Teorema (teste da raiz)</b> — Dada uma série $\sum a_n$, temos que: 
+Dada uma série $\sum a_n$, temos que: 
 
 <ul>
 
@@ -440,13 +438,19 @@ Dois testes relacionados a estes tipos de convergência são úteis de se ter em
 
 # Série de potências 
 
+<aside class="definition" data-title="Série de potências">
+
 Definimos uma série de potências como uma série da forma 
 
 $$
 \sum_{n = 0}^{\infty} c_n x^n = c_0 + c_1x + c_2x^2 + \dots 
 $$
 
-onde $x$ é uma variável e $c_n$ são os <b>coeficientes</b> da série, constantes reais. Ao fixarmos $x$, a série se reduz a uma soma infinita de constantes que podemos averiguar sua convergência. Dessa forma, é perfeitamente possível que esta convirja para alguns valores e não convirja para outros. 
+onde $x$ é uma variável e $c_n$ são os <b>coeficientes</b> da série, constantes reais.
+
+</aside>
+
+Ao fixarmos $x$, a série se reduz a uma soma infinita de constantes que podemos averiguar sua convergência. Dessa forma, é perfeitamente possível que esta convirja para alguns valores e não convirja para outros. 
 
 Assim, a soma da série é uma função $f(x) = c_0 + c_1x + c_2x^2 + \dots$ cujo domínio são todos os valores de $x$ para os quais a série converge.
 
@@ -458,9 +462,9 @@ $$
 
 são denominadas <b>séries de potências em $(x-a)$</b>, <b>séries de potências centradas em $a$</b> ou ainda <b>séries de potências em torno de $a$</b>. 
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Para uma série de potências $\sum_{n=0}^{\infty} c_n(x-a)^n$, três possibilidades existem: 
+Para uma série de potências $\sum_{n=0}^{\infty} c_n(x-a)^n$, três possibilidades existem: 
 
 <ul>
 
@@ -488,11 +492,11 @@ $$
 
 cuja soma é $\lim_{n \to \infty} s_n = \lim_{n \to \infty} \left(\dfrac{1-x^n}{1-x}\right) = \dfrac{1}{1-x}$. Ou seja, podemos representar a função $f(x) = \dfrac{1}{1-x}$ como uma série de potências de $x$. Deste caso inicial já é possível representar diversas funções apenas com manipulações algébricas. 
 
-<aside>
+<aside class="example" data-title="Expressando funções como séries de potências">
 
-<b>Exemplo (Stewart 2013)</b> — Expresse $f(x) = \dfrac{1}{1+x^2}$ como uma série de potências e encontre o intervalo de convergência. 
+Expresse $f(x) = \dfrac{1}{1+x^2}$ como uma série de potências e encontre o intervalo de convergência. 
 
-<b>Solução</b> — Ao trocar $x$ por $-x^2$ na expressão da soma da progressão geométrica, obtemos: 
+Ao trocar $x$ por $-x^2$ na expressão da soma da progressão geométrica, obtemos: 
 
 $$
 \dfrac{1}{1+x^2} = \dfrac{1}{1-(-x^2)} = \sum_{n = 0}^{\infty} (-x^2)^n = \sum_{n=0}^{\infty} (-1)^n x^{2n} = 1 - x^2 + x^4 - x^6 + x^8 - \dots
@@ -506,9 +510,9 @@ Em razão de também ser uma série geométrica, esta converge em $r \in (-1, 1)
 
 Como ilustrado no estudo de oscilações de uma corda (cf. <a href="/books/scholarium/physics/physics_two/oscillations_two.html" target="_blank">Oscilações II</a> e <a href="/books/scholarium/physics/physics_two/waves.html" target="_blank">Ondas</a>) pela representação de seu movimento através da combinação linear de seus modos normais, é possível derivar e integrar alguns tipos de séries. Este tratamento matemático é válido para as séries trigonométricas.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se a série de potências $\sum c_n(x-a)^N$ tiver um raio de convergência $R \gt 0$, então 
+Se a série de potências $\sum c_n(x-a)^N$ tiver um raio de convergência $R \gt 0$, então 
 
 $$
 f(x) = \sum_{n=0}^{\infty} c_n(x-a)^n
@@ -542,9 +546,9 @@ Como nota final, é interessante perceber que as séries de potências podem ser
 
 # Séries de Taylor e MacLaurin
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se $f$ tiver uma representação em série de potência em $a$, isto é, se 
+Se $f$ tiver uma representação em série de potência em $a$, isto é, se 
 
 $$
 f(x) = \sum_{n=0}^{\infty} c_n (x-a)^n, |x - a| \lt R 
@@ -566,9 +570,9 @@ $$
 
 A última equação do teorema anterior é batizada como <b>série de Taylor</b> da função $f$ em $a$ (ou, alternativamente, <i>em torno de </i> $a$ ou <i>centrada</i> em $a$). Quando $a=0$, denomina-se pela nomenclatura especial de <b>série de MacLaurin</b>. Além disso, as somas parciais (polinômios) são chamados polinômios de Taylor (ou MacLaurin) de n-ésimo grau de $f$ em $a$.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se $f(x) = T_n(x) + R_n(x)$, onde $T_n$ é o polinômio de Taylor de n-ésimo grau de $f$ em $a$ e 
+Se $f(x) = T_n(x) + R_n(x)$, onde $T_n$ é o polinômio de Taylor de n-ésimo grau de $f$ em $a$ e 
 
 $$
 \lim_{n \to \infty} R_n(x) = 0
@@ -578,9 +582,9 @@ para $|x-a| \lt R$, então $f$ é igual à soma de sua série de Taylor no inter
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Desigualdade de Taylor">
 
-<b>Teorema (desigualdade de Taylor)</b> — Se $|f^{(n+1)} (x)| \le M$ para $|x-a| \le d$, então o resto $R_n(x)$ da série de Taylor satisfaz a desigualdade 
+Se $|f^{(n+1)} (x)| \le M$ para $|x-a| \le d$, então o resto $R_n(x)$ da série de Taylor satisfaz a desigualdade 
 
 $$
 |R_n(x)| \le \dfrac{M}{(n+1)!}|x-a|^{n+1}, |x-a| \le d 
@@ -596,9 +600,9 @@ Vimos anteriormente (cf. <a href="/books/scholarium/math/calculus_one/derivative
 
 Abaixo, temos um exemplo. 
 
-<aside>
+<aside class="example" data-title="Aproximando funções por polinômios de Taylor">
 
-<b>Exemplo (Stewart 2013)</b> — Aproxime a função $\sqrt[3]{x}$ por um polinômio de Taylor de grau 2 em $a = 8$. Qual a precisão dessa aproximação quando $x \in [7, 9]$? 
+Aproxime a função $\sqrt[3]{x}$ por um polinômio de Taylor de grau 2 em $a = 8$. Qual a precisão dessa aproximação quando $x \in [7, 9]$? 
 
 <b>Solução</b> — Temos que $f(x) = x^{1/3}$, o que implica em $f'(x) = \dfrac{1}{3}x^{-2/3}$, $f''(x) = -\dfrac{2}{9}x^{-5/3}$ e $f'''(x) = \dfrac{10}{27}x^{-8/3}$. Além disso, $f(8) = 2$, $f'(8) = 1/12$ e $f''(8) = -1/144$. Portanto, o polinômio de Taylor de grau 2 é 
 

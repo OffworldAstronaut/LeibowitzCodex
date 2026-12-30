@@ -42,7 +42,7 @@ Denominamos $z = a + bi$ como um número complexo <b>real</b> se $b = 0$. Por ou
 
 Assim como os números reais, os números complexos dotados das operações de soma e multiplicação previamente definidas formam um <b>corpo</b>, possuindo as propriedades a seguir: 
 
-<aside>
+<aside class="proposition" data-title="Propriedades dos números complexos">
 
 1. $(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)$
 2. $z_1 + z_2 = z_2 + z_1$
@@ -58,15 +58,15 @@ Assim como os números reais, os números complexos dotados das operações de s
 
 Definimos o conjugado de um número complexo $z = a + bi$, representado por $\bar{z}$, como o número $\bar{z} = a - bi$. 
 
-<aside>
+<aside class="proposition" data-title="Conjugado do produto">
 
-<b>Teorema</b> — Dados dois números complexos, o conjugado de seu produto é o produto de seus conjugados. 
+Dados dois números complexos, o conjugado de seu produto é o produto de seus conjugados. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sejam $z_1 = a_1 + b_1i$ e $z_2 = a_2 + b_2i$ números complexos. Temos que $\bar{z_1} = a_1 - b_1i$ e $\bar{z_2} = a_2 - b_2i$ e, assim,
+Sejam $z_1 = a_1 + b_1i$ e $z_2 = a_2 + b_2i$ números complexos. Temos que $\bar{z_1} = a_1 - b_1i$ e $\bar{z_2} = a_2 - b_2i$ e, assim,
 
 $$
 \begin{align*}
@@ -97,27 +97,27 @@ como queríamos demonstrar.
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Conjugado do conjugado">
 
-<b>Teorema</b> — Dado um número complexo qualquer, este é o conjugado de seu conjugado.
-
-</aside>
-
-<aside>
-
-<b>Demonstração</b> — Seja $z = a + bi$ um número complexo. Logo, temos que $\bar{z} = a - bi$ e $\bar{\bar{z}} = a + bi = z$.
+Dado um número complexo qualquer, este é o conjugado de seu conjugado.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Teorema</b> — Dados dois números complexos $z_1 = a_1 + b_1i$ e $z_2 = a_2 + b_2i$, o conjugado de sua soma é a soma de seus conjugados.
+Seja $z = a + bi$ um número complexo. Logo, temos que $\bar{z} = a - bi$ e $\bar{\bar{z}} = a + bi = z$.
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Conjugado da soma">
 
-<b>Demonstração</b> — Tomando o conjugado de ambos os números, somando e reorganizando os termos, obtemos: 
+Dados dois números complexos $z_1 = a_1 + b_1i$ e $z_2 = a_2 + b_2i$, o conjugado de sua soma é a soma de seus conjugados.
+
+</aside>
+
+<aside class="proof">
+
+Tomando o conjugado de ambos os números, somando e reorganizando os termos, obtemos: 
 
 $$
 \bar{z_1} + \bar{z_2} = a_1 + a_2 - b_1i - b_2i = a_1 + a_2 - (b_1 + b_2)i 
@@ -139,13 +139,7 @@ Assim como os reais, podemos representar os números complexos como pontos num p
 
 Com efeito, em questões de notação, utilizamos $\Re{(z)}$ ou simplesmente $\text{Re}(z)$ para denotar a <b>parte real</b> de um número complexo $z$. Similarmente, $\Im{(z)}$ ou $\text{Im}(z)$ denota sua parte imaginária. Assim, para um número complexo qualquer $z = a + bi$, vale $\text{Re}(z) = a$ e $\text{Im}(z) = b$.
 
-Geometricamente, o produto pelo símbolo $i$ pode ser lido como uma rotação de $\dfrac{\pi}{2}$ radianos no sentido anti-horário, aplicada no vetor-ponto relacionado ao número complexo dado. Daqui, a noção de que $i^2 = -1$, previamente tida como axioma, sai naturalmente das consequências geométricas. 
-
-<aside>
-
-De forma mais simples, a justificativa para a definição da soma entre dois números complexos ser daquela maneira também surge naturalmente: é uma soma regular entre vetores no plano. 
-
-</aside>
+Geometricamente, o produto pelo símbolo $i$ pode ser lido como uma rotação de $\dfrac{\pi}{2}$ radianos no sentido anti-horário, aplicada no vetor-ponto relacionado ao número complexo dado. Daqui, a noção de que $i^2 = -1$, previamente tida como axioma, sai naturalmente das consequências geométricas.[^1]
 
 Para ilustrar isso, considere um vetor representando o número $z = 1 + 0i$. Rotacionar este vetor em $\dfrac{\pi}{2}$ leva-o ao número $z = i$ e, ao rotacionarmos este novamente, chegamos em $z = -1$. 
 
@@ -295,3 +289,5 @@ temos que se $z(t)$ é solução de uma equação diferencial linear de coeficie
 
 1. GUIDORIZZI, Hamilton Luiz. Um curso de cálculo. 5.ed., reimpr. Rio de Janeiro: LTC, 2011. 530 p. LTC
 2. NUSSENZVEIG, Herch Moysés. Curso de física básica, v. 2: Fluidos; oscilações e ondas; calor. 4. ed. rev. São Paulo: Blucher, 2002
+
+[^1]: De forma mais simples, a justificativa para a definição da soma entre dois números complexos ser daquela maneira também surge naturalmente: é uma soma regular entre vetores no plano. 

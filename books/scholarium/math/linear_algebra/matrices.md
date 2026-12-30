@@ -90,15 +90,15 @@ Para essa operação valem algumas propriedades. Considere $A, B, C \in M_{m \ti
     </tr>
 </table>
 
-<aside>
+<aside class="proposition" data-title="Associatividade">
 
-<b>Teorema</b> — A adição de matrizes é associativa.
+A adição de matrizes é associativa.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sejam $A=(a_{ij}), B=(b_{ij})$ e $C=(c_{ij})$. Então,
+Sejam $A=(a_{ij}), B=(b_{ij})$ e $C=(c_{ij})$. Então,
 
 $$
 [A+(B+C)]_{ij} = a_{ij} + (b_{ij}+c_{ij})
@@ -124,15 +124,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Comutatividade">
 
-<b>Teorema</b> — A adição de matrizes é comutativa.
+A adição de matrizes é comutativa.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Temos
+Temos
 
 $$
 (A+B)_{ij} = a_{ij}+b_{ij}
@@ -158,15 +158,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Existência de elemento neutro">
 
-<b>Teorema</b> — Existe matriz neutra para a adição.
+Existe matriz neutra para a adição.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Considere a matriz nula
+Considere a matriz nula
 
 $$
 O=(0)_{m \times n}.
@@ -186,15 +186,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Existência de matriz oposta">
 
-<b>Teorema</b> — Toda matriz possui elemento oposto.
+Toda matriz possui elemento oposto.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Dada $A=(a_{ij})$, definimos
+Dada $A=(a_{ij})$, definimos
 
 $$
 -A=(-a_{ij}).
@@ -263,15 +263,15 @@ Para esta operação valem as seguintes propriedades:
     </tr>
 </table>
 
-<aside>
+<aside class="proposition" data-title="Propriedades do produto por escalar">
 
-<b>Teorema</b> — Valem as propriedades do produto por escalar.
+Valem as propriedades do produto por escalar.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Todas seguem diretamente das propriedades dos números reais.
+Todas seguem diretamente das propriedades dos números reais.
 
 Por exemplo,
 
@@ -297,7 +297,7 @@ $$
 (\alpha+\beta)A=\alpha A+\beta A.
 $$
 
-As demais propriedades demonstram-se analogamente.
+As demais propriedades demonstram-se analogamente. Deixamos como exercício.
 
 </aside>
 
@@ -347,15 +347,15 @@ No produto entre matrizes valem as seguintes propriedades. Considere $A_{m \time
     </tr>
 </table>
 
-<aside>
+<aside class="proposition" data-title="Associatividade do produto de matrizes">
 
-<b>Teorema</b> — O produto de matrizes é associativo.
+O produto de matrizes é associativo.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Demonstração</b> — Considere o elemento $(i,k)$ de $A(BC)$:
+Considere o elemento $(i,k)$ de $A(BC)$:
 
 $$
 [A(BC)]_{ik}
@@ -405,15 +405,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proposition" data-title="Distributividade em relação à adição">
 
-<b>Teorema</b> — O produto de matrizes é distributivo em relação à adição.
+O produto de matrizes é distributivo em relação à adição.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Temos
+Temos
 
 $$
 [A(B+C)]_{ik}
@@ -466,15 +466,15 @@ $$
 
 Por ser elemento neutro dessa operação, esta matriz satisfaz a relação $AI_n = I_nA = A, \forall A$.
 
-<aside>
+<aside class="proposition" data-title="Matriz identidade como elemento neutro">
 
-<b>Teorema</b> — A matriz identidade é elemento neutro da multiplicação matricial.
+A matriz identidade é elemento neutro da multiplicação matricial.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Seja $A=(a_{ij})$. Então,
+Seja $A=(a_{ij})$. Então,
 
 $$
 (AI_n)_{ij} = \sum_{k=1}^n a_{ik}(I_n)_{kj}.
@@ -502,15 +502,15 @@ $$
 
 Dizemos ainda que certa matriz $A$ é <b>inversível</b> se, e somente se, existe uma matriz $B$ tal que $AB = BA = I_n$. Se esta matriz existe, $B$ é denominada <b>matriz inversa de $A$</b> e denotada por $A^{-1}$.
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se uma linha ou coluna de uma matriz é nula, esta matriz não é inversível.
+Se uma linha ou coluna de uma matriz é nula, esta matriz não é inversível.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Suponha que a linha $i$ de $A$ seja nula. Então, para qualquer matriz $B$, a linha $i$ de $AB$ também será nula, pois
+Suponha que a linha $i$ de $A$ seja nula. Então, para qualquer matriz $B$, a linha $i$ de $AB$ também será nula, pois
 
 $$
 (AB)_{ij}=\sum_{k=1}^n a_{ik}b_{kj}
@@ -524,9 +524,9 @@ O caso de coluna nula é análogo.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se $A$ e $B$ são inversíveis, então $AB$ também é inversível e
+Se $A$ e $B$ são inversíveis, então $AB$ também é inversível e
 
 $$
 (AB)^{-1}=B^{-1}A^{-1}.
@@ -534,9 +534,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Temos que
+Temos que
 
 $$
 (AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AI_nA^{-1} = AA^{-1} = I_n
@@ -552,9 +552,9 @@ Logo, $B^{-1}A^{-1}$ é a inversa de $AB$.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se $A$ é inversível, então
+Se $A$ é inversível, então
 
 $$
 (A^{-1})^{-1}=A.
@@ -562,9 +562,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Pela definição da matriz inversa,
+Pela definição da matriz inversa,
 
 $$
 AA^{-1}=A^{-1}A=I_n.
@@ -586,15 +586,15 @@ São operações elementares, de uma matriz $A$ qualquer, permutar duas de suas 
 
 De forma semelhante, se uma matriz $B$ pode ser obtida a partir de um número finito de operações elementares em $A$, dizemos que $A$ é <b>equivalente</b> a $B$ e denotamos esta relação por $A \sim B$. Valem as mesmas propriedades para a semelhança entre sistemas lineares.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Sistemas associados a matrizes equivalentes são equivalentes.
+Sistemas associados a matrizes equivalentes são equivalentes.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sejam $A$ e $A'$ matrizes equivalentes. Logo, sabemos que $A' = MA$, com $M$ sendo um produto de matrizes elementares e, consequentemente, inversível. 
+Sejam $A$ e $A'$ matrizes equivalentes. Logo, sabemos que $A' = MA$, com $M$ sendo um produto de matrizes elementares e, consequentemente, inversível. 
 
 Os sistemas $(I)$ e $(II)$ que tem $A$ e $A'$ como matrizes ampliadas podem ser escritos respectivamente como $NX = B$ e $N'X = B'$, com $N$ e $N'$ as matrizes de coeficientes e $B$ e $B'$ as matrizes formadas pela última coluna das matrizes ampliadas.
 
@@ -613,15 +613,15 @@ que seja solução de $(I)$ será solução de $(II)$ e vice-versa.
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Uma matriz $A$ é inversível se, e somente se, $A \sim I_n$. As mesmas operações que transformam $A$ em $I_n$ transformam $I_n$ em $A^{-1}$.
+Uma matriz $A$ é inversível se, e somente se, $A \sim I_n$. As mesmas operações que transformam $A$ em $I_n$ transformam $I_n$ em $A^{-1}$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Cada operação elementar sobre as linhas de uma matriz corresponde à multiplicação à esquerda por uma matriz elementar inversível.
+Cada operação elementar sobre as linhas de uma matriz corresponde à multiplicação à esquerda por uma matriz elementar inversível.
 
 Se uma sequência de operações transforma $A$ em $I_n$, então existem matrizes elementares $E_1,\dots,E_k$ tais que
 
@@ -693,9 +693,9 @@ A eliminação gaussiana pode ser utilizada também para a dedução da <b>inver
 
 Uma prática comum para o cálculo da inversa $A^{-1}$ de uma matriz $A$ é a escrita de $A$ ao lado da matriz identidade de mesma ordem. Após isso, executa-se a eliminação gaussiana em $A$ para transformá-la na identidade, enquanto as mesmas operações são realizadas na identidade ao lado. Ao final do processo, a matriz $A^{-1}$ estará ao lado da matriz $I_n$.
 
-<aside>
+<aside class="example" data-title="Eliminação gaussiana">
 
-<b>Exemplo</b> — Calcule a inversa da matriz $A$ abaixo pelo método da eliminação gaussiana.
+Calcule a inversa da matriz $A$ abaixo pelo método da eliminação gaussiana.
 
 $$
 A = 
@@ -793,9 +793,9 @@ $$
 X=A^{-1}B
 $$
 
-<aside>
+<aside class="theorem" data-title="Solução única para um sistema de Cramer">
 
-<b>Teorema</b> — Um sistema de Cramer possui solução única dada por
+Um sistema de Cramer possui solução única dada por
 
 $$
 X=A^{-1}B
@@ -803,9 +803,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Considere o sistema matricial
+Considere o sistema matricial
 
 $$
 AX=B
@@ -847,15 +847,15 @@ Um componente chave de um processo markoviano é o chamado <b>vetor de probabili
 
 Convém delimitar de forma clara a diferença entre um processo de Markov (o modelo matemático) e as <b>cadeias de Markov</b>, as sequências de estados produzidas por processos markovianos.
 
-<aside>
+<aside class="definition" data-title="Processo de Markov (cf. Boldrini)">
 
-<b>Definição (Processo de Markov, Boldrini)</b> — Um processo aleatório de Markov é um processo que pode assumir estados $a_1, \dots, a_r$ de tal modo que a probabilidade de transição de um estado $a_j$ para um estado $a_i$ seja $p_{ij}$, um número que só depende de $a_j$ e $a_i$.
+Um processo aleatório de Markov é um processo que pode assumir estados $a_1, \dots, a_r$ de tal modo que a probabilidade de transição de um estado $a_j$ para um estado $a_i$ seja $p_{ij}$, um número que só depende de $a_j$ e $a_i$.
 
 </aside>
 
-<aside>
+<aside class="definition" data-title="Matriz estocástica (cf. Boldrini)">
 
-<b>Definição (Matriz estocástica, Boldrini)</b> — A matriz de probabilidades de transição, também conhecida por matriz estocástica, é dada por 
+A matriz de probabilidades de transição, também conhecida por matriz estocástica, é dada por 
 
 $$
 T = 
@@ -871,9 +871,9 @@ com $p_{ij} \ge 0$. Além disso, toda coluna deve somar 1.
 
 </aside>
 
-<aside>
+<aside class="definition" data-title="Vetor de probabilidades (cf. Boldrini)">
 
-<b>Definição (Vetor de probabilidades, Boldrini)</b> — O vetor de probabilidades é aquele cuja i-ésima linha dá a probabilidade de ocorrência do estado $a_i$ após $n$ transições:
+O vetor de probabilidades é aquele cuja i-ésima linha dá a probabilidade de ocorrência do estado $a_i$ após $n$ transições:
 
 $$
 \begin{pmatrix}
@@ -904,15 +904,15 @@ $$
 
 É possível prever uma espécie de "último estado" do processo markoviano, isto é, um vetor de probabilidades que serve como ponto de chegada para todos os outros dados iterações suficientes, caso a matriz de transição $T$ atenda algumas conduções.
 
-<aside>
+<aside class="definition" data-title="Matriz regular (cf. Boldrini)">
 
-<b>Definição (Matriz regular, Boldrini)</b> — Uma matriz de probabilidades de transição é <b>regular</b> se alguma de suas potências possuem todos os seus elementos não-nulos.
+Uma matriz de probabilidades de transição é <b>regular</b> se alguma de suas potências possuem todos os seus elementos não-nulos.
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se a matriz $T_{r \times r}$ das probabilidades de transição é regular, então: as potências $T^n$ aproximam-se de uma matriz $P$, isto é, cada elemento de $T^n$ aproxima-se do elemento correspondente em $P$; todas as colunas de $P$ são iguais, dadas por um vetor coluna 
+Se a matriz $T_{r \times r}$ das probabilidades de transição é regular, então: as potências $T^n$ aproximam-se de uma matriz $P$, isto é, cada elemento de $T^n$ aproxima-se do elemento correspondente em $P$; todas as colunas de $P$ são iguais, dadas por um vetor coluna 
 
 $$
 V = 

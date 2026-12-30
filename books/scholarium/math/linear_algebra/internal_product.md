@@ -16,7 +16,6 @@ De forma geral, podemos definir o <b>produto interno</b> como uma função, deno
 
 $$
 \begin{align*}
-
     \langle u, v + w \rangle &= \langle u, v \rangle + \langle u, w \rangle, \forall u, v, w \in U \\ 
     \langle u, \alpha v \rangle &= \alpha \langle u, v \rangle, \forall \alpha \in \mathbb{R} \text{ e } \forall u, v \in U \\ 
     \langle u, v \rangle &= \langle v, u \rangle, \forall u, v \in U \\ 
@@ -49,7 +48,7 @@ $$
 \end{align*}
 $$
 
-Vale mencionar ainda um caso especial dos espaços com produto interno: os <b>espaços de Hilbert</b>.  São muito comuns na Física em função de sua essencialidade na descrição da mecânica quântica, embora sua definição precisa fuja do escopo atual. <!-- movi, conforme explicado abaixo, pois a definição mais precisa de espaço de Hilbert é "Espaço vetorial completo, isto é, em que toda sequência de Cauchy nele é convergente, com norma induzida pelo produto interno", que não envolve Necessariamente a noção de numerios compledxos. Tem mais ver com a métrica de distância, na verdade! --> 
+Vale mencionar ainda um caso especial dos espaços com produto interno: os <b>espaços de Hilbert</b>.  São muito comuns na Física em função de sua essencialidade na descrição da mecânica quântica, embora sua definição precisa fuja do escopo atual.
 
 ## Espaços hermitianos
 
@@ -67,6 +66,7 @@ $$
 $$
 
 em que a barra em cima indica a operação de complexo conjugado. Ou seja, diferentemente do caso real, o produto interno complexo é linear somente no <b>segundo argumento</b>, pela convenção adotada aqui, e a propriedade simétrica é agora chamada de simetria Hermitiana ou simetria conjugada. Assim, vale que, $\forall u_1, u_2, u, v_1,v_2,v \in V$ e $\forall \alpha,\beta \in \mathbb{C}$,
+
 $$
 \begin{aligned}
 \langle \alpha u_1 + \beta u_2, v \rangle
@@ -76,9 +76,8 @@ $$
 &= \langle u, \alpha v_1 \rangle + \langle u, \beta v_2 \rangle = \alpha\,\langle u, v_1 \rangle + \beta\,\langle u, v_2 \rangle
 \end{aligned}
 $$
-Nos espaços hermitianos valem tanto os conceitos fundamentais dos espaços euclidianos (norma, distância, ortogonalidade e bases ortonormais, complemento ortogonal e isometria) como os resultados importantes obtidos anteriormente, como a desigualdade de Cauchy-Schwarz, as propriedades da métrica induzida pela norma, a ortonormalização de Gram-Schmidt e a equivalência introduzida na seção sobre isometrias.
 
-<!-- Na verdade um espaço de Hilbert nem sequer precisa ser complexo, então movi esse trecho para a parte de espaços munidos de produto interno -->
+Nos espaços hermitianos valem tanto os conceitos fundamentais dos espaços euclidianos (norma, distância, ortogonalidade e bases ortonormais, complemento ortogonal e isometria) como os resultados importantes obtidos anteriormente, como a desigualdade de Cauchy-Schwarz, as propriedades da métrica induzida pela norma, a ortonormalização de Gram-Schmidt e a equivalência introduzida na seção sobre isometrias.
 
 # Norma e distância 
 
@@ -203,9 +202,9 @@ que é exatamente a relação onde $w_j = \langle v_j, w \rangle$. Além disso, 
 
 O processo de ortonormalização de Gram-Schmidt, nomeado em homenagem aos matemáticos Jorgen Pedersen Gram e Erhard Schmidt, é um algoritmo que, dado um conjunto de vetores, retorna uma base ortonormal para o espaço (euclidiano) destes vetores. É importante salientar que o espaço deve ser de dimensão finita. O coração deste algoritmo será enunciado por meio do teorema a seguir. 
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Seja $S = \{v_1, v_2, ..., v_n\}$ um subconjunto ortonormal de um espaço euclidiano $U$. Então, para todo $u \in U$, o vetor $w = u - \langle v_1, u \rangle v_1 - ... - \langle v_n, u \rangle v_n$ é ortogonal a todo vetor do subespaço gerado pelos vetores de $S$. 
+Seja $S = \{v_1, v_2, ..., v_n\}$ um subconjunto ortonormal de um espaço euclidiano $U$. Então, para todo $u \in U$, o vetor $w = u - \langle v_1, u \rangle v_1 - ... - \langle v_n, u \rangle v_n$ é ortogonal a todo vetor do subespaço gerado pelos vetores de $S$. 
 
 </aside>
 
@@ -215,9 +214,9 @@ Além disso, Gram e Schmidt chegaram à conclusão de que todo espaço euclidian
 
 <i>Exemplo de aplicação do processo de ortonormalização de Gram-Schmidt para a produção de uma base ortonormal para o $\mathbb{R}^3$. GIF sob Domínio Público, via <a href="https://commons.wikimedia.org/wiki/File:Gram-Schmidt_orthonormalization_process.gif" target="_blank">Wikimedia Commons</a>.</i>
 
-<aside>
+<aside class="example" data-title="Ortonormalização de Gram-Schmidt">
 
-<b>Exemplo (ortonormalização de Gram-Schmidt)</b> — Pelo processo de Gram-Schmidt, crie uma base ortonormal do $\mathbb{R}^3$ a partir da base $B = \{u_1 = (1, 0, 0), u_2 = (0, 1, 1), u_3 = (0, 1, 2)\}$. 
+Pelo processo de Gram-Schmidt, crie uma base ortonormal do $\mathbb{R}^3$ a partir da base $B = \{u_1 = (1, 0, 0), u_2 = (0, 1, 1), u_3 = (0, 1, 2)\}$. 
 
 Vamos criar um novo conjunto $B' = \{\}$. Inicialmente, temos que $B' = \{g_1\}$, com 
 
@@ -303,15 +302,15 @@ são ambos isometrias.
 
 Como últimos dois resultados importantes desta seção, é importante apresentar que toda isometria $T: U \to U$ é um isomorfismo e, além disso, que são equivalentes as afirmações: $T$ é isometria; $T$ transforma bases ortonormais de $U$ em bases ortonormais de $U$; $\langle T(u), T(v) \rangle = \langle u, v \rangle, \forall u, v \in U$.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Toda isometria $T \in L(U)$ é um isomorfismo. 
+Toda isometria $T \in L(U)$ é um isomorfismo. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Podemos demonstrar essa relação ao mostrar que a isometria $T$ é bijetora. De fato, temos que, dado um certo $u \in U$:
+Podemos demonstrar essa relação ao mostrar que a isometria $T$ é bijetora. De fato, temos que, dado um certo $u \in U$:
 
 $$
 T(u) = o \implies ||T(u)|| = 0 \implies ||u|| = 0 \implies u = o \implies \ker{T} = \{o\} 

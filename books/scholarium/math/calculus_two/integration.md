@@ -31,9 +31,9 @@ Agora, para compreendermos a definição exposta por Riemann para esse important
 
 Definimos a partição de um intervalo da seguinte maneira: 
 
-<aside>
+<aside class="definition" data-title="Partição de um intervalo">
 
-<b>Definição (partição de um intervalo)</b> — Dado um intervalo fechado $I=[a,b]$, chamamos <b>partição de $I$</b> o conjunto de $n+1$ pontos no intervalo $I$ de forma que o valor de cada um seja estritamente maior que o outro. Os valores extremos desse conjunto $P$ são os extremos do intervalo. 
+Dado um intervalo fechado $I=[a,b]$, chamamos <b>partição de $I$</b> o conjunto de $n+1$ pontos no intervalo $I$ de forma que o valor de cada um seja estritamente maior que o outro. Os valores extremos desse conjunto $P$ são os extremos do intervalo. 
 
 </aside>
 
@@ -53,9 +53,9 @@ Com $i$ referindo-se a cada ponto na partição. No exemplo acima, a norma da pa
 
 A soma de Riemann é uma das maneiras de construir a <b>integral de Riemann</b>, talvez a mais conhecida. Definimo-la da seguinte maneira: 
 
-<aside>
+<aside class="definition" data-title="Soma de Riemann">
 
-<b>Definição (soma de Riemann)</b> — Dados $f: [a,b] \rightarrow \mathbb{R}$ limitada; $P$ uma partição de $[a,b]$ e números $c_i \in [a,b]$ de forma que $t_{i - 1} \le c_i \le t_i$ — isto é, cada número $c_i$ pertencendo ao respectivo subintervalo de mesmo índice — definimos a <b>soma de Riemann referente à partição $P$ e à escolha dos $c_i$</b> por
+Dados $f: [a,b] \rightarrow \mathbb{R}$ limitada; $P$ uma partição de $[a,b]$ e números $c_i \in [a,b]$ de forma que $t_{i - 1} \le c_i \le t_i$ — isto é, cada número $c_i$ pertencendo ao respectivo subintervalo de mesmo índice — definimos a <b>soma de Riemann referente à partição $P$ e à escolha dos $c_i$</b> por
 
 $$
 S(f, P, \{c_i\}^n_{i=1}) = \sum_{i=1}^nf(c_i) \cdot \Delta t_i
@@ -75,9 +75,9 @@ Em outras palavras, se $c_i$ é um ponto escolhido no subintervalo $[t_{i-1}, t_
 
 Por fim, chegamos à definição de integral definida por Bernhard Riemann, que se utiliza dos conceitos expostos anteriormente, a <b>soma de Riemann</b> e a <b>partição de um intervalo</b>. Ela é definida da seguinte forma:
 
-<aside>
+<aside class="definition" data-title="Integral de Riemann">
 
-<b>Definição (integral de Riemann)</b> — Seja $f: [a,b] \rightarrow \mathbb{R}$ limitada. Dizemos que $f$ é integrável se existe $L \in \mathbb{R}$ tal que $L = \lim_{|P| \rightarrow 0} S(f, P, \{c_i\})$ para toda escolha possível dos $c_i$ numa partição $P$. 
+Seja $f: [a,b] \rightarrow \mathbb{R}$ limitada. Dizemos que $f$ é integrável se existe $L \in \mathbb{R}$ tal que $L = \lim_{|P| \rightarrow 0} S(f, P, \{c_i\})$ para toda escolha possível dos $c_i$ numa partição $P$. 
 Explicitamente, 
 
 $$
@@ -112,32 +112,39 @@ $$
 \end{align*}
 $$
 
-<!-- decidi introduzir essas propriedades pois nos "teoremas" abaixo você utiliza técnicas não desenvolvidas aqui (substituição), que são dispensáveis para as demonstrações -->
 Além da, mais geral, <b>propriedade de linearidade</b>:
+
 $$
 \int_a^b[c_1f(x)+c_2g(x)] \ dx = c_1\int_a^b f(x) \ dx + c_2\int_a^b g(x) \ dx \quad \forall c_1,c_2\in \mathbb{R}
 $$
+
 outras propriedades que merecem ser nomeadas são a <b>invariância sob translação</b>: para todo $c\in \mathbb{R}$, vale que
+
 $$
 \int_a^b f(x) \ dx=\int_{a+c}^{b+c} f(x-c) \ dx
 $$
+
 e a <b>dilatação ou contração do intervalo</b>: para $k\ne 0$, vale que
+
 $$
 k\int_a^b f(x) \ dx = \int_{ka}^{kb}f\left(\frac{x}{k}\right)\ dx
 $$
+
 ambas decorrentes de propriedades básicas de translação horizontal e vertical de funções.
+
 Com isso, define-se que 
+
 $$
 \int_a^b f(x) \ dx =-\int_b^a f(x) \ dx \implies \int_a^a f(x)=0
 $$
+
 Além disso, temos que toda função <b>contínua</b> é <b>integrável</b>, embora algumas funções descontínuas preservem a propriedade de integração. Encontrar todas as condições que tornam uma função integrável está fora do escopo deste documento.
 
 Como consequência dessas propriedades, segue algumas relações úteis:
 
+<aside class="theorem">
 
-<aside>
-
-<b>Teorema</b> — Seja $f: [-a, a] \to \mathbb{R}$ contínua e par. Logo, 
+Seja $f: [-a, a] \to \mathbb{R}$ contínua e par. Logo, 
 
 $$
 \int_{-a}^{a} f(x) \ dx = 2 \int_{0}^{a} f(x) \ dx 
@@ -145,9 +152,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se $f$ é par, $f(x) = f(-x), \forall x \in [-a, a]$. Dessa forma: 
+Se $f$ é par, $f(x) = f(-x), \forall x \in [-a, a]$. Dessa forma: 
 
 $$
 \begin{align*}
@@ -172,9 +179,9 @@ Provado.
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $f: [-a, a] \to \mathbb{R}$ uma função ímpar. Logo, 
+Seja $f: [-a, a] \to \mathbb{R}$ uma função ímpar. Logo, 
 
 $$
 \int_{-a}^{a} f(x) \ dx = 0 
@@ -182,9 +189,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se $f$ é ímpar, $f(-x) = -f(x), \forall x \in [-a, a]$. Assim, 
+Se $f$ é ímpar, $f(-x) = -f(x), \forall x \in [-a, a]$. Assim, 
 
 $$
 \begin{align*}
@@ -255,17 +262,17 @@ Que é de fato o valor da integral $\int_{0}^1 x^2 \ dx$.
 
 Definimos <b>primitivas</b>, também conhecidas como <b>antiderivadas</b>, da seguinte maneira:
 
-<aside>
+<aside class="definition" data-title="Primitiva de uma função">
 
-<b>Definição (primitiva de uma função)</b> — Seja $f: \mathbb{R} \rightarrow \mathbb{R}$ uma função. Uma <b>primitiva</b> de $f$ é uma função $F: \mathbb{R} \rightarrow \mathbb{R}$ derivável tal que $F'(X) = f(x)$.
+Seja $f: \mathbb{R} \rightarrow \mathbb{R}$ uma função. Uma <b>primitiva</b> de $f$ é uma função $F: \mathbb{R} \rightarrow \mathbb{R}$ derivável tal que $F'(X) = f(x)$.
 
 </aside>
 
 Uma consequência imediata dessa definição é a constatação de que <b>se uma função $f$ possui uma primitiva</b>, ela possui <b>infinitas</b> primitivas. Demonstrando essa afirmação:
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração (existência de infinitas primitivas)</b> — Se $F(x)$ e $G(x)$ são primitivas de uma função $f(x)$, então:
+Se $F(x)$ e $G(x)$ são primitivas de uma função $f(x)$, então:
 
 $$
 \begin{align*}
@@ -291,9 +298,9 @@ $$
 
 Por fim, é importante ter em mente outro teorema importante: <b>toda função contínua possui primitiva</b>.
 
-<aside>
+<aside class="proof" data-title="Toda função contínua possui primitiva">
 
-<b>Demonstração (toda função contínua possui primitiva)</b> — Seja $f: \mathbb{R} \rightarrow \mathbb{R}$ contínua. Tome $F(x) = \int_{a}^{x} f(t) \ dt$ e $a \in D_f$. 
+Seja $f: \mathbb{R} \rightarrow \mathbb{R}$ contínua. Tome $F(x) = \int_{a}^{x} f(t) \ dt$ e $a \in D_f$. 
 
 $$
 \begin{align}
@@ -318,7 +325,7 @@ Dessa forma, $F'(x)=f(x)$, que era o que queríamos demonstrar.
 
 Consequentemente, convém registrar aqui algumas primitivas recorrentes e, por isso, úteis de se ter em mente. Em todos os casos abaixo, $C \in \mathbb{R}$ é a constante de integração.
 
-<aside>
+<aside class="proposition" data-title="Primitivas recorrentes">
 
 $$
 \begin{align*}
@@ -350,9 +357,9 @@ Além disso, nota-se que para extrair a primitiva de uma função composta por u
 
 O <b>teorema fundamental do Cálculo</b>, geralmente dividido em duas partes, é de fato um dos resultados mais importantes da análise real. Esta conclusão matemática unifica o chamado "cálculo diferencial" com o "cálculo integral", estabelecendo a derivação e a integração como operações inversas.
 
-<aside>
+<aside class="lemma">
 
-<b>Lema</b> — Seja $f: [a, b] \to \mathbb{R}$ e $F: [a, b] \to \mathbb{R}$ uma primitiva de $f$. Além disso, seja $P: a = t_0 \lt t_1 \lt t_2 \lt \dots \lt t_n = b$ uma partição de $[a,b]$. 
+Seja $f: [a, b] \to \mathbb{R}$ e $F: [a, b] \to \mathbb{R}$ uma primitiva de $f$. Além disso, seja $P: a = t_0 \lt t_1 \lt t_2 \lt \dots \lt t_n = b$ uma partição de $[a,b]$. 
 
 Logo, existe uma escolha conveniente para os $c_i$, denotados por $\bar{c_i}$, em $[t_{i-1}, t_{i}]$, de forma que 
 
@@ -364,9 +371,9 @@ com $\Delta t_i = t_i - t_{i-1}$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Inicialmente, sabemos que: 
+Inicialmente, sabemos que: 
 
 $$
 F(b) - F(a) = \sum_{i = 1}^{n} \left[F(t_i) - F(t_{i-1})\right]
@@ -386,9 +393,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teorema fundamental do Cálculo (parte I)">
 
-<b>Teorema (fundamental do Cálculo, parte I)</b> — Seja $f: [a, b] \to \mathbb{R}$ integrável e $F(x)$ sua primitiva. Logo, 
+Seja $f: [a, b] \to \mathbb{R}$ integrável e $F(x)$ sua primitiva. Logo, 
 
 $$
 \int_{a}^{b} f(x) \ dx = F(b) - F(a)
@@ -396,9 +403,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Pelo lema anterior, sabemos que para uma partição $P$ qualquer de $[a,b]$, há uma escolha conveniente de $\bar{c_i}$ em cada subintervalo de forma que 
+Pelo lema anterior, sabemos que para uma partição $P$ qualquer de $[a,b]$, há uma escolha conveniente de $\bar{c_i}$ em cada subintervalo de forma que 
 
 $$
 F(b) - F(a) = \sum_{i = 1}^{n} f(\bar{c_i}) \Delta t_i
@@ -420,9 +427,9 @@ Como uma nota final, é importante lembrar que toda função contínua é integr
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teorema fundamental do Cálculo (parte II)">
 
-<b>Teorema (fundamental do Cálculo, parte II)</b> — Seja $g: I \to \mathbb{R}$, com $I \subset \mathbb{R}$, contínua e $a \in I$ fixo. Assim, para cada $x \in I$, $\int_{a}^{x} g(t) \ dt$ existe. Além disso, $\int_{a}^{x} g(t) \ dt$ é uma primitiva de $g(x)$, isto é, vale 
+Seja $g: I \to \mathbb{R}$, com $I \subset \mathbb{R}$, contínua e $a \in I$ fixo. Assim, para cada $x \in I$, $\int_{a}^{x} g(t) \ dt$ existe. Além disso, $\int_{a}^{x} g(t) \ dt$ é uma primitiva de $g(x)$, isto é, vale 
 
 $$
 \dfrac{d}{dx} \int_{a}^{x} g(t) \ dt = g(x)
@@ -436,15 +443,15 @@ $$
 
 Podemos adaptar o <b>teorema do valor médio</b>, originalmente definido para a operação de derivação, para a integração.
 
-<aside>
+<aside class="theorem" data-title="Teorema do valor médio para integrais">
 
-<b>Teorema (do valor médio para integrais)</b> — Sejam $\phi, f: [a,b] \rightarrow \mathbb{R}$ contínuas com $\phi \ge 0, \forall x \in [a, b]$. Então existe $c \in [a,b]$ tal que $\int_{a}^{b} f(x) \phi(x) \ dx = f(c) \cdot \int_{a}^{b} \phi(x) \ dx$.
+Sejam $\phi, f: [a,b] \rightarrow \mathbb{R}$ contínuas com $\phi \ge 0, \forall x \in [a, b]$. Então existe $c \in [a,b]$ tal que $\int_{a}^{b} f(x) \phi(x) \ dx = f(c) \cdot \int_{a}^{b} \phi(x) \ dx$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — O teorema de Weierstrass (também conhecido pela alcunha <b>teorema dos valores extremos</b>) expõe que $\exists m, M \in \mathbb{R}$ tais que $m \le f(x) \le M, \forall x \in [a,b]$.
+O teorema de Weierstrass (também conhecido pela alcunha <b>teorema dos valores extremos</b>) expõe que $\exists m, M \in \mathbb{R}$ tais que $m \le f(x) \le M, \forall x \in [a,b]$.
 
 Como $\phi \ge 0, \forall x \in [a,b]$, temos que: 
 
@@ -481,9 +488,9 @@ Calcular essa última expressão é o equivalente de encontrar a área do retân
 
 ## Problemas 
 
-<aside>
+<aside class="exercise" data-title="Problema 1">
 
-<b>Problema 1.</b> Encontre as primitivas: 
+Encontre as primitivas: 
 
 $$
 \begin{align*}
@@ -499,9 +506,7 @@ $$
 
 ## Resoluções
 
-<aside>
-
-<b>Problema 1 (item a).</b>
+<aside class="exercise" data-title="Solução 1 (item a)">
 
 $$
 \begin{align*}
@@ -513,9 +518,7 @@ $$
 
 </aside>
 
-<aside>
-
-<b>Problema 1 (item b).</b>
+<aside class="exercise" data-title="Solução 1 (item b)">
 
 $$
 \begin{align*}
@@ -526,9 +529,7 @@ $$
 
 </aside>
 
-<aside>
-
-<b>Problema 1 (item c).</b>
+<aside class="exercise" data-title="Solução 1 (item c)">
 
 $$
 \begin{align*}
@@ -538,9 +539,7 @@ $$
 
 </aside>
 
-<aside>
-
-<b>Problema 1 (item d).</b>
+<aside class="exercise" data-title="Solução 1 (item d)">
 
 $$
 \begin{align*}
@@ -551,7 +550,7 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 1 (item e)">
 
 <b>Problema 1 (item e).</b>
 

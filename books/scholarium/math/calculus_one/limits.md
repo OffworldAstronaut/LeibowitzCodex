@@ -23,7 +23,7 @@ e lemos assim: “O limite da função $f$ é igual a $L$, quando $x$ tende para
 
 Vale lembrar que estamos assumindo algumas coisas aqui, como o fato de $f$ ser uma função com domínio e contradomínio na reta dos números reais.
 
-<aside>
+<aside class="remark" data-title="Cálculo de limites">
 
 Num primeiro momento, nossa única ferramenta no cálculo desses limites é a aproximação numérica e, por consequência, a interpretação de gráficos.
 Isso mudará quando virmos algumas propriedades de limites, e poderemos calculá-los sem (muito) esforço.
@@ -34,9 +34,9 @@ Isso mudará quando virmos algumas propriedades de limites, e poderemos calculá
 
 Conceitos como "tender", "aproximar" e "proximidade" são abstratos o suficiente de forma que a definição intuitiva não possa ser classificada como uma definição matemática de fato. Dessa forma, a definição épsilon-delta de limites, também conhecida por <b>definição formal de limites</b>, cumpre o requisito de ser rigorosa. 
 
-<aside>
+<aside class="definition" data-title="Limite de uma função num ponto">
 
-<b>Definição (Limite de uma função num ponto) — </b> Suponha uma função $f : \mathbb{R} \rightarrow \mathbb{R}$ e dois números reais, $a$ e $L$. Se, para todo $\varepsilon \gt 0$, existir um $\delta \gt 0$ tal que $0 \lt |x - a| \lt \delta$ implica $|f(x) - L| < \varepsilon$, dizemos que $L$ é o limite de $f(x)$ quando $x$ tende a $a$, e escrevemos: 
+Suponha uma função $f : \mathbb{R} \rightarrow \mathbb{R}$ e dois números reais, $a$ e $L$. Se, para todo $\varepsilon \gt 0$, existir um $\delta \gt 0$ tal que $0 \lt |x - a| \lt \delta$ implica $|f(x) - L| < \varepsilon$, dizemos que $L$ é o limite de $f(x)$ quando $x$ tende a $a$, e escrevemos: 
 
 $$
 \lim_{x \rightarrow a} f(x) = L
@@ -44,9 +44,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Definição formal de limite">
 
-<b>Exemplo I (Definição formal de limites, retirado de <a target="_blank" href="https://www.ocf.berkeley.edu/~yosenl/math/epsilon-delta.pdf">Lin, 2001</a>)</b> — Pela definição épsilon-delta, prove o seguinte limite.
+Pela definição épsilon-delta, prove o seguinte limite.
 
 $$
 \lim_{x \rightarrow 1} 3x-1 = 2 
@@ -79,9 +79,9 @@ Todas as provas irão seguir o mesmo padrão, buscando simplificar a função pa
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Definição formal de limite">
 
-<b>Exemplo II (Definição formal de limites)</b> — Pela definição épsilon-delta, prove o seguinte limite.
+Pela definição épsilon-delta, prove o seguinte limite.
 
 $$
 \lim_{x \to 4} x^2 = 16
@@ -101,9 +101,9 @@ Logo, temos que $|x-4| \lt \dfrac{\varepsilon}{9}$ com $\delta = \min{\left(1, \
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Definição formal de limite">
 
-<b>Exemplo III (Definição formal de limites)</b> — Pela definição épsilon-delta, prove o seguinte limite.
+Pela definição épsilon-delta, prove o seguinte limite.
 
 $$
 \lim_{x \to 9} \sqrt{x} = 3
@@ -358,9 +358,9 @@ Quando encontrarmos alguma indeterminação, temos mais uma arma para utilizar e
 
 Também conhecido pelo nome — bem mais descritivo — de **teorema do sanduíche**, o teorema do confronto é uma ferramenta muito útil na determinação de limites de algumas funções de comportamento mais errático.
 
-<aside>
+<aside class="theorem" data-title="Teorema do confronto"> 
 
-<b>Teorema (Prof. Dr. José Carlos de Lima, Teorema do Confronto)</b> — Dado um número real $a$, seja $I$ um intervalo aberto tal que $a \in I$. Sejam $f, g$ e $h$ funções reais definidas no intervalo aberto $I$ tais que
+Dado um número real $a$, seja $I$ um intervalo aberto tal que $a \in I$. Sejam $f, g$ e $h$ funções reais definidas no intervalo aberto $I$ tais que
 
 $$
 g(x) \le f(x) \le h(x)
@@ -472,22 +472,22 @@ Quando estudamos matemática, normalmente temos uma noção do significado de ex
 
 É interessante definirmos esses conceitos de maneira mais precisa, no estudo do Cálculo, por sua tremenda utilidade nesse campo da matemática e consequentemente em muitos outros, como probabilidade. Uma das ferramentas para fazermos isso são os <b>limites</b>.
 
-Dessa forma, podemos definir continuidade da seguinte maneira:
+Dessa forma, podemos definir continuidade (num ponto) da seguinte maneira:
 
-<aside>
+<aside class="definition" data-title="Continuidade num ponto">
 
-<b>Definição (Prof. Dr. José Carlos de Lima, Continuidade)</b> — Dizemos que uma função $f$ é contínua em um número $a$ se, e somente se, ocorrer que $\lim_{x \rightarrow a} f(x) = f(a)$.
+Dizemos que uma função $f$ é contínua em um número $a$ se, e somente se, ocorrer que $\lim_{x \rightarrow a} f(x) = f(a)$.
 Se $f$ não é contínua em $a$, dizemos simplesmente que ela é descontínua em $a$.
 
 </aside>
 
 As definições de <b>continuidade à direita</b> e <b>continuidade à esquerda</b> podem ser extraídas dessa definição primordial pela mudança do limite padrão pelo limite lateral correspondente.
 
-Podemos ainda expandir o conceito de <b>continuidade</b> exposto acima, que se preocupa apenas com a função num dado número, para que abranja todo um intervalo. 
+Podemos ainda expandir o conceito de <b>continuidade</b> exposto acima, que se preocupa apenas com a função num dado número, para que abranja um intervalo. 
 
-<aside>
+<aside class="definition" data-title="Continuidade num intervalo">
 
-<b>Definição (Prof. Dr. José Carlos de Lima, Continuidade num intervalo)</b> — Uma função é dita contínua em um intervalo $I$ se ela é contínua para cada número $a$ desse intervalo, ou seja, para cada $a \in I$, teremos que $\lim_{x \rightarrow a}f(x)=f(a)$.
+Uma função é dita contínua em um intervalo $I$ se ela é contínua para cada número $a$ desse intervalo, ou seja, para cada $a \in I$, teremos que $\lim_{x \rightarrow a}f(x)=f(a)$.
 
 Caso $a$ seja algum dos extremos do intervalo, deve ser empregada a continuidade lateral adequada.
 
@@ -503,15 +503,15 @@ O <b>teorema do valor intermediário</b>, também conhecido por <b>teorema de Bo
 
 Uma de suas aplicações, por exemplo, é demonstrar que expressões complexas possuem raízes, fato que poderemos também demonstrar com o conceito de <b>derivada</b>, no futuro. 
 
-<aside>
+<aside class="theorem" data-title="Teorema do valor intermediário">
 
-<b>Teorema — (Guidorizzi, Teorema do Valor Intermediário)</b> — Se $f$ for contínua no intervalo fechado $[a,b]$ e se $\gamma$ for um real compreendido entre $f(a)$ e $f(b)$, então existirá pelo menos um $c$ em $[a,b]$ tal que $f(c) = \gamma$. 
+Se $f$ for contínua no intervalo fechado $[a,b]$ e se $\gamma$ for um real compreendido entre $f(a)$ e $f(b)$, então existirá pelo menos um $c$ em $[a,b]$ tal que $f(c) = \gamma$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Suponhamos $f(a) \lt \gamma \lt f(b)$. Consideremos a função 
+Suponhamos $f(a) \lt \gamma \lt f(b)$. Consideremos a função 
 
 $$
 g(x) = f(x) - \gamma, x \in [a,b]
@@ -529,15 +529,15 @@ Pelo <b>teorema do anulamento</b>, existe $c$ em $[a,b]$ tal que $g(c) = 0$, ou 
 
 Conforme mencionado por Guidorizzi, está abaixo o teorema do anulamento.
 
-<aside>
+<aside class="theorem" data-title="Teorema do anulamento">
 
-<b>Teorema (Guidorizzi, Teorema do anulamento)</b> — Se $f$ for contínua em $[a,b]$ e se $f(a)$ e $f(b)$ tiverem sinais contrários, então existirá pelo menos um $c \in [a,b]$ tal que $f(c) = 0$. 
+Se $f$ for contínua em $[a,b]$ e se $f(a)$ e $f(b)$ tiverem sinais contrários, então existirá pelo menos um $c \in [a,b]$ tal que $f(c) = 0$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Suponhamos $f(a) \lt 0$ e $f(b) \gt 0$. Façamos $a = a_0$ e $b = b_0$; seja $c_0$ o ponto médio do segmento $[a_0, b_0]$. Temos 
+Suponhamos $f(a) \lt 0$ e $f(b) \gt 0$. Façamos $a = a_0$ e $b = b_0$; seja $c_0$ o ponto médio do segmento $[a_0, b_0]$. Temos 
 
 $$
 f(c_0) \lt 0 \text{ ou } f(c_0) \ge 0
@@ -579,9 +579,9 @@ Portanto, segue que $f(c) \le 0$ e, simultâneamente, $f(c) \ge 0$. Portanto, $f
 
 Percebe-se que é necessário ainda ter em mente algo ainda mais fundamental: o teorema dos intervalos encaixantes. 
 
-<aside>
+<aside class="theorem" data-title="Propriedade dos intervalos encaixantes">
 
-<b>Teorema (Guidorizzi, Propriedade dos Intervalos Encaixantes)</b> — Seja $[a_0, b_0], [a_1, b_1], [a_2, b_2], ..., [a_n, b_n]$ uma sequência de intervalos de forma que cada intervalo da sequência contenha o seguinte: para todo $r \gt 0$, existe um natural $n$ tal que $b_n - a_n \lt r$ (à medida que $n$ cresce, o comprimento do intervalo $[a_n, b_n]$ tende à zero). Logo, existe um único $\alpha \in \mathbb{R}$ que pertence a todos os intervalos da sequência. Como consequência, vemos que a reta real não possui "buracos", com todos os seus pontos sendo relacionados a um número real.
+Seja $[a_0, b_0], [a_1, b_1], [a_2, b_2], ..., [a_n, b_n]$ uma sequência de intervalos de forma que cada intervalo da sequência contenha o seguinte: para todo $r \gt 0$, existe um natural $n$ tal que $b_n - a_n \lt r$ (à medida que $n$ cresce, o comprimento do intervalo $[a_n, b_n]$ tende à zero). Logo, existe um único $\alpha \in \mathbb{R}$ que pertence a todos os intervalos da sequência. Como consequência, vemos que a reta real não possui "buracos", com todos os seus pontos sendo relacionados a um número real.
 
 </aside>
 
@@ -593,9 +593,9 @@ Denominamos o limite $\lim_{x \rightarrow 0}\dfrac{\sin{x}}{x} = 1$ como o <b>li
 
 Para sua demonstração abaixo, nós iremos utilizar apenas o ciclo trigonométrico, formando uma desigualdade de funções com origem geométrica e, por fim, aplicar o teorema do confronto devido a sua continuidade.
 
-<aside>
+<aside class="proof" data-title="Limite fundamental trigonométrica">
 
-<b>Demonstração (Limite fundamental trigonométrico)</b> — No plano, construa o círculo trigonométrico, juntamente com a reta tangente $r: x = 1$. 
+No plano, construa o círculo trigonométrico, juntamente com a reta tangente $r: x = 1$. 
 
 Tomando um ângulo $\theta$ no primeiro quadrante, podemos considerar as figuras geométricas formadas pelo círculo unitário e os segmentos de reta considerados.
 

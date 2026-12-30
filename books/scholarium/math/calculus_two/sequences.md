@@ -22,15 +22,15 @@ com $q$ natural fixo.
 
 Sendo sequências funções, estas podem ser definidas através de uma expressão para seu <b>termo geral</b> $a_n$, como por exemplo a sequência $\{1, 2, 4, 8, \dots\}$ cujo termo geral é $a_n = 2^n, n \in \mathbb{N}$ com $n \ge 0$. Por outro lado, nem toda sequência pode ser expressa por meio de uma lei de formação concisa. Muitas, assim, são definidas por expressões de recorrência, com o n-ésimo termo dependendo dos anteriores: é o caso da famosa <i>sequência de Fibonacci</i>, nomeada em homenagem ao italiano Leonardo Fibonacci (1170-1250), que encontrou-a e popularizou-a ao resolver um problema sobre a reprodução de coelhos. 
 
-<aside>
+<aside class="example" data-title="Sequência de Fibonacci">
 
-<b>Exemplo (sequência de Fibonacci)</b> — Definimos $f_n: D_f \to \mathbb{N}$ a sequência regida pelas condições: $f_1 = f_2 = 1$; $f_n = f_{n-1} + f_{n-2}$; $D_f = \{n \in \mathbb{N} | n \ge 3\}$ como a sequência de Fibonacci. Seus primeiros termos são, assim, $\{1, 1, 2, 3, 5, 8, 13, 21, \dots\}$.
+Definimos $f_n: D_f \to \mathbb{N}$ a sequência regida pelas condições: $f_1 = f_2 = 1$; $f_n = f_{n-1} + f_{n-2}$; $D_f = \{n \in \mathbb{N} | n \ge 3\}$ como a sequência de Fibonacci. Seus primeiros termos são, assim, $\{1, 1, 2, 3, 5, 8, 13, 21, \dots\}$.
 
 </aside>
 
-<aside>
+<aside class="definition" data-title="Convergência e divergência">
 
-<b>Definição (convergência e divergência, Guidorizzi)</b> — Considere uma sequência de termo geral $a_n$ e $a \in \mathbb{R}$ qualquer. 
+Considere uma sequência de termo geral $a_n$ e $a \in \mathbb{R}$ qualquer. 
 
 Temos que: 
 
@@ -50,7 +50,7 @@ Se $\lim_{n \to \infty} a_n$ for finito, dizemos que a sequência $a_n$ é <b>co
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Limite infinito de uma sequência>
 
 <b>Exemplo</b> — Avalie o limite no infinito da sequência cujo termo geral é dado por:
 
@@ -69,23 +69,23 @@ $$
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se $\lim_{n \to \infty} |a_n| = 0$, então $\lim_{n \to \infty} a_n = 0$. 
+Se $\lim_{n \to \infty} |a_n| = 0$, então $\lim_{n \to \infty} a_n = 0$. 
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Se $\lim_{n \to \infty} a_n = L$ e $f: D_f \to \mathbb{R}$ contínua em $L$, então $\lim_{n \to \infty} f(a_n) = f(L)$. 
+Se $\lim_{n \to \infty} a_n = L$ e $f: D_f \to \mathbb{R}$ contínua em $L$, então $\lim_{n \to \infty} f(a_n) = f(L)$. 
 
 </aside>
 
 Um resultado notável é a validade do teorema do confronto para sequências. 
 
-<aside>
+<aside class="theorem" data-title="Teorema do confronto para sequências">
 
-<b>Teorema (do confronto)</b> — Dado um natural $n_1$ tal que $\forall n \ge n_1, a_n \le b_n \le c_n$ e um $\alpha \in \mathbb{R}$, 
+Dado um natural $n_1$ tal que $\forall n \ge n_1, a_n \le b_n \le c_n$ e um $\alpha \in \mathbb{R}$, 
 
 $$
 \lim_{n \to \infty} a_n = L = \lim_{n \to \infty} c_n \implies \lim_{n \to \infty} b_n = L
@@ -93,9 +93,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Como $\lim_{n \to \infty} a_n = L = \lim_{n \to \infty} c_n$, dado $\varepsilon \gt 0, \exists n_0 \in \mathbb{R}$ maior que $n_1$ tal que: 
+Como $\lim_{n \to \infty} a_n = L = \lim_{n \to \infty} c_n$, dado $\varepsilon \gt 0, \exists n_0 \in \mathbb{R}$ maior que $n_1$ tal que: 
 
 $$
 n \gt n_0 \implies 
@@ -115,9 +115,9 @@ Provado.
 
 </aside>
 
-<aside>
+<aside class="lemma">
 
-<b>Lema</b> — Dada uma sequência de termo geral 
+Dada uma sequência de termo geral 
 
 $$
 s_n = \sum_{k = 0}^n t^k
@@ -127,9 +127,9 @@ com $t \in [0, 1]$, temos que $s_n = \dfrac{1 - t^{n+1}}{1 - t}$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Temos que $s_n = 1 + t + t^2 + \dots + t^{n-1} + t^n$. 
+Temos que $s_n = 1 + t + t^2 + \dots + t^{n-1} + t^n$. 
 
 Multiplicando ambos os membros por $t$: 
 
@@ -153,9 +153,9 @@ Perceba que $s_n$ é precisamente a soma dos termos da progressão geométrica $
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Dada uma sequência de termo geral $t^k, t \in [0, 1]$, é válido que 
+Dada uma sequência de termo geral $t^k, t \in [0, 1]$, é válido que 
 
 $$
 \lim_{n \to \infty}\sum_{k=1}^n t^k = \dfrac{t}{1-t}
@@ -163,9 +163,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Temos que: 
+Temos que: 
 
 $$
 \sum_{k=1}^n t^k = 1 + t + t^2 + \dots + t^n = t(1 + t + \dots + t^{n-1})
@@ -189,9 +189,9 @@ Provado.
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $a_n$ uma sequência de forma que
+Seja $a_n$ uma sequência de forma que
 
 $$
 \lim_{n \to \infty} a_n = a
@@ -201,9 +201,9 @@ Logo, $\lim_{n \to \infty} \dfrac{a_1 + \dots + a_n}{n} = a$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Precisamos mostrar que $\forall \varepsilon \gt 0, \exists n_0 \in \mathbb{N}$ tal que 
+Precisamos mostrar que $\forall \varepsilon \gt 0, \exists n_0 \in \mathbb{N}$ tal que 
 
 $$
 n \gt n_0 \implies \left|\dfrac{a_1 + \dots + a_n}{n}\right| \lt \varepsilon 
@@ -264,9 +264,9 @@ Uma interpretação para esse resultado é que a média aritmética dos $n$ prim
 
 </aside>
 
-<aside>
+<aside class="remark">
 
-<b>Observação</b> — Seja $f(x): [q, +\infty] \to \mathbb{R}, q \in \mathbb{N}$. Além disso, seja a sequência de termo geral 
+Seja $f(x): [q, +\infty] \to \mathbb{R}, q \in \mathbb{N}$. Além disso, seja a sequência de termo geral 
 
 $$
 a_n = f(x), n \ge q
@@ -292,17 +292,17 @@ Sequências <b>monótonas</b> são crescentes ou decrescentes em todo o seu dom�
 
 Uma sequência é dita <b>limitada</b> se esta for limitada superiormente e inferiormente.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $a_n$ uma sequência crescente.[^1]
+Seja $a_n$ uma sequência crescente.[^1]
 
 Logo, se $a_n$ for uma sequência limitada superiormente, $a_n$ é convergente. Por outro lado, se $a_n$ não é limitada superiormente, $a_n$ diverge para $\infty$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Inicialmente, vamos provar a primeira afirmação. Considere o conjunto $\{a_n | n \ge 0\}$. Perceba que este é não-vazio e limitado superiormente. Consequentemente, admite supremo. Vamos denotá-lo por $a = \sup{\{a_n, n \ge 0\}}$. 
+Inicialmente, vamos provar a primeira afirmação. Considere o conjunto $\{a_n | n \ge 0\}$. Perceba que este é não-vazio e limitado superiormente. Consequentemente, admite supremo. Vamos denotá-lo por $a = \sup{\{a_n, n \ge 0\}}$. 
 
 Nosso objetivo será mostrar que $\lim_{n \to \infty}a_n = a$. 
 

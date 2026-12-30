@@ -96,9 +96,9 @@ Nota-se que em situações usuais, será necessário encontrar os extremos de in
 
 Ainda, caso as curvas cruzem-se mais de uma vez, será necessário analisar cada intervalo provocado pelas intersecções separadamente. 
 
-<aside>
+<aside class="example" data-title="Área entre curvas">
 
-<b>Exemplo.</b> Qual a área da região entre as curvas $y_1 = x^2$ e $y_2 = 2x-x^2$? 
+Qual a área da região entre as curvas $y_1 = x^2$ e $y_2 = 2x-x^2$? 
 
 Primeiro, precisamos encontrar os limites de integração, isto é, os pontos de intersecção entre as curvas. Igualando as funções e resolvendo-as, encontramos os pontos $(0,0)$ e $(1,1)$. Logo, nossa integral está definida no intervalo $[0,1]$. 
 
@@ -172,9 +172,9 @@ $$
 
 Nota-se que aqui estamos fazendo algumas considerações. Por exemplo, $A(x)$ é contínua no intervalo considerado (o sólido não tem "falhas"). 
 
-<aside>
+<aside class="Example" data-title="Volume de uma esfera">
 
-<b>Exemplo (Volume de uma esfera)</b>. Considere uma esfera de raio $r$ centrada na origem. A área de um disco formado pela intersecção de um plano que intersecta o eixo das abscissas em $x$ e é perpendicular a este eixo, com $x \in [-r, r]$, é da forma 
+Considere uma esfera de raio $r$ centrada na origem. A área de um disco formado pela intersecção de um plano que intersecta o eixo das abscissas em $x$ e é perpendicular a este eixo, com $x \in [-r, r]$, é da forma 
 
 $$
 A(x) = \pi y^2 = \pi(r^2-x^2)

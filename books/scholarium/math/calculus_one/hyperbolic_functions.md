@@ -57,9 +57,9 @@ Todas as funções hiperbólicas são contínuas e diferenciáveis em seu domín
 
 ## Funções regulares e recíprocas
 
-<aside>
+<aside class="proof" data-title="Derivada do seno hiperbólico">
 
-<b>Demonstração (Derivada do seno hiperbólico)</b> — Pelas propriedades de linearidade, derivada da soma e regra da cadeia, temos: 
+Pelas propriedades de linearidade, derivada da soma e regra da cadeia, temos: 
 
 $$
 \begin{align*}
@@ -72,9 +72,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do cosseno hiperbólico">
 
-<b>Demonstração (Derivada do cosseno hiperbólico)</b> — Pelas propriedades de linearidade, derivada da soma e regra da cadeia, temos: 
+Pelas propriedades de linearidade, derivada da soma e regra da cadeia, temos: 
 
 $$
 \begin{align*}
@@ -87,9 +87,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada da tangente hiperbólica">
 
-<b>Demonstração (Derivada da tangente hiperbólica)</b> — Pela regra do quociente, temos: 
+Pela regra do quociente, temos: 
 
 $$
 \begin{align*}
@@ -103,9 +103,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada da cossecante hiperbólica">
 
-<b>Demonstração (Derivada da cossecante hiperbólica)</b> — Pela regra do quociente, temos: 
+Pela regra do quociente, temos: 
 
 $$
 \begin{align*}
@@ -119,9 +119,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada da secante hiperbólica">
 
-<b>Demonstração (Derivada da secante hiperbólica)</b> — Pela regra do quociente temos: 
+Pela regra do quociente temos: 
 
 $$
 \begin{align*}
@@ -135,7 +135,7 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada da cotangente hiperbólica">
 
 <b>Demonstração (Derivada da cotangente hiperbólica)</b> — Pela regra do quociente, temos: 
 
@@ -155,9 +155,9 @@ $$
 
 Pela propriedade previamente demonstrada no códice sobre <a href="/books/scholarium/math/calculus_one/derivatives_inverses.html" target="_blank">derivadas inversas</a>, podemos facilmente encontrar as derivadas das funções inversas trigonométricas.
 
-<aside>
+<aside class="proof" data-title="Derivada do arco seno hiperbólico">
 
-<b>Demonstração (Derivada do arco seno hiperbólico)</b> — Aplicando a propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental da trigonometria, obtemos: 
+Aplicando a propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental da trigonometria, obtemos: 
 
 $$
 \begin{align*}
@@ -168,9 +168,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cosseno hiperbólico">
 
-<b>Demonstração (Derivada do arco cosseno hiperbólico)</b> — Pela propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental trigonométrica, temos: 
+Pela propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental trigonométrica, temos: 
 
 $$
 \begin{align*}
@@ -181,9 +181,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do arco tangente hiperbólico">
 
-<b>Demonstração (Derivada do arco tangente hiperbólico)</b> — Através da propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental da trigonometria, obtemos: 
+Através da propriedade previamente explorada, além do análogo hiperbólico para a relação fundamental da trigonometria, obtemos: 
 
 $$
 \begin{align*}
@@ -194,9 +194,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cossecante hiperbólico">
 
-<b>Demonstração (Derivada do arco cossecante hiperbólico)</b> — Por meio da propriedade previamente explorada e da relação hiperbólica análoga a relação fundamental trigonométrica, temos: 
+Por meio da propriedade previamente explorada e da relação hiperbólica análoga a relação fundamental trigonométrica, temos: 
 
 $$
 \begin{align*}
@@ -207,9 +207,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do arco secante hiperbólico">
 
-<b>Demonstração (Derivada do arco secante hiperbólico)</b> — Por meio da propriedade previamente explorada e da análoga relação hiperbólica a relação fundamental da trigonometria, obtemos: 
+Por meio da propriedade previamente explorada e da análoga relação hiperbólica a relação fundamental da trigonometria, obtemos: 
 
 $$
 \begin{align*}
@@ -220,9 +220,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Derivada do arco cotangente hiperbólico">
 
-<b>Demonstração (Derivada do arco cotangente hiperbólico)</b> — Por meio da propriedade previamente explorada e da análoga relação das funções hiperbólicas, que é análoga a relação trigonométrica fundamental, temos: 
+Por meio da propriedade previamente explorada e da análoga relação das funções hiperbólicas, que é análoga a relação trigonométrica fundamental, temos: 
 
 $$
 \begin{align*}

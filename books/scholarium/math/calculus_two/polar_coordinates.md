@@ -165,15 +165,15 @@ O termo $2a$, nesta equação, é a distância do mais distante ponto do cardioi
 
 Nota-se que, embora a equação acima seja a forma canônica de um cardioide — com sua direção de crescimento voltada para o eixo polar —, qualquer rotação da função continuará sendo uma forma válida para um cardioide. Em particular, as funções $r = 2a(1 + \sin{\theta})$, $r = 2a(1 - \cos{\theta})$ e $r = 2a(1 - \sin{\theta})$ são rotações de $n\pi/2$ sobre o cardioide canônico.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $r(\theta) = 2a(1+\cos{\theta})$ um cardioide qualquer. O comprimento total da curva será de $16a$.
+Seja $r(\theta) = 2a(1+\cos{\theta})$ um cardioide qualquer. O comprimento total da curva será de $16a$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Podemos verificar isso facilmente através da expressão deduzida anteriormente. Substituindo a função do cardioide na integral, obtemos: 
+Podemos verificar isso facilmente através da expressão deduzida anteriormente. Substituindo a função do cardioide na integral, obtemos: 
 
 $$
 \begin{align*}
@@ -192,15 +192,15 @@ Provado.
 
 O mesmo raciocínio pode ser empregado para encontrar a área de um cardioide qualquer.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $r(\theta) = 2a(1+\cos{\theta})$ um cardioide qualquer. A área total do interior da curva será de $6\pi a^2$.
+Seja $r(\theta) = 2a(1+\cos{\theta})$ um cardioide qualquer. A área total do interior da curva será de $6\pi a^2$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — É conhecido que a área de uma figura em coordenadas polares — isto é, a área da região entre a curva dada e o polo — é calculada a partir da integral 
+É conhecido que a área de uma figura em coordenadas polares — isto é, a área da região entre a curva dada e o polo — é calculada a partir da integral 
 
 $$
 A = \dfrac{1}{2}\int_{\alpha}^{\beta} r(\theta)^2 \ d\theta

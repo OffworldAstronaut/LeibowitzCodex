@@ -12,9 +12,9 @@ Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este enc
 
 De forma lacônica, podemos entender as formas bilineares como <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">funcionais lineares</a> em que cada termo do funcional é linear em relação ao outro.
 
-<aside>
+<aside class="definition" data-title="Formas bilineares">
 
-<b>Definição (Formas bilineares, Boldrini)</b> — Uma forma bilinear é uma aplicação $B: V \times V \to \mathbb{R}$ definida por $(v, w) \mapsto B(v, w)$ de forma que, para todo $w, v \in V \times V$: 
+Uma forma bilinear é uma aplicação $B: V \times V \to \mathbb{R}$ definida por $(v, w) \mapsto B(v, w)$ de forma que, para todo $w, v \in V \times V$: 
 
 $$
 \begin{align*}
@@ -26,15 +26,11 @@ $$
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Forma bilinear">
 
-<b>Exemplo</b> — Mostre que o produto escalar usual do $\mathbb{R}^N$, definido por $P: \mathbb{R}^N \times \mathbb{R}^N \to \mathbb{R}$, com $(u, v) \mapsto u_1v_1 + \dots + u_nv_n$.
+Mostre que o produto escalar usual do $\mathbb{R}^N$, definido por $P: \mathbb{R}^N \times \mathbb{R}^N \to \mathbb{R}$, com $(u, v) \mapsto u_1v_1 + \dots + u_nv_n$ é uma forma bilinear.
 
-</aside>
-
-<aside>
-
-<b>Solução</b> — Para a primeira parte deste exemplo, considere dois vetores $u, v \in \mathbb{R}^N$: 
+Considere dois vetores $u, v \in \mathbb{R}^N$: 
 
 $$
 \begin{array}{cc}
@@ -145,9 +141,9 @@ $$
 \end{align*}
 $$
 
-<aside>
+<aside class="example" data-title="Matriz de uma forma bilinear">
 
-<b>Exemplo (Boldrini)</b> — Seja $B: \mathbb{R}^2 \times \mathbb{R}^2 \to \mathbb{R}$ uma forma bilinear dada por $B(v, w) = -x_1y_1 + 2x_2y_1 + 5x_2y_2$ com $v = (x_1, x_2)$ e $w = (y_1, y_2)$. Considere então a base canônica de $\mathbb{R}^2$, $\alpha = \{e_1, e_2\}$. Logo, temos: 
+Seja $B: \mathbb{R}^2 \times \mathbb{R}^2 \to \mathbb{R}$ uma forma bilinear dada por $B(v, w) = -x_1y_1 + 2x_2y_1 + 5x_2y_2$ com $v = (x_1, x_2)$ e $w = (y_1, y_2)$. Considere então a base canônica de $\mathbb{R}^2$, $\alpha = \{e_1, e_2\}$. Logo, temos: 
 
 $$
 (B)^{\alpha}_{\alpha} =
@@ -179,23 +175,23 @@ $$
 
 Ainda podemos classificar as formas bilineares como <b>simétricas</b> ou não, de acordo com a definição a seguir. 
 
-<aside>
+<aside class="definition" data-title="Forma bilinear simétrica">
 
-<b>Definição (Forma bilinear simétrica, Boldrini)</b> — A forma bilinear $B: V \times V \to \mathbb{R}$ é simétrica se $B(v, w) = B(w, v) \forall v, w \in V$.
+A forma bilinear $B: V \times V \to \mathbb{R}$ é simétrica se $B(v, w) = B(w, v) \forall v, w \in V$.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Uma forma bilinear $B: V \times V \to \mathbb{R}$ é simétrica se, e somente se, $(B)_{\alpha}^{\alpha}$ é uma matriz simétrica.
+Uma forma bilinear $B: V \times V \to \mathbb{R}$ é simétrica se, e somente se, $(B)_{\alpha}^{\alpha}$ é uma matriz simétrica.
 
 </aside>
 
 # Formas quadráticas 
 
-<aside>
+<aside class="definition" data-title="Forma quadrática">
 
-<b>Definição (formas quadráticas, Boldrini)</b> — Seja $V$ um espaço vetorial sobre $\mathbb{R}$ e $B: V \times V \to \mathbb{R}$ uma forma bilinear simétrica. A função $Q: V \times \mathbb{R}$ definida por $Q(v) = B(u, v)$ é chamada <b>forma quadrática</b> associada a $B$.
+Seja $V$ um espaço vetorial sobre $\mathbb{R}$ e $B: V \times V \to \mathbb{R}$ uma forma bilinear simétrica. A função $Q: V \times \mathbb{R}$ definida por $Q(v) = B(u, v)$ é chamada <b>forma quadrática</b> associada a $B$.
 
 </aside>
 
@@ -230,9 +226,9 @@ $$
 
 Perceba que esta é a escrita matricial de uma forma quadrática.
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Seja $Q: \mathbb{R}^2 \to \mathbb{R}$ uma forma quadrática definida por $Q(x, y) = Ax^2 + Bxy + Cy^2$. Logo, sua forma matricial é dada por: 
+Seja $Q: \mathbb{R}^2 \to \mathbb{R}$ uma forma quadrática definida por $Q(x, y) = Ax^2 + Bxy + Cy^2$. Logo, sua forma matricial é dada por: 
 
 $$
 Q(x, y) = \begin{pmatrix}x & y\end{pmatrix}\begin{pmatrix}A & B/2 \\ B/2 & C\end{pmatrix}\begin{pmatrix}x \\ y\end{pmatrix}
@@ -240,9 +236,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Seja $Q: \mathbb{R^3} \to \mathbb{R}$ uma forma quadrática definida por $Q(x, y, z) = Ax^2 + By^2 + Cz^2 + Dxy + Eyz + Fxz$. Logo, sua forma matricial é dada por: 
+Seja $Q: \mathbb{R^3} \to \mathbb{R}$ uma forma quadrática definida por $Q(x, y, z) = Ax^2 + By^2 + Cz^2 + Dxy + Eyz + Fxz$. Logo, sua forma matricial é dada por: 
 
 $$
 Q(x, y, z) = \begin{pmatrix}x & y & z\end{pmatrix}
@@ -256,9 +252,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema (generalização para $n$ termos)</b> — Seja $Q: \mathbb{R}^n \to \mathbb{R}$ uma forma quadrática definida por:
+Seja $Q: \mathbb{R}^n \to \mathbb{R}$ uma forma quadrática definida por:
 
 $$
 Q(\mathbf{x}) = Q(x_1, \dots, x_n) = \sum_{r_1 + \dots + r_n = 2} a_{r_1, \dots, r_n} x_1^{r_1} \dots x_n^{r_n}
@@ -285,9 +281,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sejam $\mathbf{x} = \begin{pmatrix}x_1 & \dots & x_n\end{pmatrix}^T$ um vetor e $B = [b_{ij}]_{n \times n}$ uma matriz qualquer. 
+Sejam $\mathbf{x} = \begin{pmatrix}x_1 & \dots & x_n\end{pmatrix}^T$ um vetor e $B = [b_{ij}]_{n \times n}$ uma matriz qualquer. 
 
 Temos então que o produto $B\mathbf{x}$ é dado por:
 
@@ -349,9 +345,9 @@ Daqui é relativamente fácil perceber que na matriz o elemento $M_{ij}$ será m
 
 ## Diagonalização de formas quadráticas
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $Q(v) = B(v, v)$ uma forma quadrática em $V$. Logo, existe uma base ortonormal $\beta$ de $V$ de forma que, dado 
+Seja $Q(v) = B(v, v)$ uma forma quadrática em $V$. Logo, existe uma base ortonormal $\beta$ de $V$ de forma que, dado 
 
 $$
 (v)_{\beta} = \begin{pmatrix}y_1 \\ \vdots \\ y_n\end{pmatrix}
@@ -375,9 +371,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se $\alpha$ é uma base ortonormal qualquer de $V$, teremos que $Q(v) = B(v, v) = (v)_{\alpha}^T (B)_{\alpha}^{\alpha} (v)_{\alpha}$.
+Se $\alpha$ é uma base ortonormal qualquer de $V$, teremos que $Q(v) = B(v, v) = (v)_{\alpha}^T (B)_{\alpha}^{\alpha} (v)_{\alpha}$.
 
 Como a matriz $(B)_{\alpha}^{\alpha}$ é simétrica, esta corresponde a um operador auto-adjunto $T: V \to V$ de forma que sua matriz é a mesma da forma bilinear $B$, isto é, vale $(T)_{\alpha}^{\alpha} = B_{\alpha}^{\alpha}$.
 

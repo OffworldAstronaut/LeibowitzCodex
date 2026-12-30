@@ -12,29 +12,29 @@ Este manuscrito encontra-se razoavelmente completo, embora esteja passando por u
 
 O teorema de Rolle é um importante teorema da análise real que permite a identificação dos máximos e mínimos de uma função. Esta identificação é realizada por meio dos pontos em que a função derivada possui um valor nulo: qualquer ponto fora deste "equilíbrio" terá uma tendência de acréscimo ou decréscimo, a menos que a função seja constante em todo o intervalo.
 
-<aside>
+<aside class="theorem" data-title="Teorema de Rolle">
 
-<b>Teorema (Guidorizzi, Teorema de Rolle)</b> — Se $f$ for contínua em $[a, b]$, derivável em $(a, b)$ e $f(a)=f(b)$, então existirá pelo menos um $c \in (a, b)$ tal que $f'(c) = 0$. 
+Se $f$ for contínua em $[a, b]$, derivável em $(a, b)$ e $f(a)=f(b)$, então existirá pelo menos um $c \in (a, b)$ tal que $f'(c) = 0$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se $f$ for constante em $[a, b]$, então $f'(x)=0$ em $(a,b)$; logo, existirá $c \in (a, b)$ tal que $f'(c)=0$. Suponhamos então, que $f$ não seja constante em $[a, b]$. Como $f$ é contínua no intervalo fechado $[a,b]$, pelo teorema de Weierstrass, existem $x_1$ e $x_2$ em $[a,b]$ tais que $f(x_1)$ e $f(x_2)$ são, respectivamente, os valores máximo e mínimo de $f$ em $[a,b]$. Como $f(x_1) \neq f(x_2)$, pois estamos supondo $f$ não-constante em $[a,b]$, segue que $x_1$ ou $x_2$ pertence a $(a,b)$. Portanto, existe $c \in (a,b)$ tal que $f'(c) = 0$. 
+Se $f$ for constante em $[a, b]$, então $f'(x)=0$ em $(a,b)$; logo, existirá $c \in (a, b)$ tal que $f'(c)=0$. Suponhamos então, que $f$ não seja constante em $[a, b]$. Como $f$ é contínua no intervalo fechado $[a,b]$, pelo teorema de Weierstrass, existem $x_1$ e $x_2$ em $[a,b]$ tais que $f(x_1)$ e $f(x_2)$ são, respectivamente, os valores máximo e mínimo de $f$ em $[a,b]$. Como $f(x_1) \neq f(x_2)$, pois estamos supondo $f$ não-constante em $[a,b]$, segue que $x_1$ ou $x_2$ pertence a $(a,b)$. Portanto, existe $c \in (a,b)$ tal que $f'(c) = 0$. 
 
 </aside>
 
 Como a prova acima baseia-se no teorema de Weierstrass, também conhecido pela denominação <b>teorema dos valores extremos</b>, ele também está exposto abaixo segundo formulado por Guidorizzi em seu Curso de Cálculo.
 
-<aside>
+<aside class="theorem" data-title="Teorema de Weierstrass">
 
-<b>Teorema (Guidorizzi, Teorema de Weierstrass)</b> — Se $f$ for contínua em $[a,b]$, então existirão $x_1$ e $x_2$ em $[a,b]$ tais que $f(x_1) \le f(x) \le f(x_2)$ para todo $x \in [a,b]$. 
+Se $f$ for contínua em $[a,b]$, então existirão $x_1$ e $x_2$ em $[a,b]$ tais que $f(x_1) \le f(x) \le f(x_2)$ para todo $x \in [a,b]$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sendo $f$ contínua em $[a,b]$, $f$ será limitada em $[a,b]$, daí o conjunto 
+Sendo $f$ contínua em $[a,b]$, $f$ será limitada em $[a,b]$, daí o conjunto 
 
 $$
 A = \{f(x) | x \in [a,b]\}
@@ -79,9 +79,9 @@ Segue que $f(x) \lt M$ para todo $x \in [a,b]$ não pode ocorrer, logo, devemos 
 
 Perceba que para demonstrar o teorema de Weierstrass foram necessárias noções de <b>limitação de funções</b>. Por questões de completude, o teorema da limitação também está exposto abaixo, conforme Guidorizzi.
 
-<aside>
+<aside class="definition" data-title="Função limitada">
 
-<b>Definição (Guidorizzi, Função limitada)</b> — Dizemos que $f$ é <i>limitada</i> em $A \subset D_f$ se existir $M > 0$ tal que, para todo $x$ em $A$
+Dizemos que $f$ é <i>limitada</i> em $A \subset D_f$ se existir $M > 0$ tal que, para todo $x$ em $A$
 
 $$
 |f(x)| \le M
@@ -91,15 +91,15 @@ Da definição acima, segue que, se $f$ não for limitada em $B \subset D_f$, pa
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teorema da limitação">
 
-<b>Teorema (Guidorizzi, Teorema da limitação)</b> — Se $f$ for contínua no intervalo fechado $[a,b]$, então $f$ será limitada em $[a,b]$. 
+Se $f$ for contínua no intervalo fechado $[a,b]$, então $f$ será limitada em $[a,b]$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Suponhamos, por absurdo, que $f$ não seja limitada em $[a,b]$. Façamos $a = a_1$ e $b = b_1$; existe, então, $x_1 \in [a_1,b_1]$ tal que $|f(x_1) > 1$. Seja $c_1$ o ponto médio de $[a_1, b_1]$; $f$ não será limitada em um dos intervalos $[a_1, c_1]$ ou $[c_1, b_1]$; suponhamos que não seja limitada em $[c_1, b_1]$ e façamos $a_2 = c_1$ e $b_2 = b_1$. Não sendo $f$ limitada em $[a_2, b_2]$, existirá $x_2 \in [a_2, b_2]$ tal que $|f(x_2)| \gt 2$. Prosseguindo com este raciocínio, construiremos uma sequência de intervalos
+Suponhamos, por absurdo, que $f$ não seja limitada em $[a,b]$. Façamos $a = a_1$ e $b = b_1$; existe, então, $x_1 \in [a_1,b_1]$ tal que $|f(x_1) > 1$. Seja $c_1$ o ponto médio de $[a_1, b_1]$; $f$ não será limitada em um dos intervalos $[a_1, c_1]$ ou $[c_1, b_1]$; suponhamos que não seja limitada em $[c_1, b_1]$ e façamos $a_2 = c_1$ e $b_2 = b_1$. Não sendo $f$ limitada em $[a_2, b_2]$, existirá $x_2 \in [a_2, b_2]$ tal que $|f(x_2)| \gt 2$. Prosseguindo com este raciocínio, construiremos uma sequência de intervalos
 
 $$
 [a_1, b_1] \subset [a_2, b_2] \subset [a_3, b_3] \subset ... \subset [a_n, b_n]
@@ -125,9 +125,9 @@ Como a sequência $x_n$ converge para $c$ e $f$ é contínua em $c$, resulta que
 
 O <b>teorema do valor médio</b> (<b>de Lagrange</b>) é tido como um dos mais importantes teoremas da análise real. 
 
-<aside>
+<aside class="theorem" data-title="Teorema do valor médio">
 
-<b>Teorema (Guidorizzi, Teorema do valor médio)</b> — Seja $f$ uma função real definida no intervalo fechado $[a,b]$ e diferenciável no intervalo aberto $(a,b)$. Logo, existirá pelo menos um $c \in (a,b)$ tal que 
+Seja $f$ uma função real definida no intervalo fechado $[a,b]$ e diferenciável no intervalo aberto $(a,b)$. Logo, existirá pelo menos um $c \in (a,b)$ tal que 
 
 $$
 f'(c) = \dfrac{f(b)-f(a)}{b-a}
@@ -135,9 +135,9 @@ $$
 
 </aside>
 
-<aside>
+<aside clas="proof">
 
-<b>Demonstração</b> — Seja $g$ a função dada por 
+Seja $g$ a função dada por 
 
 $$
 \begin{align*}
@@ -182,9 +182,9 @@ Desse último caso, um exemplo de fácil visualização é o velocímetro de um 
 
 Um outro teorema ainda mais geral pode ser deduzido, sendo de boa utilidade. De fato, o teorema de Cauchy é uma generalização do teorema do valor médio, com este podendo ser obtido ao definir $g(x) = x$ no enunciado abaixo. 
 
-<aside>
+<aside class="theorem" data-title="Teorema de Cauchy">
 
-<b>Teorema (Guidorizzi, Teorema de Cauchy)</b> — Se $f$ e $g$ forem contínuas em $[a,b]$ e deriváveis em $(a,b)$, então existirá pelo menos um $c \in (a,b)$ tal que
+Se $f$ e $g$ forem contínuas em $[a,b]$ e deriváveis em $(a,b)$, então existirá pelo menos um $c \in (a,b)$ tal que
 
 $$
 [f(b) - f(a)]g'(c) = [g(b)-g(a)]f'(c)
@@ -198,9 +198,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Seja $h(x) = [f(b)-f(a)]g(x) - [g(b)-g(a)]f(x), x \in [a,b]$. 
+Seja $h(x) = [f(b)-f(a)]g(x) - [g(b)-g(a)]f(x), x \in [a,b]$. 
 
 Temos que $h$ é contínua em $[a,b]$ e derivável em $(a,b)$ e, além disso, que $h(a) = h(b)$. 
 
@@ -224,9 +224,9 @@ As regras de L'Hôpital, nomeadas em homenagem ao matemático francês Guillaume
 
 Esta simplificação, com efeito, permite a solução de indeterminações de tipo $\dfrac{0}{0}$ e $\dfrac{\infty}{\infty}$. 
 
-<aside>
+<aside class="theorem" data-title="Primeira regra de L'Hôpital">
 
-<b>Teorema (Guidorizzi, Primeira regra de L'Hôpital)</b> — Sejam $f$ e $g$ deriváveis em $(p - r, p)$ e em $(p, p+r)$ com $r \gt 0$. Além disso, $g'(x) \neq 0$ para $0 \lt |x - p| \lt r$. Nestas condições, se 
+Sejam $f$ e $g$ deriváveis em $(p - r, p)$ e em $(p, p+r)$ com $r \gt 0$. Além disso, $g'(x) \neq 0$ para $0 \lt |x - p| \lt r$. Nestas condições, se 
 
 $$
 \begin{align*}
@@ -245,9 +245,9 @@ Note que esta regra continua válida caso $x \to p$ seja substituído por $x \to
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Segunda regra de L'Hôpital">
 
-<b>Teorema (Guidorizzi, Segunda regra de L'Hôpital)</b> — Sejam $f$ e $g$ deriváveis em $(m, p)$ com $g'(x)\neq 0$ em $(m, p)$. Nestas condições, se 
+Sejam $f$ e $g$ deriváveis em $(m, p)$ com $g'(x)\neq 0$ em $(m, p)$. Nestas condições, se 
 
 $$
 \begin{align*}
@@ -308,11 +308,9 @@ Os problemas de <b>taxas relacionadas</b> são relativamente comuns. Neles temos
 
 Podemos citar como exemplo a questão abaixo, formulada pelo prof. Dr. José Carlos de Lima, do Instituto de Matemática da UFAL: 
 
-<aside>
+<aside class="example" data-title="Taxas relacionadas">
 
 Bombeando o ar para dentro de um balão esférico, observamos que seu volume aumenta a uma taxa de $100 \text{ m}^3 \text{/s}$. Quão rápido o raio do balão está aumentando quando o diâmetro do balão for 25 cm?
-
-</aside>
 
 Vamos anotar algumas informações. 
 
@@ -336,6 +334,8 @@ $$
 
 Ou seja, quando o diâmetro do balão for 50 cm, seu raio está crescendo numa taxa de $400 \text{/} \pi$ centímetros por segundo.
 
+</aside>
+
 # Fórmula de Taylor
 
 É possível aproximar localmente uma função diferenciável por meio de uma função afim. De fato, dada uma função $f(x)$, a função 
@@ -348,9 +348,10 @@ $$
 
 A função $T(x)$ recebe então o nome de <b>polinômio de Taylor</b> de $f$ de ordem 1 em volta de $x_0$. Com efeito, é possível montar uma expressão para o erro dessa aproximação linear em termos da segunda derivada de $f$. Na verdade, podemos continuar aumentando a precisão das nossas aproximações em torno de $x_0$ o tanto quanto quisermos, com polinômios de grau cada vez maiores, os <b>polinômios de Taylor</b>.
 
-<aside>
+<aside class="definition" data-title="Polinômio de Taylor">
 
-<b>Teorema</b> — Seja $f$ diferenciável de ordem $n$ no intervalo $I$, e seja $x_0 \in I$. 
+Seja $f$ diferenciável de ordem $n$ no intervalo $I$, e seja $x_0 \in I$. 
+
 O polinômio 
 
 $$
@@ -361,9 +362,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Fórmula de Taylor com resto de Lagrange">
 
-<b>Teorema (fórmula de Taylor com resto de Lagrange)</b> — Seja $f$ diferenciável de ordem $n+1$ no intervalo $I$ e sejam $x, x_0 \in I$. Existe, então, pelo menos um $\bar{x}$ no intervalo aberto de extremos $x_0$ e $x$ de forma que 
+Seja $f$ diferenciável de ordem $n+1$ no intervalo $I$ e sejam $x, x_0 \in I$. Existe, então, pelo menos um $\bar{x}$ no intervalo aberto de extremos $x_0$ e $x$ de forma que 
 
 $$
 f(x) = P(x) + \dfrac{f^{(n+1)}(\bar{x})}{(n+1)!}(x-x_0)^{n+1}
@@ -373,9 +374,9 @@ com $P(x)$ sendo o polinômio de Taylor de ordem $n$, como exposto anteriormente
 
 </aside>
 
-<aside>
+<aside class="corollary" data-title="Caso particular da desigualdade de Taylor">
 
-<b>Teorema (caso especial da <a href="/books/scholarium/math/calculus_two/series.html" target="_blank">desigualdade de Taylor</a>)</b> — Seja $f$ derivável até a segunda ordem no intervalo $I$, com $x_0 \in I$. Logo, existe $M \gt 0$ tal que $|f''(x)| \le M, \forall x \in I$ e, além disso, para todo $x \in I$ vale 
+Seja $f$ derivável até a segunda ordem no intervalo $I$, com $x_0 \in I$. Logo, existe $M \gt 0$ tal que $|f''(x)| \le M, \forall x \in I$ e, além disso, para todo $x \in I$ vale 
 
 $$
 |f(x) - P(x)| \le \dfrac{M}{2}|x - x_0|^2 
@@ -385,9 +386,9 @@ com $P(x) = f(x_0) + f'(x_0)(x-x_0)$.
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Aproximação por Taylor">
 
-<b>Exemplo</b> — Aproxime a função $\ln{x}$ no ponto $x_0 = 1.003$.
+Aproxime a função $\ln{x}$ no ponto $x_0 = 1.003$.
 
 Fazendo $f(x) = \ln{x}$, temos que o polinômio de Taylor de ordem 1 de $f$ nos arredores de $x_0 = 1$ é 
 

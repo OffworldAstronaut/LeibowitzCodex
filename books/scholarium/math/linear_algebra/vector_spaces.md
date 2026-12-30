@@ -12,9 +12,9 @@ Este manuscrito encontra-se num estágio considerável de evolução. Entretanto
 
 Chamamos espaços vetoriais todos os conjuntos $V \neq \emptyset$ munidos com duas operações ("adição" e "multiplicação por escalar"). Além disso, estas operações devem satisfazer cada uma algumas propriedades. Podemos, então, escrever a seguinte definição. 
 
-<aside>
+<aside class="definition" data-title="Espaço vetorial (cf. Callioli)">
 
-<b>Definição (Callioli, Espaço vetorial)</b> — Dizemos que um conjunto $V \neq \emptyset$ é um espaço vetorial sobre $\mathbb{R}$ quando, e somente quando, por um lado, existe uma adição $(u, v) \longmapsto u + v$ em $V$ de forma que: 
+Dizemos que um conjunto $V \neq \emptyset$ é um espaço vetorial sobre $\mathbb{R}$ quando, e somente quando, por um lado, existe uma adição $(u, v) \longmapsto u + v$ em $V$ de forma que: 
 
 1. $u + v = v + u, \forall u, v \in V$ (comutatividade)
 2. $u + (v + w) = (u + v) + w, \forall u, v, w \in V$ (associatividade)
@@ -36,7 +36,7 @@ De forma sucinta, os corpos são conjuntos munidos das operações de adição e
 
 Assim, quando um conjunto $V$ satisfaz os axiomas acima descritos, este recebe a classificação de <b>espaço vetorial</b> sobre o corpo escolhido. Seus elementos são denominados então <b>vetores</b> e os elementos do corpo escolhido <b>escalares</b>. Além disso, valem imediatamente a partir destes axiomas as seguintes propriedades. 
 
-<aside>
+<aside class="proposition" data-title="Propriedades de um espaço vetorial">
 
 1. Dado um espaço vetorial $V$, seu elemento neutro $o$ é único
 2. Dado um espaço vetorial $V$, o vetor oposto é único para cada vetor $a \in V$
@@ -58,9 +58,9 @@ $$
 
 De forma sucinta, um subespaço vetorial é um subconjunto de um espaço vetorial que, ao ser munido das mesmas operações de seu conjunto "pai", tornar-se também um espaço vetorial. Definimos: 
 
-<aside>
+<aside class="definition" data-title="Subespaço vetorial">
 
-<b>Definição (Callioli, Subespaço vetorial)</b> — Seja $V$ um espaço vetorial sobre $\mathbb{R}$. Um subespaço vetorial de $V$ é um subconjunto $W \subset V$, tal que: 
+Seja $V$ um espaço vetorial sobre $\mathbb{R}$. Um subespaço vetorial de $V$ é um subconjunto $W \subset V$, tal que: 
 
 1. $o \in W$
 2. $\forall u,v \in W, u + v \in W$ 
@@ -76,9 +76,9 @@ Por consequência das hipóteses, temos diretamente que se $W$ é subespaço vet
 
 Interessantemente, podemos definir uma operação <b>soma</b> para dois subespaços. 
 
-<aside>
+<aside class="definition" data-title="Soma de subespaços">
 
-<b>Definição (Callioli, Soma de subespaços)</b> — Sejam $U$ e $V$ subespaços vetoriais de um espaço vetorial $W$. Indicaremos por $U+V$ e chamaremos de <b>soma de $U$ com $V$</b> o seguinte subconjunto de W: 
+Sejam $U$ e $V$ subespaços vetoriais de um espaço vetorial $W$. Indicaremos por $U+V$ e chamaremos de <b>soma de $U$ com $V$</b> o seguinte subconjunto de W: 
 
 $$
 U + V = \{u + v | u \in U, v \in V\}
@@ -86,15 +86,17 @@ $$
 
 Desta operação decorre imediatamente que $U + V = V + U$, $U + {o} = U$ e $U \subset U + V$ e $V \subset U + V$. Além disso, $U + V$ também é um subespaço vetorial de $W$. 
 
-<aside>
+</b>
 
-<b>Teorema</b> — Dados dois subespaços vetoriais $U$ e $V$ de um espaço vetorial $U$, temos que $U + V$ também é um subespaço vetorial de $W$.
+<aside class="theorem">
+
+Dados dois subespaços vetoriais $U$ e $V$ de um espaço vetorial $U$, temos que $U + V$ também é um subespaço vetorial de $W$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Demonstrar que $U + V$ é um subespaço implica em verificar as três condições expostas anteriormente. Podemos ver que o vetor nulo de $W$ está em $U+V$, pois ambos são subespaços de $W$. 
+Demonstrar que $U + V$ é um subespaço implica em verificar as três condições expostas anteriormente. Podemos ver que o vetor nulo de $W$ está em $U+V$, pois ambos são subespaços de $W$. 
 
 A adição é fechada em $U+V$ pois é válido que 
 
@@ -114,8 +116,6 @@ Por fim, a multiplicação por escalar também é fechada em $U + V$, pois $\alp
 No caso especial em que $U \cap V = \{o\}$, denotamos a soma de $U$ e $V$ como $U \oplus V$ e a denominamos <b>soma direta</b> dos subespaços $U$ e $V$. Se $U$ e $V$ forem subespaços de um dado espaço vetorial $W$ de forma que sua soma direta for o espaço $W$, dizemos que $U$ e $V$ são suplementares (ou que um é suplementar do outro e vice-versa). 
 
 Além disso, temos que $W = U \oplus V \iff \forall w \in W$ existir uma única decomposição $w = u + v$, com $u \in U$ e $v \in V$. 
-
-</aside>
 
 # Base e dimensão
 
@@ -143,15 +143,15 @@ $$
 
 É importante ainda ressaltar que embora nos referimos a "base" de um espaço vetorial no singular, pode-se definir múltiplas bases para o mesmo espaço vetorial, entretanto, sua cardinalidade (e portanto, a dimensão) será sempre a mesma. Este resultado é referido como <b>teorema da invariância</b>.  
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $V$ um espaço vetorial e $\{v_1, \dots, v_n\}$ um conjunto de elementos que geram $V$. Logo, dentre estes elementos podemos extrair uma base para $V$.
+Seja $V$ um espaço vetorial e $\{v_1, \dots, v_n\}$ um conjunto de elementos que geram $V$. Logo, dentre estes elementos podemos extrair uma base para $V$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se o conjunto $\{v_1, \dots, v_n\}$ é linearmente independente, já temos uma base. Se o conjunto for linearmente dependente, por outro lado, temos que existem escalares $\alpha_1, \dots, \alpha_n$ tais que: 
+Se o conjunto $\{v_1, \dots, v_n\}$ é linearmente independente, já temos uma base. Se o conjunto for linearmente dependente, por outro lado, temos que existem escalares $\alpha_1, \dots, \alpha_n$ tais que: 
 
 $$
 \alpha_1 v_1 + \dots + \alpha_n v_n = \vec{o}
@@ -167,15 +167,15 @@ Logo, $v_n$ é combinação linear dos demais e o conjunto $\{v_1, \dots, v_{n-1
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Seja $V$ um espaço vetorial gerado por um conjunto finito de elementos $v_1, \dots, v_n$. Então, qualquer conjunto linearmente independente em $V$ possui no máximo $n$ elementos.
+Seja $V$ um espaço vetorial gerado por um conjunto finito de elementos $v_1, \dots, v_n$. Então, qualquer conjunto linearmente independente em $V$ possui no máximo $n$ elementos.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Considere $W \subset V$ de forma que $W = \{w_1, \dots, w_m\}$ com $m \gt n$. Nosso objetivo será mostrar que $W$ é linearmente dependente e, consequentemente, que qualquer conjunto linearmente independente possui no máximo $n$ elementos. 
+Considere $W \subset V$ de forma que $W = \{w_1, \dots, w_m\}$ com $m \gt n$. Nosso objetivo será mostrar que $W$ é linearmente dependente e, consequentemente, que qualquer conjunto linearmente independente possui no máximo $n$ elementos. 
 
 Como $\{v_1, \dots, v_n\}$ gera $V$, pelo teorema anterior, podemos extrair desse conjunto uma base para $V$, que iremos denotar por $\{v_1, \dots, v_r\}$. Logo, existem escalares $\alpha_{ij}$ com $i=1, 2, \dots, r$ e $j=1, 2, \dots, m$ tais que: 
 
@@ -211,29 +211,29 @@ Portanto, qualquer conjunto com mais que $n$ elementos será necessariamente lin
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teorema do completamento">
 
-<b>Teorema (do completamento)</b> — Qualquer conjunto de elementos linearmente independentes de um espaço vetorial $V$ de dimensão finita pode ser completado até formar uma base para $V$.
+Qualquer conjunto de elementos linearmente independentes de um espaço vetorial $V$ de dimensão finita pode ser completado até formar uma base para $V$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Seja $\dim{V} = n$ e $v_1, \dots, v_r$ elementos linearmente independentes em V. Pelo teorema anterior, $r \le n$. Se os elementos $v_1, \dots, v_r$ geram $V$, então $\{v_1, \dots, v_r\}$ já é uma base para o espaço. 
+Seja $\dim{V} = n$ e $v_1, \dots, v_r$ elementos linearmente independentes em V. Pelo teorema anterior, $r \le n$. Se os elementos $v_1, \dots, v_r$ geram $V$, então $\{v_1, \dots, v_r\}$ já é uma base para o espaço. 
 
 Caso contrário, existe $v_{r+1}$ em $V$ tal que $v_{r+1} \neq [v_1, \dots, v_r]$. Logo, o conjunto $\{v_1, \dots v_r, v_{r+1}\}$ é linearmente independente. Se este gerar $V$, temos uma base. Se não, podemos repetir o processo até formá-la, pois pelo teorema anteriores, não é possível haver um conjunto linearmente independente cuja cardinalidade ultrapasse a dimensão do espaço.
 
 </aside>
 
-<aside>
+<aside class="theorem" data-title="Teorema da invariância">
 
-<b>Teorema (da invariância)</b> — Qualquer base de um espaço vetorial (de dimensão finita) tem sempre o mesmo número finito de elementos. 
+Qualquer base de um espaço vetorial (de dimensão finita) tem sempre o mesmo número finito de elementos. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Sejam $A = \{v_1, \dots, v_n\}$ e $B = \{w_1, \dots w_m\}$ duas bases para o espaço vetorial $V$. 
+Sejam $A = \{v_1, \dots, v_n\}$ e $B = \{w_1, \dots w_m\}$ duas bases para o espaço vetorial $V$. 
 
 Como $A$ gera $V$ e $B$ é linearmente independente, temos que $m \le n$. Como $B$ gera $V$ e $A$ é linearmente independente, é válido também que $n \le m$. Logo, $m = n$ e qualquer base de $V$ possui o mesmo número de elementos.
 
@@ -246,7 +246,6 @@ Como $A$ gera $V$ e $B$ é linearmente independente, temos que $m \le n$. Como $
 $$
 \dim{(U + V)} = \dim{U} + \dim{V} - \dim{(U \cap V)}
 $$
-<!-- Olha só, é exatamente como é a probabilidade da união de dois eventos não mutuamente excludentes! Isso está relacionado ao conceito de medida -->
 
 ## Bases ordenadas e mudança de base
 

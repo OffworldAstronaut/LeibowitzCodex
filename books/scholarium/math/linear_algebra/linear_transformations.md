@@ -50,9 +50,9 @@ $$
 
 Isto é — da primeira afirmação para a última —, vale que uma transformação linear leva o vetor nulo de um espaço ao vetor nulo de outro espaço; que uma transformação linear de um oposto leva ao oposto da transformação linear do vetor; que a transformação linear da diferença entre dois vetores é a diferença das transformações lineares de cada vetor; que uma transformação linear leva de subespaço em subespaço e que, finalmente, a imagem da combinação linear de $n$ vetores é a combinação linear das imagens de $n$ vetores.
 
-<aside>
+<aside class="proof" data-title="Primeira propriedade">
 
-<b>Demonstração (primeira propriedade)</b> — Seja $F: U \to V$ uma transformação linear. Logo, vale que: 
+Seja $F: U \to V$ uma transformação linear. Logo, vale que: 
 
 $$
 F(0) = F(0 + 0) = F(0)+ F(0) \iff F(0) - F(0) = T(0) \iff T(0) = 0. 
@@ -60,9 +60,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Segunda propriedade">
 
-<b>Demonstração (segunda propriedade)</b> — Seja $F: U \to V$ uma transformação linear. Logo, temos: 
+Seja $F: U \to V$ uma transformação linear. Logo, temos: 
 
 $$
 \begin{align*}
@@ -75,9 +75,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Terceira propriedade">
 
-<b>Demonstração (terceira propriedade)</b> — Seja $F: U \to V$ uma transformação linear e $u_1, u_2 \in U$. Logo, vale que: 
+Seja $F: U \to V$ uma transformação linear e $u_1, u_2 \in U$. Logo, vale que: 
 
 $$
 F(u_1 - u_2) = F(u + (-u_2)) = F(u_1) + F(-u_2) = F(u_1) - F(u_2)
@@ -85,15 +85,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Quarta propriedade">
 
-<b>Demonstração (quarta propriedade)</b> — Mostrar que o conjunto imagem de $F$ é um subespaço de $V$ implica em mostrar que a este conjunto pertence o elemento nulo de $V$, que este é fechado na adição e que este também é fechado no produto por escalar. 
+Mostrar que o conjunto imagem de $F$ é um subespaço de $V$ implica em mostrar que a este conjunto pertence o elemento nulo de $V$, que este é fechado na adição e que este também é fechado no produto por escalar. 
 
 A primeira condição é evidentemente satisfeita pela primeira propriedade. A segunda e a terceira, por outro lado, são consequências diretas das propriedades básicas de transformações lineares. 
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Quinta propriedade">
 
 <b>Demonstração (quinta propriedade)</b> — Esta propriedade é consequência direta das condições básicas para uma aplicação ser uma transformação linear. 
 
@@ -120,17 +120,17 @@ Desta definição inicial decorre que o núcleo de uma transformação linear é
 
 Um resultado interessante que pode ser extraído é o seguinte:
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Dada uma transformação linear $T: U \to V$, é válido que $\dim{\ker{T}} \le \dim{U}$ e, ao mesmo tempo, é válido que $\dim{\Im(T)} \le \min{\{\dim{U}, \dim{V}\}}$. 
+Dada uma transformação linear $T: U \to V$, é válido que $\dim{\ker{T}} \le \dim{U}$ e, ao mesmo tempo, é válido que $\dim{\Im(T)} \le \min{\{\dim{U}, \dim{V}\}}$. 
 
 </aside>
 
 Além disso, um outro teorema relaciona o núcleo e a imagem de uma transformação por uma importante equação:
 
-<aside>
+<aside class="theorem" data-title="Teorema do núcleo e da imagem">
 
-<b>Teorema (do Núcleo e da Imagem)</b> — Dados dois espaços vetoriais $U$ e $V$ sobre $\mathbb{R}$, ambos com dimensão finita, então, para uma transformação linear qualquer $F: U \to V$, vale 
+Dados dois espaços vetoriais $U$ e $V$ sobre $\mathbb{R}$, ambos com dimensão finita, então, para uma transformação linear qualquer $F: U \to V$, vale 
 
 $$
 \dim{U} = \dim{\ker{F}} + \dim{\Im(F)}
@@ -138,9 +138,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Conforme Alfredo Vitorino, IMECC">
 
-<b>Demonstração (Alfredo Vitorino, IMECC)</b> — Considere $B_1 = \{u_1, \dots, u_r\}$ uma base para o núcleo de $F$. Logo, $\dim{\ker{F}}$= r. 
+Considere $B_1 = \{u_1, \dots, u_r\}$ uma base para o núcleo de $F$. Logo, $\dim{\ker{F}}$= r. 
 
 Sabemos que o núcleo de $F$ é um subespaço de $U$. Pelo teorema do completamento, a base $B_1$ pode ser completamente até obtermos uma bse para $U$, $B_2 = \{u_1, \dots, u_r, v_1, \dots, v_s\}$. 
 
@@ -178,15 +178,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="corollary">
 
-<b>Corolário</b> — Sejam $U$ e $V$ espaços vetoriais de mesma dimensão e uma transformação linear $F: U \to V$. São equivalentes as afirmações: $F$ é sobrejetora; $F$ é bijetora; $F$ é injetora; $F$ transforma uma base de $U$ em uma base de $V$. 
+Sejam $U$ e $V$ espaços vetoriais de mesma dimensão e uma transformação linear $F: U \to V$. São equivalentes as afirmações: $F$ é sobrejetora; $F$ é bijetora; $F$ é injetora; $F$ transforma uma base de $U$ em uma base de $V$. 
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Queremos primeiro mostrar que se $F$ é sobrejetora, isso implica que $F$ é injetora. 
+Queremos primeiro mostrar que se $F$ é sobrejetora, isso implica que $F$ é injetora. 
 
 Se $F$ é sobrejetora, significa que $\dim{\Im}(F) = \dim{V} \iff \dim{\ker{F}} = 0 \iff \ker{F} = \{\vec{O}_U\}$. Além disso, temos que, como o núcleo de $F$ contém apenas o vetor nulo, dados dois vetores quaisquer $u_1, u_2 \in U$: 
 
@@ -243,9 +243,9 @@ $$
 
 é a única condição necessária para que um subespaço $Z$ seja o núcleo de alguma transformação linear de $U$ em $V$. Com efeito, podemos resumir essas investigações num terceiro teorema. 
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Sejam $U$ e $V$ espaços vetoriais de dimensão finita. Um subespaço $Z$ de $U$ é o núcleo de uma transformação linear de $U$ em $V$ se, e somente se, $\dim{Z} \ge \dim{U} - \dim{V}$. Além disso, um subespaço $W$ de $V$ é a imagem de uma transformação linear de $U$ em $V$ se, e somente se, $\dim{W} \le \dim{U}$.
+Sejam $U$ e $V$ espaços vetoriais de dimensão finita. Um subespaço $Z$ de $U$ é o núcleo de uma transformação linear de $U$ em $V$ se, e somente se, $\dim{Z} \ge \dim{U} - \dim{V}$. Além disso, um subespaço $W$ de $V$ é a imagem de uma transformação linear de $U$ em $V$ se, e somente se, $\dim{W} \le \dim{U}$.
 
 </aside>
 
@@ -388,9 +388,9 @@ $$
 
 Ao considerarmos um espaço vetorial $U$ de bases $B$ e $C$, verificamos que a matriz do operador idêntico $I \in L(U)$ escreve as coordenadas de um vetor $u$ qualquer, inicialmente em relação a uma base $B$, em relação a uma outra base $C$. Este é um caso particular da definição considerada anteriormente, e pode ser verificada ao substituir $F$ geral acima pelo operador idêntico $I$.
 
-<aside>
+<aside class="example" data-title="Transformação linear em relação a duas bases">
 
-<b>Exemplo (transformação linear em relação a duas bases)</b> — Seja $T: \mathbb{R}^2 \to \mathbb{R}^2$ uma transformação linear dada por $T(x, y) = (x + 3y, x + 2y)$. Como poderemos escrever a matriz de $T$ em relação à base canônica e em relação à base $\beta = \{(2, 3), (-3, 2)\}$?
+Seja $T: \mathbb{R}^2 \to \mathbb{R}^2$ uma transformação linear dada por $T(x, y) = (x + 3y, x + 2y)$. Como poderemos escrever a matriz de $T$ em relação à base canônica e em relação à base $\beta = \{(2, 3), (-3, 2)\}$?
 
 Em relação à base canônica, temos: 
 
@@ -637,9 +637,9 @@ sendo comum também encontrar na forma  $$\text{null}{(A)} + \text{rank}{(A)} = 
 
 De forma análoga, podemos expressar o outro teorema, que estabelece as condições mínimas para que subespaços sejam núcleos ou imagens de transformações lineares, numa linguagem matricial. 
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se $Z$ é um subespaço de $U$, com $\dim{U} = n$, de forma que 
+Se $Z$ é um subespaço de $U$, com $\dim{U} = n$, de forma que 
 
 $$
 k = \dim{Z} \ge n - m
@@ -764,9 +764,9 @@ em que $^\dagger$ (lê-se "adaga") é a adjunta do vetor, que no caso de vetores
 
 # Problemas 
 
-<aside>
+<aside class="exercise" data-title="Problema 1">
 
-<b>Problema 1.</b> Seja $T: \mathbb{R}^3 \to \mathbb{R}$ uma transformação linear, dada por 
+Seja $T: \mathbb{R}^3 \to \mathbb{R}$ uma transformação linear, dada por 
 
 $$
 T(x, y, z) = (x - 2y, z, x + y)
@@ -778,9 +778,9 @@ Mostre que $T$ é um isomofirsmo e determine a transformação inversa, $T^{-1}$
 
 # Soluções
 
-<aside>
+<aside class="exercise" data-title="Solução 1">
 
-<b>Solução 1.</b> Como a dimensão do domínio e do contradomínio são iguais, sabemos que, pelo corolário ao teorema do núcleo e da imagem, são equivalentes as afirmações: $T$ é injetora; $T$ é sobrejetora; $T$ é bijetora (isomorfismo); $T$ leva uma base do domínio a uma base do contradomínio. 
+Como a dimensão do domínio e do contradomínio são iguais, sabemos que, pelo corolário ao teorema do núcleo e da imagem, são equivalentes as afirmações: $T$ é injetora; $T$ é sobrejetora; $T$ é bijetora (isomorfismo); $T$ leva uma base do domínio a uma base do contradomínio. 
 
 Assim, vamos mostrar que $T$ é injetora. Temos que $\ker{T} = \{v \in \mathbb{R}^3 | (x-2y, z, x+ y) = (0,0,0)\}$. Logo, todos os vetores que $\ker{T}$ satisfazem o sistema
 
@@ -853,10 +853,6 @@ $$
 Finalizado. 
 
 </aside>
-
-# Exercícios 
-
-<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

@@ -4,23 +4,23 @@
 
 Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
 
+É perceptível que se utilizar da definição de derivação sempre que se fazer necessário calcular uma derivada é algo trabalhoso e demorado. Por isso, podemos nos utilizar das <b>regras de derivação</b>, propriedades do cálculo de derivadas — muitas delas derivadas das propriedades de limites — que facilitam nosso trabalho e diminuem nosso esforço.
+
 # Pré-requisitos 
 
 - Derivação; 
 
-<aside>
+# Derivada de uma função constante
 
-É perceptível que se utilizar da definição de derivação sempre que se fazer necessário calcular uma derivada é algo trabalhoso e demorado. Por isso, podemos nos utilizar das <b>regras de derivação</b>, propriedades do cálculo de derivadas — muitas delas derivadas das propriedades de limites — que facilitam nosso trabalho e diminuem nosso esforço.
+<aside class="proposition" data-title="Derivada de uma função constante">
+
+A derivada de uma função constante $f(x) = c$ é nula.
 
 </aside>
 
-# Derivada de uma função constante
+<aside class="proof">
 
-A primeira dessas propriedades, e provavelmente a mais direta, é que a derivada de uma função constante é nula.
-
-<aside>
-
-<b>Demonstração (derivada de uma função constante)</b> — Seja $f: \mathbb{R} \to \mathbb{R}$ uma função constante com lei de formação $f(x) = c, \forall c$. 
+Seja $f: \mathbb{R} \to \mathbb{R}$ uma função constante com lei de formação $f(x) = c, \forall c$. 
 
 Pela definição de derivada, temos: 
 
@@ -38,15 +38,17 @@ Note que a divisão do segundo passo é possível pois $h \neq 0$.
 
 # Função potência
 
+<aside class="proposition" data-title="Derivada de uma função potência">
+
 Dada uma função $f(x)=x^n$, sua derivada será $f'(x)=nx^{n-1}$ para todo $n \in \mathbb{R}$. 
+
+</aside>
 
 Por exemplo, dada uma função $f(x)=x^4$, sua derivada será $f'(x)=4x^3$. 
 
 É possível demonstrar a validade dessa afirmação para $n \in \mathbb{N}$ pelo binômio de Newton e jogos de álgebra, tanto para $n \in \mathbb{R}$ por meio da **diferenciação implícita** e da **diferenciação logarítmica**, mostradas mais adiante. 
 
-## Prova 1 — Binômio de Newton
-
-<aside>
+<aside class="proof" data-title="Por binônimo de Newton">
 
 Seja $f(x)=x^n$ uma função. Por definição, temos que sua derivada $f'(x)$ é dada pelo limite:
 
@@ -85,9 +87,7 @@ Como queríamos demonstrar.
 
 </aside>
 
-## Prova 2 — Diferenciação implícita e logarítmica
-
-<aside>
+<aside class="proof" data-title="Por diferenciação implícita e logarítmica>
 
 Seja $f(x)=y=x^n$. Logo, temos que: 
 
@@ -107,11 +107,13 @@ Como queríamos demonstrar. Os conceitos de derivação implícita e derivação
 
 # Multiplicação por uma constante
 
+<aside class="proposition" data-title="Derivada do produto entre uma função e uma constante">
+
 Dadas duas funções $g(x)$ e $f(x)$ e uma constante $c \in \mathbb{R}$, de forma que $g(x)=cf(x)$, a derivada de $g(x)$ é dada pelo produto entre $c$  e $f'$. 
 
-Essa propriedade pode ser demonstrada de forma relativamente simples. 
+</aside>
 
-<aside>
+<aside class="proof">
 
 $$
 \begin{align*}
@@ -126,15 +128,17 @@ O último passo é justificado por meio das propriedades de limites (limite do p
 
 # Regra da soma ou da diferença
 
+<aside class="proposition" data-title="Regra da soma ou da diferença">
+
 Ao derivarmos uma função formada pela soma de duas outras funções, sua derivada será a soma das derivadas das funções que a formam, isto é
 
 $$
 F(x)=f(x) + g(x) \implies F'(x)=f'(x) + g'(x)
 $$
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração (derivada da soma de duas funções)</b> — Sejam $f(x)$ e $g(x)$ funções diferenciáveis. Temos, pela definição de derivada: 
+Sejam $f(x)$ e $g(x)$ funções diferenciáveis. Temos, pela definição de derivada: 
 
 $$
 \begin{align*}
@@ -158,15 +162,19 @@ Como queríamos demonstrar.
 
 # Regra do produto
 
+<aside class="proposition" data-title="Regra do produto">
+
 Quando derivamos uma certa função $F(x)$ composta pelo produto de outras duas funções, a saber, $f(x)$ e $g(x)$, podemos dizer: 
 
 $$
 F'(x)=f'(x)g(x)+f(x)g'(x)
 $$
 
-<aside>
+</aside>
 
-<b>Demonstração (derivada do produto de duas funções)</b> — Sejam $f$ e $g$ diferenciáveis. Pela definição de derivada, temos: 
+<aside class="proof">
+
+Sejam $f$ e $g$ diferenciáveis. Pela definição de derivada, temos: 
 
 $$
 \begin{align*}
@@ -189,15 +197,19 @@ $$
 
 # Regra do quociente
 
+<aside class="proposition" data-title="Regra do quociente">
+
 Para encontrar a derivada de uma certa função $F(x)=\dfrac{f(x)}{g(x)}, g(x) \neq 0$, temos que 
 
 $$
 F'(x)=\dfrac{g(x)f'(x)-f(x)g'(x)}{[g(x)]^2}
 $$
 
-<aside>
+</aside>
 
-<b>Demonstração (derivada do quociente de duas funções)</b> — Sejam $f$ e $g$ diferenciáveis com $g \neq 0$. Pela definição de derivada: 
+<aside class="proof">
+
+Sejam $f$ e $g$ diferenciáveis com $g \neq 0$. Pela definição de derivada: 
 
 $$
 \begin{align*}
@@ -223,17 +235,19 @@ $$
 
 A regra da cadeia possui uma demonstração matemática mais complexa, mas uma utilidade imensa, servindo de base para a resolução de problemas como por exemplo a derivação de funções exponenciais, explorada mais adiante — essa propriedade nos permite encontrar a derivada de funções compostas.
 
+<aside class="remark" data-title="Uso da notação de Leibniz">
+
+Daqui em diante é interessante a utilização da notação de Leibniz em algumas — várias — situações pela sua maior densidade informacional. Se não estiver familiarizado com a notação batizada em sua homenagem, recomendamos que faça uma pequena visita à seção "Notações para derivada" <a href="/books/scholarium/math/calculus_one/derivatives_introduction.html" target="_blank">deste manuscrito</a>.
+
+</aside>
+
+<aside class="proposition" data-title="Regra da cadeia">
+
 Dada uma função $F(x)=(f \circ g)(x) = f(g(x))$, temos que sua derivada é dada por
 
 $$
 F'(x)=f'(g(x)) \cdot g'(x)
 $$
-
-<aside>
-
-Daqui em diante é interessante a utilização da notação de Leibniz em algumas — várias — situações pela sua maior densidade informacional. Se não estiver familiarizado com a notação batizada em sua homenagem, recomendamos que faça uma pequena visita à seção "Notações para derivada" <a href="/books/scholarium/math/calculus_one/derivatives_introduction.html" target="_blank">deste manuscrito</a>.
-
-</aside>
 
 Ou ainda, de forma provavelmente mais didática: 
 
@@ -243,27 +257,11 @@ $$
 
 Com $y$ sendo minha função original, $u$ sendo a minha função “interna”, tratada como variável, e finalmente $x$, a minha verdadeira variável. 
 
-<aside>
-
-<b>Exemplo</b> — Definindo a função $y=f(x)=\sqrt{5x-8}$, podemos encontrar sua derivada através da regra da cadeia. 
-
-Neste exemplo, chamamos $u=5x-8$. Assim, pela regra da cadeia: 
-
-$$
-\begin{align*}
-\dfrac{dy}{dx}=\dfrac{dy}{du} \cdot \dfrac{du}{dx} &= \dfrac{1}{2}u^{-1/2} \cdot 5 \\\\ 
-&= \dfrac{1}{2} \cdot \dfrac{1}{\sqrt{5x - 8}} \cdot 5 \\\\ 
-&= \dfrac{5}{2\sqrt{5x-8}}
-\end{align*}
-$$
-
 </aside>
 
-## Demonstrações
+<aside class="proof" data-title="Versão primeira">
 
-<aside>
-
-<b>Demonstração (regra da cadeia, adaptada de MathStackExchange)</b> — Sejam $f$ e $g$ funções e $a \in \mathbb{R}$. Definimos uma função $\phi : \mathbb{R} \to \mathbb{R}$ tal que: 
+Sejam $f$ e $g$ funções e $a \in \mathbb{R}$. Definimos uma função $\phi : \mathbb{R} \to \mathbb{R}$ tal que: 
 
 $$
 \phi(t)=
@@ -296,9 +294,9 @@ Como queríamos demonstrar.
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Versão segunda">
 
-<b>Demonstração (regra da cadeia, alternativa)</b> — Sejam $f$ e $g$ contínuas, com $g$ diferenciável em $x$ e $f$ diferenciável em $g(x)$. Definimos a função $F(x) = (f \circ g)(x)$. Dessa forma, pela definição de derivada, temos que 
+Sejam $f$ e $g$ contínuas, com $g$ diferenciável em $x$ e $f$ diferenciável em $g(x)$. Definimos a função $F(x) = (f \circ g)(x)$. Dessa forma, pela definição de derivada, temos que 
 
 $$
 \begin{align*}
@@ -306,6 +304,22 @@ $$
     \therefore F'(x) &= \lim_{h \to 0} \dfrac{f(g(x+h)) - f(g(x))}{h} \cdot \dfrac{g(x+h) - g(x)}{g(x+h)-g(x)} \\\\ 
     \therefore F'(x) &= \lim_{h \to 0} \dfrac{f(g(x+h)) - f(g(x))}{g(x+h) - g(x)} \cdot \dfrac{g(x+h)-g(x)}{h} \\\\ 
     \therefore F'(x) &= f'(g(x)) \cdot g'(x)
+\end{align*}
+$$
+
+</aside>
+
+<aside class="example" data-title="Derivação pela regra da cadeia">
+
+Definindo a função $y=f(x)=\sqrt{5x-8}$, podemos encontrar sua derivada através da regra da cadeia. 
+
+Neste exemplo, chamamos $u=5x-8$. Assim, pela regra da cadeia: 
+
+$$
+\begin{align*}
+\dfrac{dy}{dx}=\dfrac{dy}{du} \cdot \dfrac{du}{dx} &= \dfrac{1}{2}u^{-1/2} \cdot 5 \\\\ 
+&= \dfrac{1}{2} \cdot \dfrac{1}{\sqrt{5x - 8}} \cdot 5 \\\\ 
+&= \dfrac{5}{2\sqrt{5x-8}}
 \end{align*}
 $$
 

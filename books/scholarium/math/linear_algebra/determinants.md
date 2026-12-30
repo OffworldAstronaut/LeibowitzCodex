@@ -135,27 +135,27 @@ A função determinante possui algumas propriedades notáveis. São elas:
   </tr>
 </tbody></table>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se $A$ é inversível, sua matriz reduzida a sua forma escada, $R$, é a matriz identidade. Além disso, $A$ é dada por um produto de matrizes elementares.
-
-</aside>
-
-<aside>
-
-<b>Teorema</b> — Se $E$ for uma matriz elementar e $A$ uma matriz qualquer da mesma ordem que $E$, então $\det{EA} = \det{E} \cdot \det{A}$.
+Se $A$ é inversível, sua matriz reduzida a sua forma escada, $R$, é a matriz identidade. Além disso, $A$ é dada por um produto de matrizes elementares.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes.
+Se $E$ for uma matriz elementar e $A$ uma matriz qualquer da mesma ordem que $E$, então $\det{EA} = \det{E} \cdot \det{A}$.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Demonstração</b> — Caso $A$ ou $B$ não sejam inversíveis, temos que $AB$ não será inversível e, portanto, $\det{AB} = 0$. Como $\det{A} = 0$ ou $\det{B} = 0$, por hipótese, a igualdade é válida.
+O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes.
+
+</aside>
+
+<aside class="proof">
+
+Caso $A$ ou $B$ não sejam inversíveis, temos que $AB$ não será inversível e, portanto, $\det{AB} = 0$. Como $\det{A} = 0$ ou $\det{B} = 0$, por hipótese, a igualdade é válida.
 
 Caso $A$ e $B$ sejam ambas inversíveis, temos 
 
@@ -170,6 +170,8 @@ $$
 $$
 
 </aside>
+
+<aside class="remark" data-title="Transposta de uma matriz">
 
 Vale mencionar que a <b>transposta</b> de uma matriz, conforme mencionada na primeira propriedade, é a matriz produzida ao escrever as linhas de uma matriz como as colunas de outra (ou as colunas de uma matriz como as linhas de outra). Por exemplo, a transposta da matriz
 
@@ -189,15 +191,17 @@ $$
 \end{pmatrix}
 $$
 
-<aside>
+</aside>
+
+<aside class="theorem" data-title="Determinante de uma matriz transposta">
 
 <b>Teorema</b> — Seja $A$ uma matriz de ordem $n$ e $A^T$ sua transposta. Logo, $\det{A} = \det{A^T}$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Vamos provar esta relação por um processo de indução matemática.
+Vamos provar esta relação por um processo de indução matemática.
 
 Primeiro, considere o caso base para $n=2$, de forma que 
 
@@ -508,9 +512,9 @@ $$
 
 que, consequentemente, motiva o teorema a seguir. 
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Uma matriz quadrada $A$ de determinante não-nulo é inversível e sua inversa é dada por 
+Uma matriz quadrada $A$ de determinante não-nulo é inversível e sua inversa é dada por 
 
 $$
 A^{-1} = \dfrac{1}{\det{A}}\text{Adj}(A)

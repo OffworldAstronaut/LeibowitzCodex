@@ -14,9 +14,9 @@ Os conceitos de <b>autovalores</b> (ou <i>valores próprios</i>) e <b>autovetore
 
 Podemos defini-los da seguinte maneira:
 
-<aside>
+<aside class="definition" data-title="Autovalores e autovetores">
 
-<b>Definição (Calliolli, Autovalores e Autovetores)</b> — Seja $U$ um espaço vetorial sobre um corpo $K$ e seja $T \in L(U)$. Um vetor $u \in U$ não-nulo é um <b>vetor próprio</b> de $T$ se existe um escalar $\lambda$ tal que $T(u) = \lambda u$. Neste caso, $\lambda$ é um <b>valor próprio</b> de $T$ associado a $u$.
+Seja $U$ um espaço vetorial sobre um corpo $K$ e seja $T \in L(U)$. Um vetor $u \in U$ não-nulo é um <b>vetor próprio</b> de $T$ se existe um escalar $\lambda$ tal que $T(u) = \lambda u$. Neste caso, $\lambda$ é um <b>valor próprio</b> de $T$ associado a $u$.
 
 </aside>
 
@@ -46,27 +46,27 @@ $$
 
 As raízes desse polinômio são os autovalores de $A$ (demonstrado abaixo). Além disso, como matrizes semelhantes representam o mesmo operador sobre bases diferentes, convém mencionar o polinômio característico <b>de uma matriz</b>, sem referir à sua base, como feito acima. Essa propriedade será demonstrada adiante.
 
-<aside>
+<aside class="theorem">
 
-<b>Teorema</b> — Os autovalores de $A$ são as raízes do polinômio característico.
-
-</aside>
-
-<aside>
-
-<b>Demonstração</b> — Temos por definição que $\lambda$ é autovalor de de $A$ se, e somente se, $\ker{(A - \lambda I_n)} \neq \{o\}$. Isto equivale a dizer que a matriz $A - \lambda I_n$ não é inversível, isto é, que $\det{(A - \lambda I_n)} = 0$. Como o polinômio característico de $A$ é precisamente o determinante de $A - \lambda I_n$, o teorema está provado.
+Os autovalores de $A$ são as raízes do polinômio característico.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Teorema</b> — Se $A$ e $B$ forem matrizes semelhantes, então $A$ e $B$ possuem os mesmos autovalores.
+Temos por definição que $\lambda$ é autovalor de de $A$ se, e somente se, $\ker{(A - \lambda I_n)} \neq \{o\}$. Isto equivale a dizer que a matriz $A - \lambda I_n$ não é inversível, isto é, que $\det{(A - \lambda I_n)} = 0$. Como o polinômio característico de $A$ é precisamente o determinante de $A - \lambda I_n$, o teorema está provado.
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Demonstração</b> — Considere duas matrizes semelhantes $A$ e $B$. Logo, existe uma matriz inversível $M$ tal que $B = M^{-1}AM$. Portanto, vale 
+Se $A$ e $B$ forem matrizes semelhantes, então $A$ e $B$ possuem os mesmos autovalores.
+
+</aside>
+
+<aside class="proof">
+
+Considere duas matrizes semelhantes $A$ e $B$. Logo, existe uma matriz inversível $M$ tal que $B = M^{-1}AM$. Portanto, vale 
 
 $$
 \begin{align*}
@@ -83,35 +83,35 @@ $$
 
 Como os autovalores de $A$ são as raízes de um polinômio de grau $n$, temos que uma matriz $A$ de ordem $n$ possui no máximo $n$ autovalores, como enunciado no teorema à seguir.
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Seja $A$ uma matriz de ordem $n$ com entradas reais ou complexas. Então, $A$ tem no máximo $n$ autovalores distintos $\lambda_1, ..., \lambda_k$. Além disso, os autovetores $u_1, ... u_n$ associados a esses autovalores formam um conjunto linearmente independente.
+Seja $A$ uma matriz de ordem $n$ com entradas reais ou complexas. Então, $A$ tem no máximo $n$ autovalores distintos $\lambda_1, ..., \lambda_k$. Além disso, os autovetores $u_1, ... u_n$ associados a esses autovalores formam um conjunto linearmente independente.
 
 </aside>
 
-<aside>
+<aside class="corollary">
 
-<b>Corolário</b> — Se $A \in L(U)$ possui $n$ autovetores distintos, estes formam uma base do espaço vetorial $U$.
+Se $A \in L(U)$ possui $n$ autovetores distintos, estes formam uma base do espaço vetorial $U$.
 
 </aside>
 
 Além disso, temos alguns resultados que podem ser listados, relacionados aos autovalores de uma matriz. 
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Se $A$ é a soma direta das matrizes $B$ e $C$, então o polinômio característico de $A$ é o produto entre os polinômios de $B$ e $C$, e seus autovetores são os elementos do conjunto união dos autovetores de $B$ e $C$. 
-
-</aside>
-
-<aside>
-
-<b>Teorema</b> — Seja $T: V \to V$ uma transformação linear de forma que $Tv = \lambda v$ com $v$ não-nulo (isto é, $\lambda$ e $v$ formam um autopar de $T$). Logo, $T^k v = \lambda^k v, \forall k \ge 1$ e, para qualquer polinômio $q$, $q(T)v = q(\lambda)v$. 
+Se $A$ é a soma direta das matrizes $B$ e $C$, então o polinômio característico de $A$ é o produto entre os polinômios de $B$ e $C$, e seus autovetores são os elementos do conjunto união dos autovetores de $B$ e $C$. 
 
 </aside>
 
-<aside>
+<aside class="theorem">
 
-<b>Demonstração</b> — Vamos demonstrar a primeira afirmação. Sabemos inicialmente que $Tv = \lambda v$. Suponha, então, que valha $T^n v = \lambda^n v$ para algum $n \in \mathbb{N}$. Logo, vale: 
+Seja $T: V \to V$ uma transformação linear de forma que $Tv = \lambda v$ com $v$ não-nulo (isto é, $\lambda$ e $v$ formam um autopar de $T$). Logo, $T^k v = \lambda^k v, \forall k \ge 1$ e, para qualquer polinômio $q$, $q(T)v = q(\lambda)v$. 
+
+</aside>
+
+<aside class="proof">
+
+Vamos demonstrar a primeira afirmação. Sabemos inicialmente que $Tv = \lambda v$. Suponha, então, que valha $T^n v = \lambda^n v$ para algum $n \in \mathbb{N}$. Logo, vale: 
 
 $$
 \begin{align*}
@@ -136,15 +136,15 @@ Como queríamos demonstrar. O que este resultado nos diz em termos práticos é 
 
 </aside>
 
-<aside>
+<aside class="corollary">
 
-<b>Corolário</b> — Se $T$ for invertível nas condições anteriores, vale que $\lambda \neq 0$ e $T^{-1}v = \lambda^{-1} v$.
+Se $T$ for invertível nas condições anteriores, vale que $\lambda \neq 0$ e $T^{-1}v = \lambda^{-1} v$.
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Se $T$ for invertível, existe $T^{-1}$ tal que $T^{-1}T = I$. Assim, 
+Se $T$ for invertível, existe $T^{-1}$ tal que $T^{-1}T = I$. Assim, 
 
 $$
 \begin{align*}
@@ -159,9 +159,9 @@ Como queríamos demonstrar. Note que $\lambda \neq 0$.
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Uma matriz $A$ é não singular se, e somente se, todos os seus autovalores forem não-nulos. Além disso, os autovalores de $A^{-1}$ são os inversos dos autovalores para $A$.
+Uma matriz $A$ é não singular se, e somente se, todos os seus autovalores forem não-nulos. Além disso, os autovalores de $A^{-1}$ são os inversos dos autovalores para $A$.
 
 </aside>
 
@@ -171,9 +171,9 @@ Como queríamos demonstrar. Note que $\lambda \neq 0$.
 
 Definimos a <b>multiplicidade algébrica</b> de um autovalor $\lambda$ como sendo a quantidade de vezes que este é raiz do polinômio característico. Por sua vez, a <b>multiplicidade geométrica</b> de $\lambda$ é a dimensão do subespaço $S_\lambda$. 
 
-<aside>
+<aside class="example" data-title="Multiplicidades algébrica e geométrica">
 
-<b>Exemplo</b> — Determine os autovalores do operador a seguir e suas multiplicidades algébrica e geométrica.
+Determine os autovalores do operador a seguir e suas multiplicidades algébrica e geométrica.
 
 $$
 O = 
@@ -235,11 +235,9 @@ Logo, temos que a dimensão do subespaço $V(1)$ é 1 e, portanto, multiplicidad
 
 Dado um espaço vetorial $U$ sobre um corpo qualquer $K$, considere um operador $A \in L(U)$. Dizemos que $A$ é <b>diagonalizável</b> se existe uma base $B$ na qual a matriz $(A)_B$ é uma matriz diagonal. Com efeito, essa base $B$ é formada por autovetores do operador $A$.
 
-Esta relação motiva um teorema. 
+<aside class="proposition">
 
-<aside>
-
-<b>Teorema</b> — Uma matriz $A$ de ordem $n$ é diagonalizável se, e somente se, $A$ possui $n$ autovetores linearmente independentes.
+Uma matriz $A$ de ordem $n$ é diagonalizável se, e somente se, $A$ possui $n$ autovetores linearmente independentes.
 
 </aside>
 
@@ -247,9 +245,9 @@ Isto é, a matriz do operador $A$ é semelhante a uma matriz diagonal $D$, haven
 
 As colunas da matriz diagonalizante são os autovetores de $A$, enquanto os elementos da matriz diagonal $D$ são os autovalores de $A$. Para ilustrar isso, vamos tomar um exemplo:
 
-<aside>
+<aside class="example" data-title="Diagonalização">
 
-<b>Exemplo</b> — Diagonalize a matriz abaixo 
+Diagonalize a matriz abaixo:
 
 $$
 H = 
@@ -362,21 +360,21 @@ $$
 
 Além do exposto anteriormente, alguns teoremas úteis podem ser enunciados.
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema</b> — Um operador $T$ é diagonalizável se, e somente se, o polinômio característico de $T$ possui todas as suas raízes em $K$; a multiplicidade geométrica de cada autovalor de $T$ é igual a sua multiplicidade algébrica. 
-
-</aside>
-
-<aside>
-
-<b>Teorema</b> — Autovetores de matrizes simétricas que estejam associados a autovetores distintos são sempre ortogonais entre si.
+Um operador $T$ é diagonalizável se, e somente se, o polinômio característico de $T$ possui todas as suas raízes em $K$; a multiplicidade geométrica de cada autovalor de $T$ é igual a sua multiplicidade algébrica. 
 
 </aside>
 
-<aside>
+<aside class="proposition">
 
-<b>Teorema (Espectral)</b> — Um operador linear $A$ de um espaço euclidiano $V$, de dimensão finita $n \ge 1$, é auto-adjunto se, e somente se, existe uma base ortonormal de $V$ formada por autovetores de $A$.
+Autovetores de matrizes simétricas que estejam associados a autovetores distintos são sempre ortogonais entre si.
+
+</aside>
+
+<aside class="theorem" data-title="Teorema do Espectro">
+
+Um operador linear $A$ de um espaço euclidiano $V$, de dimensão finita $n \ge 1$, é auto-adjunto se, e somente se, existe uma base ortonormal de $V$ formada por autovetores de $A$.
 
 </aside>
 
@@ -392,9 +390,9 @@ $$
 
 bastando apenas calcular $D^P$ e depois realizar a mudança de base da matriz para recuperar $A^P$.
 
-<aside>
+<aside class="example" data-title="Potência de matriz diagonal">
 
-<b>Exemplo</b> — Calcule uma expressão geral para $A^P$, sendo 
+Calcule uma expressão geral para $A^P$, sendo 
 
 $$
 A=
@@ -474,9 +472,9 @@ ao longo da diagonal principal. Fora dessas regiões, todos os elementos são nu
 
 ## Problemas 
 
-<aside>
+<aside class="exercise">
 
-<b>Problema 1.</b> Considere a seguinte matriz: 
+Considere a seguinte matriz: 
 
 $$
 A = \begin{pmatrix}
@@ -490,9 +488,9 @@ Determine os autovalores de $A$ e seus autovetores associados, além de todos os
 
 </aside>
 
-<aside>
+<aside class="exercise">
 
-<b>Problema 2.</b> Seja $T: P_2 \to P_2$ o operador linear dado por $T(p(x)) = xp'(x) + p(1)$. Denotamos por $P_2$ o espaço vetorial dos polinômios reais de grau $\le 2$. 
+Seja $T: P_2 \to P_2$ o operador linear dado por $T(p(x)) = xp'(x) + p(1)$. Denotamos por $P_2$ o espaço vetorial dos polinômios reais de grau $\le 2$. 
 
 Escreva a matriz de $T$ na base canônica $\alpha = \{1, x, x^2\}$ e determine seus autovalores e autovetores. Em seguida, escreva a matriz dessa transformação na base $\beta = \{1, 1+x, 1+x^2\}$  e realize o mesmo procedimento.
 
@@ -500,9 +498,9 @@ Os polinômios característicos são os mesmos? Por quê?
 
 </aside>
 
-<aside>
+<aside class="exercise">
 
-<b>Problema 3.</b> Seja $A = \begin{pmatrix}1 & 0 \\ 0 & 2\end{pmatrix}$ e defina $T: M_2(\mathbb{R}) \to M_2(\mathbb{R})$ por $T(X) = AX - XA$.
+Seja $A = \begin{pmatrix}1 & 0 \\ 0 & 2\end{pmatrix}$ e defina $T: M_2(\mathbb{R}) \to M_2(\mathbb{R})$ por $T(X) = AX - XA$.
 
 Verifique que $T$ é linear e escreva sua matriz na base $\{E_{11}, E_{12}, E_{21}, E_{22}\}$ de $M_2(\mathbb{R})$, onde $E_{ij}$ possui 1 na posição $(i, j)$ e 0 nas demais.
 
@@ -510,35 +508,35 @@ Em seguida, determine os autovalores e autovetores de $T$, além de suas multipl
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 4">
 
-<b>Problema 4.</b> Para $k \in \mathbb{R}$, seja $B_k = \begin{pmatrix}1 & k \\ 1 & 1\end{pmatrix}$. Calcule o polinômio característico de $B_k$ e determine, em função de $k$, quantos autovalores reais $B_k$ possui. Após isso, determine os autovetores de $B_k$ para $k \gt 0$. 
+Para $k \in \mathbb{R}$, seja $B_k = \begin{pmatrix}1 & k \\ 1 & 1\end{pmatrix}$. Calcule o polinômio característico de $B_k$ e determine, em função de $k$, quantos autovalores reais $B_k$ possui. Após isso, determine os autovetores de $B_k$ para $k \gt 0$. 
 
 </aside>
 
 ## Soluções 
 
-<aside>
+<aside class="exercise" data-title="Problema 1">
 
-<b>Solução 1.</b>
-
-</aside>
-
-<aside>
-
-<b>Solução 2.</b>
+<i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 2">
 
-<b>Solução 3.</b>
+<i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 3">
 
-<b>Solução 4.</b>
+<i>Esta solução ainda não foi escrita...</i>
+
+</aside>
+
+<aside class="exercise" data-title="Problema 4">
+
+<i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 

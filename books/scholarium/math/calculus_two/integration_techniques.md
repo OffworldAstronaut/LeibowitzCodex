@@ -2,11 +2,7 @@
 
 # Introdução
 
-<aside>
-
 Neste manuscrito estão listadas e discorridas sobre diversas técnicas que podem auxiliar no cálculo de integrais de diversos tipos de funções.
-
-</aside>
 
 Este manuscrito está consideravelmente completo, embora esteja <b>em reforma</b>.
 
@@ -18,9 +14,9 @@ Este manuscrito está consideravelmente completo, embora esteja <b>em reforma</b
 
 A propriedade da mudança de variável nos permite mudar a variável da função que está sendo integrada, permitindo uma maior facilidade. A ideia por trás dessa propriedade é uma espécie de “inversão” da regra da cadeia.
 
-<aside>
+<aside class="theorem" data-title="Mudança de variável de integração">
 
-<b>Teorema (Guidorizzi, mudança de variável de integração)</b> — Seja $f$ contínua num intervalo $I$ e sejam $a$ e $b$ dois números reais quaisquer em $I$. Seja $g: [c,d] \to I$, com $g'$ contínua em $[c,d]$, tal que $g(c) = a$ e $g(d) = b$. Nestas condições:
+Seja $f$ contínua num intervalo $I$ e sejam $a$ e $b$ dois números reais quaisquer em $I$. Seja $g: [c,d] \to I$, com $g'$ contínua em $[c,d]$, tal que $g(c) = a$ e $g(d) = b$. Nestas condições:
 
 $$
 \int_{a}^{b} f(x) \ dx = \int_{c}^{d} f(g(u)) \cdot g'(u) \ du
@@ -36,7 +32,7 @@ $$
 \int_{0}^{1} u^8 \ du = \left[\dfrac{u^9}{9}\right]_{0}^{1} = \dfrac{1^9}{9} - \dfrac{0^9}{9} = \dfrac{1}{9}
 $$
 
-<aside>
+<aside class="remark" data-title="Avaliada entre...">
 
 Perceba que a primitiva entre os colchetes com os limites de integração é uma notação condensada para a subtração entre as antiderivadas. Lemos <b>avaliada entre</b> $a$ e $b$, com estes dois números sendo os limites de integração.
 
@@ -104,9 +100,9 @@ com $P(x)$ um polinômio e $\alpha, \beta \in \mathbb{R}$, o que podemos fazer?
 
 Para isso, considere o teorema a seguir: 
 
-<aside>
+<aside class="theorem" data-title="Decomposição de funções racionais (Tipo 1)">
 
-<b>Teorema (Guidorizzi, Um caso de decomposição de funções racionais)</b> — Sejam $\alpha, \beta, m, n \in \mathbb{R}$. Além disso, $\alpha \neq \beta$. Logo, $\exists A, B \in \mathbb{R}$ tais que 
+Sejam $\alpha, \beta, m, n \in \mathbb{R}$. Além disso, $\alpha \neq \beta$. Logo, $\exists A, B \in \mathbb{R}$ tais que 
 
 $$
 \begin{align*}
@@ -117,9 +113,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof">
 
-<b>Demonstração</b> — Como vale
+Como vale
 
 $$
 \dfrac{A}{x - \alpha} + \dfrac{B}{x - \beta} = \dfrac{(A+B)x - A \beta - \alpha B}{(x-\alpha)(x - \beta)}
@@ -170,9 +166,9 @@ $$
 \dfrac{P(x)}{(x - \alpha)(x - \beta)} = Q(x) + \dfrac{R(x)}{(x - \alpha)(x - \beta)}
 $$
 
-<aside>
+<aside class="example" data-title="Integração por frações parciais (Tipo 1)">
 
-<b>Exemplo (Guidorizzi)</b> — Calcule a primitiva a seguir. 
+Calcule a primitiva a seguir. 
 
 $$
 \int \dfrac{x+3}{x^2 - 3x + 2} \ dx 
@@ -207,10 +203,9 @@ com $P(x)$ polinômio e $\alpha, \beta, \gamma \in \mathbb{R}$?
 
 De forma semelhante, há um teorema que nos pode ser útil. 
 
-<aside>
+<aside class="theorem" data-title="Decomposição de frações racionais (Tipo II)">
 
-<b>Teorema (Guidorizzi, Um caso de decomposição de funções racionais)</b> — Sejam $\alpha, \beta, \gamma, m, n, p \in \mathbb{R}$ com $\alpha,\beta$ e $\gamma$ três números distintos. Logo, $\exists A, B, C \in \mathbb{R}$ tais que
-<!-- $\alpha \ne \beta \ne \gamma$ não é condição para gamma ser diferente de alpha, pois, por exemplo alpha pode ser 1, beta 2 e gamma 1, continuando válida a relação. --> 
+Sejam $\alpha, \beta, \gamma, m, n, p \in \mathbb{R}$ com $\alpha,\beta$ e $\gamma$ três números distintos. Logo, $\exists A, B, C \in \mathbb{R}$ tais que
 
 $$
 \begin{align*}
@@ -237,9 +232,9 @@ A relação entre as expressões e suas respectivas substituições e identidade
 | $\sqrt{a^2 + x^2}$ | $x=a\tan{\theta}$ | $1+\tan^2{\theta} = \sec^2{\theta}$ |
 | $\sqrt{x^2-a^2}$   | $x=a\sec{\theta}$ | $\sec^2{\theta}-1 = \tan^2{\theta}$ |
 
-<aside>
+<aside class="example" data-title="Substituição trigonométrica $x=a\sin{\theta}$">
 
-<b>Exemplo 1.</b> Encontre a primitiva a seguir. 
+Encontre a primitiva a seguir. 
 
 $$
 \int \dfrac{\sqrt{9-x^2}}{x^2} \ dx
@@ -264,9 +259,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Substituição trigonométrica $x=a\tan{\theta}$">
 
-<b>Exemplo 2.</b> Encontre a primitiva a seguir. 
+Encontre a primitiva a seguir. 
 
 $$
 \int \dfrac{1}{x^2\sqrt{x^2 + 4}} \ dx
@@ -290,9 +285,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="example" data-title="Substituição trigonométrica $x=a\sec{\theta}$>
 
-<b>Exemplo 3.</b> Encontre a primitiva a seguir. 
+Encontre a primitiva a seguir. 
 
 $$
 \int \dfrac{x^2 - 4}{x} \ dx 
@@ -336,9 +331,9 @@ $$
 
 Para ilustrar isso, vamos recorrer a um exemplo. 
 
-<aside>
+<aside class="example" data-title="Substituição pela tangente da metade de um arco">
 
-<b>Exemplo</b> — Calcule a primitiva a seguir. 
+Calcule a primitiva a seguir. 
 
 $$
 \int \dfrac{1}{\cos{x}} \ dx 
@@ -418,9 +413,9 @@ $$
 \end{align*}
 $$
 
-<aside>
+<aside class="proof" data-title="Fórmula de recorrência para o seno">
 
-<b>Demonstração (fórmula de recorrência para o seno)</b> — Iremos nos utilizar de integração por partes. 
+Iremos nos utilizar de integração por partes. 
 
 $$
 \begin{align*}
@@ -440,9 +435,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Fórmula de recorrência para o cosseno">
 
-<b>Demonstração (fórmula de recorrência para o cosseno)</b> — Iremos nos utilizar de integração por partes. 
+Iremos nos utilizar de integração por partes. 
 
 $$
 \begin{align*}
@@ -462,9 +457,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Fórmula de recorrência para a tangente">
 
-<b>Demonstração (fórmula de recorrência para a tangente)</b> — Iremos nos utilizar de integração por partes. 
+Iremos nos utilizar de integração por partes. 
 
 $$
 \begin{align*}
@@ -485,9 +480,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="proof" data-title="Fórmula de recorrência para a secante">
 
-<b>Demonstração (fórmula de recorrência para a secante)</b> — Iremos nos utilizar de integração por partes. 
+Iremos nos utilizar de integração por partes. 
 
 $$
 \begin{align*}
@@ -512,9 +507,9 @@ $$
 
 ## Problemas 
 
-<aside>
+<aside class="exercise" data-title="Problema 1">
 
-<b>Problema 1.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int 2x \sqrt{1 + x^2} \, dx
@@ -522,9 +517,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 2">
 
-<b>Problema 2.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int x^3 \cos{(x^4 + 2)} \, dx
@@ -532,9 +527,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 3">
 
-<b>Problema 3.</b> Calcule as primitivas: 
+Calcule as primitivas:
 
 $$
 \int \dfrac{x}{\sqrt{1-4x^2}} \, dx
@@ -542,9 +537,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 4">
 
-<b>Problema 4.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int e^{5x} \, dx
@@ -552,9 +547,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 5">
 
-<b>Problema 5.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int  x^5\sqrt{1 + x^2} \, dx 
@@ -562,9 +557,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 6">
 
-<b>Problema 6.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int e^x \sin{e^x} \, dx 
@@ -572,9 +567,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 7">
 
-<b>Problema 7.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int \dfrac{1+x}{1+x^2} \, dx 
@@ -582,9 +577,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 8">
 
-<b>Problema 8.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int t\sin{(2t)} \, dt 
@@ -592,9 +587,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 9">
 
-<b>Problema 9.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int \cos{x}\ln{(\sin{x})} \, dx 
@@ -602,9 +597,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 10">
 
-<b>Problema 10.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int x \sin^3{x} \, dx 
@@ -612,9 +607,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 11">
 
-<b>Problema 11.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int \dfrac{1-\tan^2{x}}{\sec^2{x}} \, dx
@@ -622,9 +617,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Problema 12">
 
-<b>Problema 12.</b> Calcule as primitivas: 
+Calcule as primitivas: 
 
 $$
 \int \dfrac{dx}{\cos{(x)}-1}
@@ -634,9 +629,9 @@ $$
 
 ## Soluções
 
-<aside>
+<aside class="exercise" data-title="Solução 1">
 
-<b>Solução 1.</b> Tomando $x^2 + 1 = u$, temos que $du = 2xdx \iff dx = \dfrac{du}{2x}$.
+Tomando $x^2 + 1 = u$, temos que $du = 2xdx \iff dx = \dfrac{du}{2x}$.
 
 $$
 \begin{align*}
@@ -648,9 +643,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 2">
 
-<b>Solução 2.</b> Tomando $u = x^4 + 2$, temos que $du = 4x^3 dx \iff dx = \dfrac{du}{4x^3}$. 
+Tomando $u = x^4 + 2$, temos que $du = 4x^3 dx \iff dx = \dfrac{du}{4x^3}$. 
 
 $$
 \begin{align*}
@@ -661,9 +656,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 3">
 
-<b>Solução 3.</b> Tomando $u = 1-4x^2$, temos que $du = -8xdx \iff dx = \dfrac{du}{-8x}$.
+Tomando $u = 1-4x^2$, temos que $du = -8xdx \iff dx = \dfrac{du}{-8x}$.
 
 $$
 \begin{align*}
@@ -675,9 +670,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 4">
 
-<b>Solução 4.</b> Tomando $u = 5x$, temos que $du = 5dx \iff dx = \dfrac{du}{5}$. 
+Tomando $u = 5x$, temos que $du = 5dx \iff dx = \dfrac{du}{5}$. 
 
 $$
 \begin{align*}
@@ -687,9 +682,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 5">
 
-<b>Solução 5.</b> Tomando $u = 1+x^2$, temos que $du = 2xdx \iff xdx = \dfrac{1}{2} du$. Além disso, $u = 1+x^2 \implies (u-1)^2 = x^4$.
+Tomando $u = 1+x^2$, temos que $du = 2xdx \iff xdx = \dfrac{1}{2} du$. Além disso, $u = 1+x^2 \implies (u-1)^2 = x^4$.
 
 $$
 \begin{align*}
@@ -702,9 +697,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 6">
 
-<b>Solução 6.</b> Tomando $e^x = u$, $du = e^x dx$.
+Tomando $e^x = u$, $du = e^x dx$.
 
 $$
 \int e^x \sin{e^x} \ dx = \int \sin{u} \ du = -\cos{u} = -\cos{e^x} + C
@@ -712,9 +707,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 7">
 
-<b>Solução 7.</b> Rearranjando a integral: 
+Rearranjando a integral: 
 
 $$
 \int \dfrac{1+x}{1+x^2} \ dx = \int \dfrac{1}{1+x^2} \ dx + \int \dfrac{x}{1+x^2} \ dx = \arctan{x} + \int \dfrac{x}{1+x^2} \ dx 
@@ -734,9 +729,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 8">
 
-<b>Solução 8.</b> Por integração por partes: 
+Por integração por partes: 
 
 $$
 \begin{align*}
@@ -747,9 +742,9 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 9">
 
-<b>Solução 9.</b> Por integração por partes: 
+Por integração por partes: 
 
 $$
 \begin{align*}
@@ -760,9 +755,15 @@ $$
 
 </aside>
 
-<aside>
+<aside class="exercise" data-title="Solução 10">
 
-<b>Solução 11.</b> Utilizando a identidade $\tan^2{x} + 1 = \sec^2{x}$ e simplificando a integral: 
+<i>Esta solução ainda não foi escrita...</i>
+
+</aside>
+
+<aside class="exercise" data-title="Solução 11">
+
+Utilizando a identidade $\tan^2{x} + 1 = \sec^2{x}$ e simplificando a integral: 
 
 $$
 \begin{align*}
@@ -773,6 +774,12 @@ $$
     
 \end{align*}
 $$
+
+</aside>
+
+<aside class="exercise" data-title="Solução 12">
+
+<i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
