@@ -89,19 +89,27 @@ body.dark::after {
 }
 
 header {
-    border-radius: 15px;
-    border: 2px solid var(--border);
-    display: flex;
-    justify-content: center;
-    background-color: var(--surface-alt);
-    padding: 16px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+
+    padding: 16px 0 20px;
+    margin: 8px 0 16px;
+
+    border-bottom: 4px double var(--table-rule);
 }
 
+/*
 header h1 {
     font-size: clamp(1.6rem, 4vw, 2.2rem);
     margin: 0;
     text-align: center;
-}
+}*/
 
 header h1::before {
     content: "✥ ";
@@ -118,19 +126,17 @@ header h1::after {
 }
 
 button {
-    background-color: var(--surface);
-    border: 2px solid var(--border);
-    border-radius: 10px;
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    padding: 12px 20px;
-    cursor: pointer;
-    transition: color 0.2s, background-color 0.2s;
+  font: inherit;
+  font-size: .78em;
+  padding: 7px 12px;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--manuscript-rule);
+  border-radius: 2px;
 }
-
-button:hover {
-    color: var(--text);
-    background-color: var(--surface-hover);
+button:hover { background: var(--surface-hover); }
+button:focus-visible {
+  outline: 2px solid var(--manuscript-gold); outline-offset: 4px;
 }
 
 .book-content {
@@ -538,54 +544,121 @@ a {
     text-decoration: none;
 }
 
+/* Table of contents */
+
 .toc {
-    background: var(--bg-paper, #f5f0e8);
-    border: 1px solid var(--border, #c8b99a);
-    border-radius: 6px;
-    padding: 1rem 1.25rem;
+    background: transparent;
+    border: none;
+    border-top: 1px solid var(--table-rule);
+    border-bottom: 1px solid var(--table-rule);
+    border-radius: 0;
+    box-shadow: none;
+
+    padding: 20px;
+    margin: 32px auto 48px;
+    box-sizing: border-box;
+
+    counter-reset: chapter;
 }
+
+/* Index title */
 
 .toc-title {
     display: block;
-    font-family: 'Libertinus Math', serif;
-    font-size: 1.4rem;
-    margin-bottom: 0.6rem;
-    color: var(--text, #2a2a2a);
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    font-variant: small-caps;
+    letter-spacing: 0.05em;
+    color: var(--text);
+
+    margin-bottom: 20px;
 }
+
+/* List structure */
 
 .toc ul {
     list-style: none;
-    margin: 0;
     padding: 0;
+    margin: 0;
 }
 
 .toc li {
-    line-height: 1.7;
+    display: grid;
+    grid-template-columns: 3em minmax(0, 1fr);
+    column-gap: 0.75em;
+    align-items: baseline;
+    margin: 8px 0;
+
+    counter-increment: chapter;
 }
 
-.toc-h1 {
-    padding-left: 0;
+/* Roman numerals */
+
+.toc li::before {
+    content: counter(chapter, upper-roman) ".";
+    text-align: right;
+    color: var(--ink-result);
+    font-variant-numeric: lining-nums;
 }
 
-.toc-h2 {
-    padding-left: 1.2rem;
+/* Heading hierarchy */
+
+.toc:has(.toc-h1) .toc-h2,
+.toc:has(.toc-h2) .toc-h3,
+.toc:has(.toc-h1) .toc-h3 {
+    counter-increment: none;
+    padding-left: 2em;
+    font-size: 0.95em;
 }
 
-.toc-h3 {
-    padding-left: 2.4rem;
+.toc:has(.toc-h1) .toc-h2::before,
+.toc:has(.toc-h2) .toc-h3::before,
+.toc:has(.toc-h1) .toc-h3::before {
+    content: "—";
 }
+
+.toc:has(.toc-h1) .toc-h3 {
+    padding-left: 4em;
+    font-size: 0.9em;
+}
+
+/* Links */
 
 .toc a {
+    color: var(--link);
     text-decoration: none;
-    color: var(--link, #5a4a2a);
-    font-size: 1.2rem;
-    transition: color 0.2s;
+    transition: color 0.15s ease;
 }
 
-.toc a:hover,
-.toc a.toc-active {
-    color: var(--accent, #8a6a2a);
+.toc a:hover {
+    color: var(--ink-result);
     text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Active section */
+
+.toc a.toc-active {
+    color: var(--ink-result);
+    font-weight: bold;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    .toc {
+        padding: 16px 8px;
+    }
+
+    .toc li {
+        grid-template-columns: 2.5em minmax(0, 1fr);
+        column-gap: 0.5em;
+    }
+
+    .toc:has(.toc-h1) .toc-h3 {
+        padding-left: 3em;
+    }
 }
 
 body.dark .toc {
