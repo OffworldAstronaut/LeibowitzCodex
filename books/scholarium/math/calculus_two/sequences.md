@@ -1,5 +1,13 @@
 # Sequências
 
+# Introdução 
+
+Este documento encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Funções; 
+
 # Sequências
 
 Uma <b>sequência</b> (também chamada <b>sucessão</b>) é uma função $f: D_f \to \mathbb{R}$ com a restrição de que $D_f \subset \mathbb{N}$. 
@@ -323,6 +331,10 @@ $$
 Isto é, $\lim_{n \to \infty} a_n = \infty$. Para uma sequência crescente só há dois caminhos: convergir ou divergir para $\infty$.
 
 </aside>
+
+# Exercícios
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências 
 

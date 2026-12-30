@@ -1,5 +1,14 @@
 # Cinemática
 
+# Introdução 
+
+Apesar de seu elevado nível de desenvolvimento, o presente documento encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Derivação;
+- Vetores em $\mathbb{R}^3$; 
+
 # Conceitos iniciais 
 
 Chamamos <b>cinemática</b> a descrição física do movimento de um corpo ao longo do tempo. Os elementos básicos desta descrição são as grandezas de posição e tempo. 
@@ -297,6 +306,10 @@ Esta é a <b>terceira lei de Kepler</b> para o movimento planetário, deduzida e
 $$
 \dfrac{T^2}{R^3}=\dfrac{4\pi^2}{G(M+m)}
 $$
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

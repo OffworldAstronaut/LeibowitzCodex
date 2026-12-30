@@ -24,6 +24,10 @@ O método axiomático nos motiva a retornar para nosso ponto de partida. A matem
 
 Finalizando nossa pequena distração, vamos retornar aos números naturais.
 
+# Pré-requisitos 
+
+- Não há pré-requisitos para este manuscrito. 
+
 # O conjunto dos naturais
 
 Peano, no início do século XX, formalizou o conjunto dos números naturais ($\mathbb{N}$). Este conjunto possui algumas propriedades queo definem, com essas propriedados sendo os <b>axiomas de Peano</b>. 
@@ -60,7 +64,7 @@ Todas as demais propriedades dos números naturais podem ser demonstrados como c
 
 </aside>
 
-# O Axioma da Indução
+# O axioma da indução
 
 O quarto axioma de Peano é conhecido por "axioma da indução". Essa denominação possui fundamentação no fato de que este axioma é base para um método de demonstração muito conhecido, as <b>demonstrações por indução</b>, alternativamente chamadas de <b>demonstrações por recorrência</b>. 
 
@@ -140,8 +144,11 @@ Essa relação, $m \lt n$, ainda tem algumas propriedades.
 
 </aside>
 
-
 É interessante mencionar que a importância desta quarta propriedade reside na possibilidade de prova de algumas relações de maneira muito mais concisa e rápida em relação ao método de indução. 
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

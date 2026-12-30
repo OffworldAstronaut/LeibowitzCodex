@@ -1,5 +1,13 @@
 # A Reta 
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se também <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito. 
+
 # Os números racionais
 
 Dentre os possíveis números, podemos definir os números naturais $\mathbb{N} = \{1, 2, 3, ...\}$, os inteiros $\mathbb{Z} = \{..., -3, -2, -1, 0, 1, 2, 3, ... \}$ e, a partir destes, os <b>números racionais</b>.

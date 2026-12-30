@@ -1,5 +1,15 @@
 # Outros Métodos de Contagem
 
+# Introdução 
+
+Este manuscrito encontra-se atualmente <b>em reforma</b>;
+
+# Pré-requisitos
+
+- Noções de conjuntos; 
+- Notação sigma; 
+- Números binomiais;
+
 # Princípio da inclusão-exclusão
 
 O <b>princípio da inclusão-exclusão (PIE)</b> nos dá uma relação matemática para encontrar o número de elementos de dois ou mais conjuntos que não são necessariamente disjuntos (ou seja, possuem uma <b>intersecção</b>). 

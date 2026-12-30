@@ -1,5 +1,13 @@
 # Oscilações I
 
+# Introdução 
+
+Apesar do elevado nível de desenvolvimento, este manuscrito encontra-se em reforma.
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito; 
+
 # Oscilações 
 
 Definimos como <b>oscilação</b> um movimento periódico, geralmente no tempo, em torno de um ponto central, o <b>ponto de equilíbrio</b>. Movimentos oscilatórios são onipresentes na Física, podendo ser observados na mecânica newtoniana, no estudo clássico da luz ou ainda na mecânica quântica.
@@ -677,6 +685,10 @@ Neste caso, as trajetórias produzidas são chamadas <b>curvas de Lissajous</b>,
 </div>
 
 Caso os períodos $\tau_1$ e $\tau_2$ sejam comensuráveis, a trajetória será periódica e o oscilador eventualmente retornará ao ponto de partida. Isso não ocorrerá, caso contrário, com a trajetória sendo aberta — a curva nunca se fechará.
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

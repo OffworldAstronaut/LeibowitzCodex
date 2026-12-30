@@ -1,5 +1,13 @@
 # Hidrostática 
 
+# Introdução
+
+Apesar do elevado nível de desenvolvimento, este manuscrito encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito; 
+
 # O que é um fluido?
 
 <div class="wiki-thumb">

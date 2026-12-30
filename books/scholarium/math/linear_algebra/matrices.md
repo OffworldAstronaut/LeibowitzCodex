@@ -1,5 +1,13 @@
 # Matrizes
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este <b>está em reforma</b>. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito;
+
 # Matrizes
 
 Matrizes (reais) são objetos matemáticos formados por uma dupla sequência de números reais arranjados em uma tabela de $m$ linhas e $n$ colunas. Estas matrizes são assim chamadas "matrizes m por n", sendo escritas como uma tabela entre parênteses ou colchetes.
@@ -1060,6 +1068,9 @@ $$
 
 para levar a distribuição genética atual "1" à geração seguinte "2". Convém mencionar que estamos supondo um modelo não darwiniano, sem mutações, nem predação, nem muitas outras coisas. Estamos apenas imaginando uma distribuição genética no caso mais simples, conforme estudada por Mendel em suas ervilhas.
 
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

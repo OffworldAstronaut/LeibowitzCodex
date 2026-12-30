@@ -1,6 +1,6 @@
 # Derivadas: Introdução
 
-# Introdução
+# Introdução 
 
 ![São Paulo Metro](https://upload.wikimedia.org/wikipedia/commons/4/4b/Metro_de_S%C3%A3o_Paulo%2C_Sa%C3%BAde_Station%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
@@ -24,9 +24,14 @@ Mas perceba que podemos tornar nossa medida cada vez melhor ao subdividir nossa 
 
 Essa visualização de uma **taxa de mudança** em tempos cada vez menores nos leva naturalmente ao conceito de **derivada**, que veremos adiante.
 
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Funções; 
+- Intervalos na reta real;
+
 # Definição
-
-
 
 Definimos derivada como o limite da **taxa de variação média** de uma função quando o intervalo $h$ entre os valores da nossa variável (tempo, espaço, …) se torna cada vez mais próximo de zero, ou seja, estamos medindo o quão “sensível” a função é em resposta a uma pequena mudança no seu valor de entrada. 
 
@@ -127,6 +132,10 @@ Por exemplo, sendo $y(t)$ uma função da altura de um corpo no decorrer do temp
 Uma notação um pouco mais explícita é a de Lagrange. Para uma certa função $f(x)$, escrevemos sua derivada de primeira ordem como $f'$ ou $f^{(1)}$, a de segunda ordem como $f''$  ou $f^{(2)}$ e assim por diante. É um meio termo entre as notações de Newton e Leibnitz. 
 
 Por sua vez, a notação de Leibnitz é a mais explícita e detalhada de todas as comumente utilizadas, identificando inclusive a variável que a função está sendo derivada. Para uma certa função $f(x)$, podemos denotar sua derivada em relação à variável $x$ por $\dfrac{df}{dx}$ ou $\dfrac{d}{dx}f(x)$.
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

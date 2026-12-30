@@ -1,5 +1,13 @@
 # Diferenciais 
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Derivação;
+
 # Diferenciais
 
 A interpretação geométrica da derivada permite o estudo do Cálculo sob a ótica dos chamados <b>diferenciais</b>, incluindo a interpretação da notação $\dfrac{dy}{dx}$ como um quociente. 
@@ -112,6 +120,10 @@ $$
 $$
 
 e, portanto, $\sqrt{50} \approx 7 + 0.0714 = 7.0714$. Com efeito, temos um erro da ordem de $10^{-4}$.
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

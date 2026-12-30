@@ -1,5 +1,14 @@
 # Números Complexos 
 
+# Introdução 
+
+Este manuscrito possui uma quantidade substancial de informações sobre o tema. Entrentanto, este está <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Funções exponenciais; 
+- Coordenadas polares;
+
 # O corpo dos complexos
 
 O conjunto dos números complexos possui como base a unidade imaginária, $i$, definida de forma que $i^2 = -1$. Dessa forma, representamos um número complexo qualquer por uma expressão 
@@ -277,6 +286,10 @@ $$
 $$
 
 temos que se $z(t)$ é solução de uma equação diferencial linear de coeficientes reais, $\Re{(z(t))}$ também é solução desta equação.
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

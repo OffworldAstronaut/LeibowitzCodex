@@ -2,6 +2,14 @@
 
 <!--TODO: ADICIONAR INFORMAÇÃO COM BASE NOS CAPÍTULOS DE GUIDORIZZI 3: CRITÉRIOS DE CONVERGÊNCIA E DIVERGÊNCIA PARA SÉRIES DE TERMOS POSITIVOS; SÉRIES ABSOLUTAMENTE CONVERGENTES/CRITÉRIO DA RAZÃO PARA SÉRIES DE TERMOS QUALQUER; CRITÉRIOS DE CAUCHY E DIRICHLET; SEQUÊNCIAS DE FUNÇÕES; SÉRIE DE FUNÇÕES; SÉRIE DE POTÊNCIAS; INTRODUÇÃO ÀS SÉRIES DE FOURIER-->
 
+# Introdução 
+
+Este documento encontra-se num estado consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Sequências;
+
 # Introdução e definição
 
 <div class="wiki-thumb">
@@ -620,12 +628,15 @@ que é a precisão de nossa aproximação de Taylor no intervalo dado.
 
 </aside>
 
+# Exercícios
+
+<i>Os exercícios não foram selecionados ainda...</i>
+
 # Referências 
 
 1. GUIDORIZZI, Hamilton Luiz. Um curso de cálculo. Vol. 4. 5.ed., reimpr. Rio de Janeiro: LTC, 2011. LTC. 
 2. STEWART, James. Cálculo. Volume 2. 7. ed. São Paulo: Cengage Learning, 2013.
 3. <i>Representing functions as power series</i>. Departamento de Matemática da Universidade Estadual do Óregon. Acesso em 27 de novembro de 2026. (<a href="https://sites.science.oregonstate.edu/math/home/programs/undergrad/CalculusQuestStudyGuides/SandS/PowerSeries/series_as_functions.html" target="_blank">Acesse aqui</a>)
-
 
 [^1]: Perceba que as somas parciais da séries formam uma sequência. A série convergir é equivalentemente a esta sequência convergir. 
 [^2]: É evidente que se $r \ge $, a série irá divergir para infinito. Por outro lado, se $r \le -1$, a série irá oscilar entre diversos valores, nunca convergindo para um único valor. 

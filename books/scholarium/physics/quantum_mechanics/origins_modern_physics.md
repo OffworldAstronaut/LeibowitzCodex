@@ -18,6 +18,12 @@ Toda a física desenvolvida antes da hipótese da quantização de energia propo
 
 Neste manuscrito nos preocuparemos em dar um tratamento histórico das descobertas e problemas que motivaram o nascimento da era da física da qual hoje fazemos parte. 
 
+Este manuscrito está <b>em reforma</b> apesar de seu desenvolvimento. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito.
+
 # Luz
 
 A natureza da luz foi tópico de debate científico por um tempo considerável. Duas teorias contraditórias por fim dominaram a Academia: a <b>teoria corpuscular</b>, que propunha a luz como uma coleção de partículas, e a <b>teoria ondulatória</b>, que propunha a luz como uma onda. Enquanto a primeira teve como seu primeiro promotor pós-Renascimento Isaac Newton, a segunda contou com desenvolvimentos realizados por Huygens e, posteriormente, Young e Fresnel. 
@@ -354,6 +360,10 @@ $$
 com $r$ sendo o número de graus de liberdade do sistema. 
 
 O conjunto dos postulados de Bohr e da regra de quantização acima forma a chamada <b>teoria quântica velha</b>. Embora esta foi substituída pela mecânica quântica moderna, a quântica velha ainda possui grande valor histórico.
+
+# Exercícios 
+
+<i>Os exercícios ainda não foram selecionados...</i>
 
 # Referências 
 

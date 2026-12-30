@@ -1,5 +1,13 @@
 # O Átomo
 
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b> apesar de seu desenvolvimento. 
+
+# Pré-requisitos 
+
+- Não foram definidos pré-requisitos para este manuscrito.
+
 # Da Antiguidade à Contemporaneidade
 
 A pergunta sobre a constituição da matéria fundamenta discussões filosóficas há muitos séculos antes de Cristo. Embora a filosofia grega seja comumente estudada neste ponto, por meio dos desenvolvimentos de Lêucipo e seu discípulo Demócrito, é importante ressaltar que outros desenvolvimentos atomísticos surgiram no oriente.
@@ -330,6 +338,10 @@ $$
     \end{array}
 \end{array}
 $$
+
+# Exercícios
+
+<i>Os exercícios não foram delimitados ainda...</i>
 
 # Referências
 

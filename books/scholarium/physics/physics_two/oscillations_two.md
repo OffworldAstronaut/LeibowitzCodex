@@ -1,5 +1,14 @@
 # Oscilações II 
 
+# Introdução 
+
+Apesar do elevado nível de desenvolvimento, este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Oscilações harmônicas; 
+- Autovalores e autovetores; 
+
 # Oscilações amortecidas 
 
 Podemos introduzir como motivação para o estudo das chamadas <i>oscilações amortecidas</i> a constatação de que sistemas conservativos são idealizações: na realidade, sempre haverá dissipação energética. Num pêndulo, esta dissipação surge da resistência do ar. Num fluido em oscilação, de sua própria viscosidade. 
@@ -675,6 +684,10 @@ Com $\omega_0^2 = \dfrac{T_0}{ma} = K$. No modo simétrico, a mola central perma
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a2/Quadruple_pendulum_normal_modes.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Modos normais de um pêndulo quádruplo. Domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Quadruple_pendulum_normal_modes.gif" target="_blank">Wikimedia Commons</a>.</i>
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

@@ -1,5 +1,15 @@
 # Determinantes 
 
+# Introdução
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>. 
+
+# Pré-requisitos
+
+- Permutações;
+- Sequências;
+- Sistemas lineares; 
+
 # Permutações
 
 Inicialmente, temos que a função <b>determinante</b> associa um número real à uma matriz $A \in M_{n \times n} (\mathbb{R})$. A esse número damos o nome de <b>determinante de $A$</b>. Para verificarmos a lei de associação desta função, isto é, como podemos calcular o determinante de uma matriz, precisamos primeiro explorar um pouco sobre <a href="/books/scholarium/princmath/probability_statistics/permutations.html">permutações</a> e <a href="/books/scholarium/math/calculus_two/sequences.html">sequências</a>.
@@ -515,6 +525,10 @@ Agora, munidos com esses novos conceitos, podemos nos debruçar sobre a Regra de
 $$
 X = \left(\dfrac{1}{\det{A}} \text{Adj}(A)\right)B
 $$
+
+# Exercícios
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

@@ -1,5 +1,13 @@
 # Derivando Funções Inversas
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Derivação; 
+
 # Inversibilidade 
 
 Para derivar funções inversas, primeiro precisamos ser introduzidos às noções de inversibilidade. Considere os seguintes teoremas.
@@ -184,6 +192,10 @@ $$
 Esta conclusão pode ser feita a partir da identidade trigonométrica $\csc^2{x} = 1 + \cot^2{x}$. Basta substituir, simplificar e organizar os termos. 
 
 </aside>
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

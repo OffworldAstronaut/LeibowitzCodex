@@ -1,5 +1,15 @@
 # Comprimentos, Superfícies e Volumes
 
+# Introdução
+
+Este documento encontra-se atualmente <b>em reforma</b>, embora esteja bem desenvolvido.
+
+# Pré-requisitos
+
+- Funções;
+- Integração; 
+- Mudança de coordenadas;
+
 # Comprimentos
 
 Dada uma função $f: \mathbb{R} \to \mathbb{R}$ qualquer, diferenciável, como podemos encontrar o comprimento de seu gráfico num dado intervalo? Com efeito, este problema pode ser solucionado de forma relativamente direta ao adotarmos um raciocínio semelhante à soma de Riemann tradicional que nos forneceu a definição de integral. 
@@ -233,6 +243,10 @@ V = 2\pi \int_{a}^{b} (x-k)f(x) \ dx
 $$
 
 Por fim, nota-se que embora estas expressões sejam úteis para consulta nestes casos em específico, na maior parte dos casos o ato de intuir a integral necessária com base nestas duas abordagens (ao invés de simplesmente memorizar as diferentes possibilidades) prova-se mais eficaz.
+
+# Exercícios 
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências 
 

@@ -1,5 +1,13 @@
 # Forças e Leis de Newton
 
+# Introdução
+
+Apesar de seu elevado nível de desenvolvimento, este documento encontra-se <b>em reforma</b>;
+
+# Pré-requisitos 
+
+- Cinemática;
+
 # Mecânica newtoniana
 
 <div class="wiki-thumb">
@@ -293,6 +301,10 @@ $$
 $$
 
 O termo destacado, que provoca a diferença entre a força experienciada pelo mesmo corpo em diferentes referenciais, é a consequência da aceleração $\vec{A_R}$. No mundo real, podemos citar como consequências o efeito Coriolis experimentado pelas massas de ar da nossa atmosfera e o “recuo” no interior de um foguete em propulsão. Nesta última situação, Einstein associou esse “recuo” provocado pelo referencial não-inercial à gravidade, contribuindo para o que posteriormente se tornaria a teoria da Relatividade Geral. 
+
+# Exercícios
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

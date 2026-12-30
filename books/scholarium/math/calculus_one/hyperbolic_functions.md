@@ -1,5 +1,15 @@
 # Funções Hiperbólicas 
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Funções; 
+- Limites e continuidade; 
+- Derivadas;
+
 # Funções hiperbólicas
 
 Ao considerarmos a circunferência unitária, de equação $x^2 + y^2 = 1$, podemos definir as funções básicas seno e cosseno. Estas funções trigonométricas possuem funções análogas a elas ao considerarmos uma hipérbole de equação $x^2 - y^2 = 1$. 
@@ -222,6 +232,10 @@ $$
 $$
 
 </aside>
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

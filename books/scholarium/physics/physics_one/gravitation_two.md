@@ -1,5 +1,15 @@
 # Gravitação II
 
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b> apesar de seu desenvolvimento. 
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+- Integração e derivação; 
+- Trabalho e energia; 
+
 # A gravitação universal
 
 A <b>lei da gravitação universal</b> foi, sem dúvida, uma das grandes conquistas da vida acadêmica de Isaac Newton, unindo cientificamente a mecânica terrestre e a mecânica celeste, desde muito tempo separadas pela cosmologia aristotélica. 
@@ -846,6 +856,10 @@ $$
 $$
 
 </aside>
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

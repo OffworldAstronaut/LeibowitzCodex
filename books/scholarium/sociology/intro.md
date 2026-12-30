@@ -1,5 +1,13 @@
 # Introdução à Sociologia
 
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito; 
+
 # Sociologia: O que é e o que estuda? 
 
 A palavra "sociologia" foi cunhada pelo francês Auguste Comte (1798-1857) em 1839 a partir dos termos <i>socio</i> (latim para "social") e <i>logos</i> (grego para "palavra" ou "conhecimento"). Consequentemente, "sociologia" significa "estudo do social" ou "estudo da sociedade".
@@ -135,6 +143,10 @@ O que é uma <b>ciência social concreta</b>? Definimo-as como o estudo empíric
 A discussão sobre a diferenciação entre a sociologia e as outras ciências sociais concretas é tão antiga quanto a própria sociologia, produzindo algumas análises interessantes: August Comte defendia uma postura assimiladora, em que a sociologia iria tomar posse de todas as outras ciências, tornando-as obsoletas. Georg Simmel, por outro lado, afirmava que todas as ciências sociais preocupavam-se com um setor definido da atividade humana e, consequentemente, a sociologia deveria preocupasse com o estudo da ação social em si, um terreno nunca antes reinvidicado. 
 
 Atualmente, um ponto de vista dominante é o proposto por Sorokin com base no livro <i>Introdução ao Estudo da Lei e da Moral</i>, de Leo Potrashisky: cada ciência social concreta deve-se preocupar com uma classe específica de fenômenos sociais (religiosos, econômicos, políticos, ...) enquanto a sociologia se preocupa com o que é comum a todos esses fenômenos e como estes se relacionam. Um exemplo para isso são as teses (contraditórias entre si) de Marx e Weber: o primeiro afirma que as relações econômicas ditam as relações morais, religiosas e políticas, enquanto o segundo afirma que ideias morais e religiosas influenciam as relações econômicas. Note que este é um problema de interesse ao sociólogo: a intersecção entre o estudo da religião, da economia e da política.
+
+# Exercícios 
+
+<i>Os exercícios não foram definidos ainda...</i>
 
 # Referências 
 

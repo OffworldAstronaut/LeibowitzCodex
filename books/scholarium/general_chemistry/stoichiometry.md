@@ -1,5 +1,13 @@
 # Estequiometria
 
+# Introdução 
+
+Apesar do elevado nível de desenvolvimento, este manuscrito encontra-se em <b>reforma</b>. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito. 
+
 # Mensurando átomos e moléculas
 
 Denominamos <b>estequiometria</b> (do grego <i>stoichion</i>, elemento e <i>metron</i>, medida) a subárea da química que lida com os aspectos quantitativos das chamadas reações químicas. Neste manuscrito, iremos nos concentrar sobre os aspectos essenciais deste tópico.
@@ -144,6 +152,10 @@ O rendimento $R_\%$ de uma reação é, portanto, a proporção entre qaunto de 
 $$
 R_\% = 100 \cdot \dfrac{Q_E}{Q_T}
 $$
+
+# Exercícios 
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

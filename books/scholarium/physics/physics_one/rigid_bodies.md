@@ -1,5 +1,14 @@
 # Corpos Rígidos
 
+# Introdução 
+
+Apesar de seu elevado nível de desenvolvimento, este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+- Rotações; 
+
 # Várias partículas
 
 No <a href="/books/scholarium/physics/physics_one/rotations.html" target="_blank">volume anterior</a> consideramos em nossos resultados apenas corpos pontuais, porém, para análise de sistemas mais complexos torna-se necessária a análise de sistemas formados por várias partículas. 
@@ -281,6 +290,10 @@ onde $\vec{\rho}$ é a componente de $\vec{r}$ paralela ao plano de movimento. I
 Uma consequência interessante dessa formulação é que, fixado um instante do movimento, a velocidade de cada ponto é maior à medida que consideramos um mais distante do ponto de contato. Com efeito, este ponto possui velocidade nula, enquanto seu oposto (pelo diâmetro da roda) possui velocidade máxima.
 
 Essa característica do rolamento puro permite sua descrição como uma rotação pura em torno do ponto de contato com o solo em cada instante.
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

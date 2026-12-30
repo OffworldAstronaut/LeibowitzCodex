@@ -1,5 +1,13 @@
 # Números Binomiais 
 
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b>;
+
+# Pré-requisitos
+
+- Combinações;
+
 # Triângulo de Pascal
 
 Antes de entendermos o que são os números binomiais, precisamos conhecer a construção do <b>Triângulo de Pascal</b>.
@@ -202,6 +210,10 @@ $$
 $$
 
 Ou seja, o coeficiente que estávamos procurando é 210! O termo resultante será $210a^6b^4$.
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

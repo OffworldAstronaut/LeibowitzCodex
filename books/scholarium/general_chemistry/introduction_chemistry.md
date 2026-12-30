@@ -1,5 +1,13 @@
 # Introdução à Química 
 
+# Introdução 
+
+Apesar do desenvolvimento este manuscrito, este está em <b>reforma</b>; 
+
+# Pré-requisitos
+
+- Não foram identificados pré-requisitos para este manuscrito; 
+
 # Matéria 
 
 Quando observamos a composição do Universo, notamos entes físicos que abarcam tudo o que há: <b>matéria</b> e <b>energia</b>. 

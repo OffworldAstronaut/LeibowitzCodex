@@ -1,5 +1,13 @@
 # Formalismo 
 
+# Introdução 
+
+Este manuscrito encontra-se num estágio <b>inicial</b> de desenvolvimento. 
+
+# Pré-requisitos 
+
+- Não foram delimitados pré-requisitos ainda para este manuscrito. 
+
 # Espaço de Hilbert 
 
 Como toda teoria científica, a mecânica quântica é construída sobre um sólido formalismo matemático, cuja linguagem é a álgebra linear. Neste formalismo, temos que as funções de onda são vetores num <a href="/books/scholarium/math/linear_algebra/vector_spaces.html" target="_blank">espaço vetorial</a>, enquanto os operadores são <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">transformações lineares</a>. 
@@ -258,6 +266,10 @@ Como nota geral, temos que um espectro de um operador hermitiano ser contínuo i
 # Intepretação estatística generalizada
 
 <!--TODO: Adicionar essa seção-->
+
+# Exercícios 
+
+<i>Ainda não foram escolhidos exercícios...</i>
 
 # Referências 
 

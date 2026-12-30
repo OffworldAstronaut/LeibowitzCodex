@@ -10,6 +10,12 @@ Entretanto, há algo inerente nos experimentos que precisa ser considerado para 
 
 A <b>teoria dos erros e medidas</b> surge com esta proposta. 
 
+Este manuscrito encontra-se <b>em reforma</b> apesar de seu elevado nível de desenvolvimento.
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito; 
+
 # Medindo grandezas físicas 
 
 Denominamos <b>grandeza</b> como toda propriedade mensurável de algo na realidade, seja o objeto considerado material ou matemático. Neste documento iremos tratar especialmente das <b>grandezas físicas</b> da realidade material. 
@@ -162,6 +168,10 @@ $$
 $$
 
 Ou seja, os expoentes tornam-se coeficientes das incertezas relativas, parcelas da soma da incerteza total. Como toda radiciação pode ser escrita como uma potenciação, além de que toda divisão pode ser escrita como uma multiplicação, essa expressão acaba por generalizar-se para essas operações.
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

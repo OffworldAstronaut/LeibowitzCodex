@@ -1,5 +1,13 @@
 # Momento Linear
 
+# Introdução 
+
+Apesar de seu desenvolvimento, o presente documento encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+
 # Momento
 
 Chamamos <b>momento (linear)</b> a grandeza (geralmente denotada por $\vec{p}$) associada ao movimento de um corpo, dependente de sua massa e velocidade. Originalmente, ao definí-la, Newton a chamou de "quantidade de movimento" ou <i>momentum</i>, com base num conceito preexistente na mecânica de sua época, com origens na física aristotélica. Temos ainda que, ao definir o momento para uma partícula ou um corpo, é natural definir o momento de um sistema como o total da soma do momento de todos os corpos pertencentes ao sistema considerado.
@@ -203,6 +211,10 @@ Perceba que a razão $\dfrac{m_i}{m_f}$ possui uma relação exponencial com a v
   <p title="Accept no limits!">Todo o nosso conhecimento — presente, passado ou futuro — nunca se comparará ao que nunca conheceremos.</p>
   <cite>Konstantin Tsiolkovsky</cite>
 </blockquote>
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

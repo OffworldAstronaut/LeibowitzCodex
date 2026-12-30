@@ -1,8 +1,18 @@
 # Ondas II
 
+# Introdução 
+
+Este manuscrito encontra-se num nível de <b>rascunho</b>. 
+
+# Pré-requisitos
+
+- Não foram identificados pré-requisitos para este manuscrito ainda. 
+
 # Som
 
+# Exercícios 
 
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

@@ -8,6 +8,12 @@ Conforme mencionado nestes mesmos manuscritos, esta é uma aproximação suficie
 
 Como campo de estudo, podemos definir a <b>elasticidade</b> como o ramo da Física e da Engenharia cujo objeto de pesquisa é a deformação dos corpos quando estes são submetidos a forças, isto é, a <b>tensões</b>. Para uma abordagem mais detalhada sobre tensões, convém a consulta do documento <a href="/books/scholarium/physics/physics_two/hydrostatics.html"><i>De Hydrostatica</i></a>.
 
+Este manuscrito está consideravelmente desenvolvido. Entretanto, encontra-se agora <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+
 # Calculando deformações
 
 Uma aproximação razoável para o regime elástico de corpos sólidos é aquela em que a deformação produzida por uma tensão é diretamente proporcional a esta. Essas duas grandezas são relacionadas por uma constante própria de cada material. 
@@ -75,6 +81,10 @@ Mg \sqrt{h(2r-h)} = F(r-h) \implies F = \dfrac{Mg\sqrt{h(2r-h)}}{r-h}
 $$
 
 </aside>
+
+# Exercícios
+
+<i>Não foram escolhidos exercícios ainda...</i>
 
 # Referências
 

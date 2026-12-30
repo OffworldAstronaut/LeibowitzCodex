@@ -1,5 +1,13 @@
 # Hidrodinâmica 
 
+# Introdução 
+
+Apesar do elevado nível de desenvolvimento, este manuscrito encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos 
+
+- Não foram definidos pré-requisitos para este manuscrito; 
+
 # Descrevendo fluidos em movimento
 
 Duas abordagens mais usuais para a representação matemática do movimento de um fluido são devidas, respectivamente, a Lagrange e Euler.
@@ -423,6 +431,10 @@ Para solucionar o segundo problema, basta rearranjar os termos e formar uma equa
 Por fim, derivando esta função em relação a $h$, encontramos que a distância máxima será obtida quando $h = \dfrac{1}{2}H$, isto é, quando o furo estiver à meia-altura do recipiente. 
 
 </aside>
+
+# Exercícios 
+
+<i>Os exercícios ainda não foram selecionados...</i>
 
 # Referências
 

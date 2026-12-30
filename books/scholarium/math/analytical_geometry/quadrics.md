@@ -2,6 +2,14 @@
 
 # Introdução 
 
+Este documento encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos 
+
+- Cônicas;
+
+# Quádricas
+
 De forma simples, podemos entender as <b>quádricas</b> como o análogo tridimensional das <b><a href="/books/higher_education/math/analytical_geometry/conics.html" target="_blank">cônicas</a></b>. Com efeito, dizemos que todas as figuras geométricas formadas pelas soluções das equações da forma 
 
 $$
@@ -139,6 +147,10 @@ Podemos construir superfícies de revolução ao rotacionar qualquer curva em to
 Perceba que rotacionar esta curva implica que cada ponto irá descrever uma circunferência de centro $(0,0,z)$ e raio $r = \sqrt{y^2 + x^2}$. Note ainda que este raio é justamente a distância entre o eixo $z$ e um ponto da parábola original e, portanto, $r = |y| \implies r^2 = y^2$, assim, podemos substituir $y^2$ por $y^2 + x^2$ na equação original para escrever a equação desta quádrica, um paraboloide cujo eixo de simetria é o eixo $z$.
 
 ![](/books/higher_education/math/analytical_geometry/images/paraboloide.png)
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

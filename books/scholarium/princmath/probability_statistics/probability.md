@@ -6,6 +6,13 @@ A noção de probabilidade é bem intuitiva. Todo mundo tem uma ideia do que é 
 
 Um <b>experimento aleatório</b> é uma ação cujo resultado não se pode prever, por exemplo, jogar uma moeda e cair cara ou jogar um dado e cair o número 6.
 
+# Pré-requisitos
+
+- Números binomiais; 
+- Permutações; 
+- Combinações; 
+- Noções de conjuntos;
+
 # Conceitos básicos
 
 Vamos agora começar a entrar mais a fundo! 
@@ -297,6 +304,10 @@ Ou seja, podemos reduzir esse somatório para a expressão $[p+(1-p)]^{n-1}$, qu
 Em construção...
 
 </aside>
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

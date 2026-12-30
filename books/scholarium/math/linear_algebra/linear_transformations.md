@@ -1,5 +1,14 @@
 # Transformações Lineares 
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este também encontra-se <b>em reforma</b>> 
+
+# Pré-requisitos 
+
+- Espaços vetoriais;
+- Funções; 
+
 # Funções
 
 Antes de definirmos o que são transformações lineares, talvez seja interessante revisitar algumas definições importantes sobre funções. 
@@ -844,6 +853,10 @@ $$
 Finalizado. 
 
 </aside>
+
+# Exercícios 
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

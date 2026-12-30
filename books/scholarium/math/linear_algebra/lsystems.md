@@ -1,5 +1,13 @@
 # Sistemas Lineares
 
+# Introdução 
+
+Este manuscrito encontra-se em estágio consideravel de evolução. Entretanto, este está <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito;
+
 # Sistemas lineares
 
 Para compreendermos os conceitos sobre os <b>sistemas lineares</b>, é necessário primeiro nos debruçarmos sobre a noção de <b>equação linear</b>. Definimos uma equação da forma
@@ -93,6 +101,10 @@ Todo sistema possui o mesmo conjunto solução que ele próprio, portanto $S_1 \
 </aside>
 
 Por estas operações podemos simplificar sistemas complexos para outros mais simples e de mais fácil resolução.
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

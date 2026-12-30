@@ -1,6 +1,14 @@
 # Geometria Molecular 
 
-# Introdução
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b> apesar de seu desenvolvimento. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos; 
+
+# Geometria molecular 
 
 Chamamos <b>geometria molecular</b> o arranjo tridimensional dos átomos de uma molécula. Embora estejamos acostumados a representar moléculas de uma maneira plana, é claro que estas são estruturas reais e que existem em nosso espaço tridimensional. A importância do estudo dessa geometria nasce de sua influência nas propriedades das substâncias, como pontos de fusão e ebulição. 
 

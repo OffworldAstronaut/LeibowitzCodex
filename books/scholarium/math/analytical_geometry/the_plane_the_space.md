@@ -1,5 +1,13 @@
 # O Plano e o Espaço
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este também encontra-se em <b>reforma</b>. 
+
+# Pré-requisitos 
+
+- Noções básicas de geometria euclidiana;
+
 # Sistema de coordenadas 
 
 Ao escolher um plano formado por retas perpendiculares entre si, comumente chamadas de $x$ e $y$, 
@@ -782,6 +790,10 @@ d(r,s) = \dfrac{|(\vec{u} \times \vec{v}) \cdot \vec{PQ}|}{||\vec{u} \times \vec
 $$
 
 </aside>
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

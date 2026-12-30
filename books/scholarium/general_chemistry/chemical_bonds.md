@@ -1,5 +1,13 @@
 # Ligações Químicas
 
+# Introdução 
+
+Apesar de seu desenvolvimento, este manuscrito encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos
+
+- Não foram identificados pré-requisitos para este manuscrito.
+
 # Valência
 
 <div class="wiki-thumb">
@@ -539,6 +547,10 @@ O exemplo do dicarbono, $\ce{C2}$, é interessante. Ao distribuir seus elétrons
 Finalmente chegamos ao exemplo que motivou esta discussão, o $\ce{O2}$. Ao realizar a distribuição eletrônica, percebemos a presença de dois elétrons desemparelhados num orbital antiligante $\pi^*$: a origem do paramagnetismo do oxigênio. Além disso, a análise teórica desta molécula justifica outros achados experimentais: o cátion $\ce{O2+}$ é mais estável que o oxigênio molecular, enquanto o ânion $\ce{O2-}$ é menos.
 
 Vale discorrer um pouco sobre o emprego deste diagrama para moléculas poliatômicas. No caso da moléculas com um "átomo central", como por exemplo, o metano, o emprego do diagrama de orbitais pode ser útil para a descrição das ligações individuais $\ce{C-H}$, entretanto, para moléculas mais complexas, pode ser tornar algo progressivamente difícil.
+
+# Exercícios
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

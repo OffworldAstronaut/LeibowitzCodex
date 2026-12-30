@@ -1,5 +1,14 @@
 # Limites
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Intervalos na reta real;
+- Funções;
+
 # Definição
 
 Todo o nosso entendimento do Cálculo se apoia no conceito de <b>limites</b>. Definimos o limite de uma função $f(x)$ como o número em que podemos tornar o valor da função o quão próximo quanto quisermos dele, sem necessariamente ela o assumir. 
@@ -654,6 +663,10 @@ $$
     \lim_{h \to 0} \dfrac{e^h - 1}{h} &= 1
 \end{align*}
 $$
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

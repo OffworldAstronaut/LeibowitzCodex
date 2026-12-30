@@ -1,10 +1,18 @@
 # Técnicas de Integração
 
+# Introdução
+
 <aside>
 
 Neste manuscrito estão listadas e discorridas sobre diversas técnicas que podem auxiliar no cálculo de integrais de diversos tipos de funções.
 
 </aside>
+
+Este manuscrito está consideravelmente completo, embora esteja <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Integração;
 
 # Mudança de variável
 

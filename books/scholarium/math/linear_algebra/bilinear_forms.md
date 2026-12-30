@@ -1,5 +1,13 @@
 # Formas Bilineares e Quadráticas
 
+# Introdução
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>. 
+
+# Pré-requisitos
+
+- Transformações lineares; 
+
 # Formas bilineares 
 
 De forma lacônica, podemos entender as formas bilineares como <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">funcionais lineares</a> em que cada termo do funcional é linear em relação ao outro.
@@ -398,6 +406,10 @@ $$
 Isto justifica-se por $\alpha$ e $\beta$ serem bases ortonormais e, consequentemente, $(I)_{\alpha}^{\beta}$ ser uma matriz ortogonal.
 
 </aside>
+
+# Exercícios
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências 
 

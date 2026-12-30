@@ -1,5 +1,13 @@
 # A Tabela Períodica
 
+# Introdução
+
+Apesar de seu nível de desenvolvimento, este manuscrito está <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Não foram identificados pré-requisitos para este manuscrito
+
 # Histórico
 
 <div class="wiki-thumb">
@@ -164,6 +172,10 @@ Na tabela periódica, os metais povoam as regiões central e esquerda, enquanto 
 <i>Monumento em honra de Marie Curie e sua descoberta do polônio, elemento que nomeou em honra de seu país de origem. O polônio é radioativo e utilizado em radioterapias. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Model_of_polonium_Maria_Sk%C5%82odowska-Curie_monument_Warsaw.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
 Analisando a disposição dos elementos, vemos que o aumento do caráter metálico segue o sentido da eletropositividade. Por fim, vemos que os pontos de fusão e ebulição crescem em direção ao centro da tabela se analisados sob o ponto de vista dos períodos, e de cima para baixo sob o ponto de vista das colunas. 
+
+# Exercícios 
+
+<i>Os exercícios ainda não foram selecionados...</i>
 
 # Referências 
 

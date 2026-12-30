@@ -1,5 +1,13 @@
 # Cônicas 
 
+# Introdução
+
+Este documento encontra-se consideravelmente desenvolvido. Entretanto, este está atualmente <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Noções básicas de geometria plana; 
+
 # Definições 
 
 Algumas construções geométricas (como a elipse, a parábola e a hipérbole) recebem o nome de "cônicas" ou ainda "seções cônicas" em razão de sua construção tradicional ser realizada a partir do corte de cones de maneiras particulares. Entretanto, outras maneiras de construção e definição existem, que serão exploradas ao longo deste documento. 
@@ -222,6 +230,10 @@ $$
 Note que esta mesma expressão pode ser deduzida para $F = (-c, 0)$ e diretriz $r: x = -\dfrac{a}{e}$, com $c = \sqrt{a^2 - b^2}$ e $c = \sqrt{b^2 - a^2}$. 
 
 </aside>
+
+# Exercícios
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

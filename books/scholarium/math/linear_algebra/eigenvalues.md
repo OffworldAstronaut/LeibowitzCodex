@@ -1,5 +1,13 @@
 # Autovalores e Autovetores
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Transformações lineares; 
+
 # Autovalores e autovetores
 
 Os conceitos de <b>autovalores</b> (ou <i>valores próprios</i>) e <b>autovetores</b> (ou <i>vetores próprios</i>) são muito importantes no estudo da Álgebra Linear e em suas aplicações.

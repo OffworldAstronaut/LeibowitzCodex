@@ -2,9 +2,11 @@
 
 # Introdução
 
-A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio reside em sua importância fundamental na escrita da Matemática como a conhecemos. De fato, a linguagem dos conjuntos permeia a Matemática moderna.
+A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio (e após ele) reside em sua importância fundamental na escrita da Matemática como a conhecemos. De fato, a linguagem dos conjuntos permeia a Matemática moderna.
 
 É claro que, embora exista uma chamada <b>teoria dos conjuntos</b>, não iremos tratar dela aqui de maneira axiomática, preferindo uma abordagem mais intuitiva.
+
+Este manuscrito está atualmente <b>em reforma</b>, embora possua uma quantidade básica de informação sobre o tópico.
 
 # Pré-requisitos
 
@@ -53,7 +55,7 @@ $$
 
 ## Igualdade
 
-Por fim, é interessante discorrer um pouco sobre a noção de igualdade. Sabemos que a igualdade exprime a identidade entre objetos matemáticos. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ designam o mesmo objeto.
+É interessante discorrer um pouco sobre a noção de igualdade. Sabemos que a igualdade exprime a identidade entre objetos matemáticos. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ designam o mesmo objeto.
 
 Embora possa parecer pedantismo, tal esclarecimento é importante por questões de clareza de raciocínio. Por exemplo, dois ângulos considerados como objetos geométricos distintos podem ser <b>congruentes</b> por possuírem a mesma medida, sem que sejam o mesmo objeto. Nesse caso, são iguais as suas medidas.
 
@@ -81,7 +83,7 @@ $$
 
 Esse princípio é conhecido, na teoria axiomática dos conjuntos, como <b>axioma da extensão</b>.
 
-Em termos da relação de inclusão, podemos expressá-lo por
+Em termos da relação de inclusão (que será vista adiante), podemos expressá-lo por
 
 $$
 A = B \iff (A \subset B \land B \subset A).

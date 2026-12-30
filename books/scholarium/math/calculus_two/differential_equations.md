@@ -26,6 +26,11 @@ Equações deste gênero são praticamente onipresentes em diversas ciências, p
 
 <i>Equações de Maxwell gravadas em uma estátua em sua homenagem, em Edimburgo, Escócia. Estas quatro fundamentais equações diferenciais descrevem toda a teoria eletromagnética clássica. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_Statue_Equations.jpg" target="_blank">Wikimedia Commons</a>.</i>
 
+# Pré-requisitos
+
+- Derivação; 
+- Integração;
+
 # EDOs de 1ª ordem de variáveis separáveis 
 
 Equações diferenciais de 1ª ordem de variáveis separáveis são da forma 
@@ -823,6 +828,10 @@ $$
 então $x_P = x_P(t) = x_1(t) + x_2(t)$ será uma solução particular da equação original. Para demonstrar isso, basta substituir as funções soluções e suas respectivas equações e somar estas. 
 
 </aside>
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

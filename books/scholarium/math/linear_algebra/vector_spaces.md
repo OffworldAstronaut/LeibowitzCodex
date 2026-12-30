@@ -1,5 +1,13 @@
 # Espaços Vetoriais 
 
+# Introdução
+
+Este manuscrito encontra-se num estágio considerável de evolução. Entretanto, este encontra-se <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito.
+
 # Espaços vetoriais 
 
 Chamamos espaços vetoriais todos os conjuntos $V \neq \emptyset$ munidos com duas operações ("adição" e "multiplicação por escalar"). Além disso, estas operações devem satisfazer cada uma algumas propriedades. Podemos, então, escrever a seguinte definição. 
@@ -275,6 +283,10 @@ P =
 $$
 
 Dessa forma, basta multiplicar pela esquerda esta matriz com as coordenadas de um dado vetor na base $B$ para obter uma matriz coluna com as coordenadas deste mesmo vetor na base $C$. 
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

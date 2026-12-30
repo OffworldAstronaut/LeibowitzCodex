@@ -1,5 +1,15 @@
 # Práticas, Regras e Técnicas Úteis 
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos
+
+- Limites;
+- Derivação; 
+- Logaritmos;
+
 <aside>
 
 Este documento servirá como um compêndio de algumas regras, técnicas e práticas que podem ser úteis em algumas situações, acelerando o processo de derivação e economizando tempo e esforço. 
@@ -137,7 +147,11 @@ $$
 \end{align*}
 $$
 
-Simples, prático, eficiente. Essa regra é extremamente útil, e irá nos poupar horas de trabalho.
+Essa regra é extremamente útil, e irá nos poupar horas de trabalho.
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

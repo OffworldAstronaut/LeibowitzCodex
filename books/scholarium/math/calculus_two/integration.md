@@ -1,5 +1,14 @@
 # Integração 
 
+# Introdução 
+
+Este manuscrito possui uma quantidade considerável de informação em seu tópico. Entretanto, este encontra-se <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Limites; 
+- Derivação;
+
 # Introdução
 
 <div class="wiki-thumb">

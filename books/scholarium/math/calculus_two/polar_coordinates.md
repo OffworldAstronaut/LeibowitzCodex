@@ -1,5 +1,14 @@
 # Coordenadas Polares
 
+# Introdução 
+
+Este manuscrito está consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Trigonometria; 
+- Integração;
+
 # Introdução
 
 Como discutido no manuscrito sobre <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">o plano e o espaço</a>, um sistema de coordenadas alternativo ao sistema usual (cartesiano) é o <b>sistema de coordenadas polares</b>. 
@@ -247,6 +256,10 @@ Caso $b \ge 4a$, o limaçon forma uma figura convexa. Caso $4a \gt b \gt 2a$, o 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c2/Limacons.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Diferentes caracois: o primeiro possui uma covinha; o segundo é um cardioide; o terceiro possui um laço interno. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Limacons.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+# Exercícios
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências 
 

@@ -1,5 +1,13 @@
 # Derivadas: Aplicações
 
+# Introdução 
+
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Derivação; 
+
 # Teorema de Rolle
 
 O teorema de Rolle é um importante teorema da análise real que permite a identificação dos máximos e mínimos de uma função. Esta identificação é realizada por meio dos pontos em que a função derivada possui um valor nulo: qualquer ponto fora deste "equilíbrio" terá uma tendência de acréscimo ou decréscimo, a menos que a função seja constante em todo o intervalo.
@@ -419,8 +427,11 @@ Abaixo temos um exemplo da execução do método de Newton-Raphson para determin
 
 ![](/books/scholarium/math/calculus_one/images/derivatives_applications/newton_convergence.png)
 
-# Referências 
+# Exercícios
 
+<i>Os exercícios não foram adicionados ainda...</i>
+
+# Referências 
 
 1. GUIDORIZZI, Hamilton Luiz. Um curso de cálculo. 5.ed., reimpr. Rio de Janeiro: LTC, 2011. 530 p. LTC
 2. STEWART, James. Cálculo. Volume 1. 6. ed. São Paulo: Cengage Learning, 2009.

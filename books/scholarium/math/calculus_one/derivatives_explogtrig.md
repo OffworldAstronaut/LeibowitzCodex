@@ -4,6 +4,13 @@
 
 Dizemos que funções que não podem ser expressas por meio de uma soma finita de polinômios, como <b>senos</b>, <b>exponenciais</b> e <b>logarítmicas</b>, são funções <b>transcendentais</b>, pois elas transcendem a álgebra. De fato, abaixo veremos como podemos derivar essas funções citadas acima, funções trigonométricas, exponenciais e logarítmicas, e suas regras de derivação correspondentes.
 
+Este manuscrito encontra-se razoavelmente completo, embora esteja passando por uma <b>reforma</b> em sua estrutura.
+
+# Pré-requisitos 
+
+- Funções;
+- Derivação;
+
 # Derivando funções exponenciais
 
 As funções exponenciais formam um problema único no estudo do cálculo, pois obter sua derivada mostra-se algo um pouco mais complexo, que iremos abordar ao longo dessa seção.
@@ -382,6 +389,10 @@ $$
 $$
 
 </aside>
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

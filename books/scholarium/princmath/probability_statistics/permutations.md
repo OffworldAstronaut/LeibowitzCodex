@@ -1,5 +1,13 @@
 # Permutações
 
+# Introdução 
+
+Este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos
+
+- Não há pré-requisitos para este manuscrito. 
+
 # Definição
 
 O que é <b>permutar</b>? Permutar não é nada mais nada menos do que “reorganizar”, “rearranjar” uma coleção de objetos. Por exemplo, no conjunto $A=\{1, 2, 3, 4\}$, uma permutação possível seria $\{2, 3, 1, 4\}$ ou $\{3, 1, 4, 2\}$. 
@@ -158,6 +166,10 @@ Colocando $n!$ em evidência, finalmente chegamos na nossa expressão final, que
 $$
 D_n=n!\left(\dfrac{1}{0!}-\dfrac{1}{1!}+\dfrac{1}{2!}-\dfrac{1}{3!}+...+(-1)^n\cdot\dfrac{1}{n!} \right)
 $$
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

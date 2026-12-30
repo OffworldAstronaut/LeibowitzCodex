@@ -4,6 +4,10 @@
 
 No quesito <b>permutações</b>, a ordem de cada elemento é importante, porém, quando passamos a estudar <b>combinações</b> de elementos, ela deixa de ser. Portanto, nesse documento estará várias coisas sobre <b>como escolher objetos sem que a ordem seja importante</b>. 
 
+# Pré-requisitos
+
+- Permutações;
+
 # Escolhendo “k” objetos de “n” dados
 
 Podemos escolher $k$ objetos de $n$ dados nos utilizando da seguinte expressão: 
@@ -171,6 +175,10 @@ $$
 $$
 
 Completamos o problema! Temos 120 maneiras de pedir os sorvetes.
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

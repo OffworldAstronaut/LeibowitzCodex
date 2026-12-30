@@ -1,5 +1,14 @@
 # Rotações
 
+# Introdução 
+
+Apesar do elevado nível de desenvolvimento, este documento encontra-se <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+- Momento;
+
 # Cinemática do corpo rígido 
 
 Definimos como <b>corpo rígido</b> um corpo ideal que é indeformável independentemente das forças aplicadas nele. É claro que não há um corpo na realidade que atenda esta definição, pois até os materiais mais sólidos, como o aço, sofrem deformações, mesmo que microscópicas, em resposta às forças sobre eles aplicadas, entretanto, esse corpo ideal fornece uma boa aproximação para o estudo de vários corpos. 
@@ -194,6 +203,10 @@ também análoga à expressão ordinária para a movimentos translacionais.
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2e/Rolling_Racers_-_Moment_of_inertia.gif)
 
 <i>Nesta corrida, vence o corpo com menor momento de inércia. Animação sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Rolling_Racers_-_Moment_of_inertia.gif" target="_blank">Wikimedia Commons</a>.</i>
+
+# Exercícios 
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

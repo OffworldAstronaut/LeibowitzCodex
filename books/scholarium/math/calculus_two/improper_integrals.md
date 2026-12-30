@@ -1,5 +1,14 @@
 # Integrais Impróprias
 
+# Introdução 
+
+Este manuscrito encontra-se num estágio aproximadamente completo. Entretanto, ele está atualmente <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Limites no infinito;
+- Integração; 
+
 # Integrais impróprias
 
 Consideramos uma integral como <b>imprópria</b> quando a função integranda está definida num intervalo infinito ou quando o integrando possui alguma descontinuidade infinita. Estas integrais, portanto, não encaixam na definição usual como integrais de Riemann. 
@@ -162,6 +171,10 @@ $$
 </aside>
 
 Em integrais que sejam uma combinação dos tipos anteriores, basta decompô-las em somas de integrais mais simples e fazer os procedimentos já expostos anteriormente.
+
+# Exercícios
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências
 

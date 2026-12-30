@@ -1,5 +1,13 @@
 # Gravitação I
 
+# Introdução 
+
+Apesar de seu desenvolvimento, este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Leis de Newton;
+
 # Mecânica celeste na Antiguidade
 
 ## Esferas celestes, Platão e Aristóteles
@@ -358,6 +366,10 @@ Essas observações atestavam que, de fato, a força gravitacional atua em dist�
 Clique <a href="/books/scholarium/physics/physics_one/gravitation_two.html" target="_blank" target="_blank">aqui</a> para ir para o segundo volume.
 
 </aside>
+
+# Exercícios 
+
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências
 

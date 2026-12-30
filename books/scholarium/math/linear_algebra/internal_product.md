@@ -1,5 +1,13 @@
 # Produto Interno
 
+# Introdução 
+
+Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Produto escalar; 
+
 # Produto interno
 
 Durante o aprendizado de Geometria Analítica, em especial quando estudamos sobre o <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">plano e espaço</a>, trabalhamos constantemente com as noções de <b>produto escalar</b>, <b>norma</b> de um vetor e a noção de <b>distância</b> entre dois pontos. Daqui em diante, esses conceitos serão generalizados para espaços além do $\mathbb{R}^2$ e do $\mathbb{R}^3$ e das operações que estamos acostumados. 
@@ -437,6 +445,10 @@ $$
 $$
 
 com $\tilde{T} := U^*TU$. Em palavras, a representação de $T$ na "nova" base $\{U(v_j)\}$ é idêntica a representação de $U^*TU$ na base "antiga" $\{v_j\}$. Um caso particular desse resultado é quando $T$ é um operador autoadjunto (hermitiano) e o operador unitário é construido de modo que as colunas sejam os autovetores de $T$. Nesse caso, a matriz $\tilde{T}$ resultante terá os elementos da diagonal correspondendo aos autovalores de $T$, com o restante dos elementos sendo nulos, processo este que é conhecido como diagonalização unitária, como consequência do <a href="/books/scholarium/math/linear_algebra/eigenvalues.html" target="_blank">teorema espectral</a>.
+
+# Exercícios 
+
+<i>Os exercícios não foram selecionados ainda...</i>
 
 # Referências
 

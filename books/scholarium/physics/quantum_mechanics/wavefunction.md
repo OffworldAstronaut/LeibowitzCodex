@@ -1,5 +1,13 @@
 # A Função de Onda
 
+# Introdução
+
+Este manuscrito encontra-se <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Não foram identificados pré-requisitos para este manuscrito. 
+
 # A equação de Schrödinger
 
 Enquanto na física clássica podemos estudar o comportamento de um sistema ou, mais basicamente, de uma partícula por meio do <a href="/books/scholarium/physics/physics_one/newtons_laws.html" target="_blank">princípio fundamental da dinâmica</a> 
@@ -182,6 +190,10 @@ $$
 $$
 
 com $\sigma_x$ e $\sigma_y$ sendo os desvios padrão da posição e do momento, respectivamente. A este resultado damos o nome de <b>princípio da incerteza de Heisenberg</b>.
+
+# Exercícios
+
+<i>Não foram escolhidos exercícios ainda...</i>
 
 # Referências 
 

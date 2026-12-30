@@ -1,5 +1,14 @@
 # Trabalho e Energia
 
+# Introdução 
+
+Apesar deste documento estar consideravelmente desenvolvido, este está <b>em reforma</b>.
+
+# Pré-requisitos 
+
+- Leis de Newton; 
+- Momento linear; 
+
 # Definição
 
 O que é <b>trabalho</b>? Esta pergunta está intimamente ligada a conceitos como <b>energia</b>[^1] e <b>força</b>. De fato, sempre que nos referimos a um trabalho, consideramos ele como algo atrelado a uma força que o realiza (trabalho "de" uma força). 
@@ -190,6 +199,10 @@ Esse sistema é interessante por nos introduzir pela primeira vez ao chamado <b>
 <i>Gráfico retirado do livro OpenStax University Physics (CC-BY-NC-SA).</i>
 
 O poço de potencial mencionado é a concavidade do gráfico: um sistema massa-mola com uma energia potencial $E$ nunca irá poder ter uma oscilação maior do que $x_{\text{max}}$, com todas as posições possíveis estando sobre uma mesma parábola.[^2]
+
+# Exercícios
+ 
+<i>Não foram selecionados exercícios ainda...</i>
 
 # Referências 
 

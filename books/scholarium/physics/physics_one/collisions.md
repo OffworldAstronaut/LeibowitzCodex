@@ -1,5 +1,13 @@
 # Colisões
 
+# Introdução
+
+Este documento encontra-se em estado consideravelmente desenvolvido. Entretanto, encontra-se <b>em reforma</b>; 
+
+# Pré-requisitos
+
+- Momento linear; 
+
 # Conceitos básicos
 
 Definimos a <b>colisão</b> entre duas partículas como o processo de interação decorrente de uma ser lançada contra a outra. Durante esta interação, pode houver troca de energia e momento como consequência.
@@ -311,6 +319,10 @@ Uma conclusão semelhante ao fenômeno unidimensonal ocorre no caso particular d
 ![](https://upload.wikimedia.org/wikipedia/commons/7/74/Wpdms_physics_proton_proton_chain_1.svg)
 
 <i>A nucleossíntese pode ser enxergada sob o ponto de vista de uma colisão inelástica. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Wpdms_physics_proton_proton_chain_1.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+# Exercícios 
+
+<i>Os exercícios não foram adicionados ainda...</i>
 
 # Referências 
 

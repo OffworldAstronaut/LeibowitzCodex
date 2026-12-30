@@ -16,6 +16,12 @@ Diversos tipos de ondas existem, podendo elas ser mecânicas ou não. Como exemp
 
 Além disso, podemos classificá-las como longitudinais ou transversais. No primeiro caso, a perturbação é realizada na direção da propagação da onda. No segundo, a perturbação é realizada na direção ortogonal. Algumas ondas não são puramente longitudinais nem transversais, mas sim uma combinação dos dois tipos. Para estas, é necessário um tratamento matemático mais rebuscado que não será feito aqui.
 
+Apesar de seu elevado nível de desenvolvimento, este manuscrito encontra-se <b>em reforma</b>. 
+
+# Pré-requisitos 
+
+- Não foram observados pré-requisitos para este manuscrito. 
+
 # Ondas unidimensionais
 
 <div class="wiki-thumb">
@@ -772,6 +778,10 @@ com $nu_n$ sendo a frequência do modo $n$ e
 $$
 B_n = b_n \sin{\left(\dfrac{n\pi}{l}x_0\right)}
 $$
+
+# Exercícios 
+
+<i>Não foram delimitados exercícios ainda...</i>
 
 # Referências 
 
