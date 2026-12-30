@@ -95,7 +95,7 @@ header {
     box-shadow: none;
 
     text-align: center;
-    font-size: 2em;
+    font-size: 1em;
     font-weight: bold;
 
     padding: 16px 0 20px;
@@ -662,7 +662,6 @@ a {
 }
 
 body.dark .toc {
-    background-color: var(--bg);
     border-color: var(--border);
 }
 
