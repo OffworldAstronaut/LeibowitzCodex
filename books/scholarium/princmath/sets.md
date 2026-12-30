@@ -6,6 +6,12 @@ A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio 
 
 É claro que, embora exista uma chamada <b>teoria dos conjuntos</b>, não iremos tratar dela aqui de maneira axiomática, preferindo uma abordagem mais intuitiva.
 
+# Pré-requisitos
+
+- Não há pré-requisito associado a este manuscrito.
+
+# Noções fundamentais 
+
 Podemos introduzir a noção de conjunto como uma coleção de objetos matemáticos.
 
 <aside class="definition" data-title="Pertencimento">
@@ -45,7 +51,45 @@ $$
 \end{align*}
 $$
 
-# Inclusão
+## Igualdade
+
+Por fim, é interessante discorrer um pouco sobre a noção de igualdade. Sabemos que a igualdade exprime a identidade entre objetos matemáticos. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ designam o mesmo objeto.
+
+Embora possa parecer pedantismo, tal esclarecimento é importante por questões de clareza de raciocínio. Por exemplo, dois ângulos considerados como objetos geométricos distintos podem ser <b>congruentes</b> por possuírem a mesma medida, sem que sejam o mesmo objeto. Nesse caso, são iguais as suas medidas.
+
+<aside class="proposition" data-title="Propriedades da igualdade">
+
+Dados objetos matemáticos $a$, $b$ e $c$, a igualdade possui as seguintes propriedades:
+
+1. <b>Reflexividade:</b> $a = a$.
+2. <b>Simetria:</b> $a = b \implies b = a$.
+3. <b>Transitividade:</b> $(a = b \land b = c) \implies a = c$.
+
+</aside>
+
+A transitividade pode ser reconhecida em uma das noções comuns da geometria apresentadas por Euclides em seu famoso livro <i>Os Elementos</i>, escrito há mais de 2.000 anos.
+
+No caso particular dos conjuntos, a igualdade pode ser caracterizada por seus elementos.
+
+<aside class="remark" data-title="Igualdade entre conjuntos">
+
+Dois conjuntos são iguais se, e somente se, possuem exatamente os mesmos elementos, isto é,
+
+$$
+A = B \iff \forall x\,(x \in A \iff x \in B).
+$$
+
+Esse princípio é conhecido, na teoria axiomática dos conjuntos, como <b>axioma da extensão</b>.
+
+Em termos da relação de inclusão, podemos expressá-lo por
+
+$$
+A = B \iff (A \subset B \land B \subset A).
+$$
+
+</aside>
+
+# Inclusão: relacionando conjuntos
 
 Assim como podemos relacionar números ou outros objetos com conjuntos por uma relação de <b>pertencimento</b>, podemos relacionar conjuntos com outros conjuntos por uma relação de <b>inclusão</b>.
 
@@ -107,7 +151,9 @@ Dizemos que um conjunto $A$ é um <b>subconjunto próprio</b> de um conjunto $B$
 
 Em particular, o conjunto vazio é um subconjunto próprio de todo conjunto não vazio.
 
-# Complementares
+# Operações entre conjuntos 
+
+## Complementares
 
 Para começarmos a falar de complementares, temos que primeiro introduzir a noção de conjunto universo.
 
@@ -156,7 +202,7 @@ Relativamente ao universo $U$, temos que $U^C = \emptyset$ e $\emptyset^C = U$.
 
 </aside>
 
-# Reunião e intersecção
+## Reunião e intersecção
 
 <aside class="definition" data-title="Reunião e intersecção">
 
@@ -190,6 +236,8 @@ P \cap Q &= \{2\}.
 $$
 
 </aside>
+
+# Álgebra dos conjuntos
 
 Discorrendo um pouco sobre as propriedades das operações de união e intersecção, podemos ver que elas são comutativas e também associativas.
 
@@ -298,44 +346,15 @@ Como essas equivalências valem para todo elemento de $U$, seguem as duas iguald
 
 </aside>
 
-# Igualdade
+# Exercícios 
 
-Por fim, é interessante discorrer um pouco sobre a noção de igualdade. Sabemos que a igualdade exprime a identidade entre objetos matemáticos. Logo, quando escrevemos algo do tipo $a = b$, estamos indicando que $a$ e $b$ designam o mesmo objeto.
+<i>Os exercícios ainda não foram selecionados...</i>
 
-Embora possa parecer pedantismo, tal esclarecimento é importante por questões de clareza de raciocínio. Por exemplo, dois ângulos considerados como objetos geométricos distintos podem ser <b>congruentes</b> por possuírem a mesma medida, sem que sejam o mesmo objeto. Nesse caso, são iguais as suas medidas.
-
-<aside class="proposition" data-title="Propriedades da igualdade">
-
-Dados objetos matemáticos $a$, $b$ e $c$, a igualdade possui as seguintes propriedades:
-
-1. <b>Reflexividade:</b> $a = a$.
-2. <b>Simetria:</b> $a = b \implies b = a$.
-3. <b>Transitividade:</b> $(a = b \land b = c) \implies a = c$.
-
-</aside>
-
-A transitividade pode ser reconhecida em uma das noções comuns da geometria apresentadas por Euclides em seu famoso livro <i>Os Elementos</i>, escrito há mais de 2.000 anos.
-
-No caso particular dos conjuntos, a igualdade pode ser caracterizada por seus elementos.
-
-<aside class="remark" data-title="Igualdade entre conjuntos">
-
-Dois conjuntos são iguais se, e somente se, possuem exatamente os mesmos elementos, isto é,
-
-$$
-A = B \iff \forall x\,(x \in A \iff x \in B).
-$$
-
-Esse princípio é conhecido, na teoria axiomática dos conjuntos, como <b>axioma da extensão</b>.
-
-Em termos da relação de inclusão, podemos expressá-lo por
-
-$$
-A = B \iff (A \subset B \land B \subset A).
-$$
-
-</aside>
+<!--TODO: ADICIONAR EXERCÍCIOS-->
 
 # Referências
 
 1. LIMA, Elon Lages et al. A Matemática do Ensino Médio. 11. ed. Rio de Janeiro: SBM, 2016. v. 1. (Coleção Professor de Matemática; 13). ISBN 978-85-8337-090-1.
+
+<!--MARGINALIA / NOTAS DE RODAPÉ -->
+
