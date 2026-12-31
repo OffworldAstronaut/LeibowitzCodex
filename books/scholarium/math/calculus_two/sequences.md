@@ -15,7 +15,7 @@ Uma <b>sequência</b> (também chamada <b>sucessão</b>) é uma função $f: D_f
 Daqui em diante, iremos considerar sequências cujo domínio é da forma 
 
 $$
-D_f = \{n \in \mathbb{R} | n \ge q\}
+D_f = \{n \in \mathbb{N} | n \ge q\}
 $$
 
 com $q$ natural fixo. 
@@ -40,7 +40,7 @@ $$
 
     \lim_{n \to \infty} a_n &= \infty \iff \forall \varepsilon \gt 0, \exists n_0 \in \mathbb{N} \, | n \gt n_0 \implies a_n \gt \varepsilon \\ 
 
-    \lim_{n \to \infty} a_n &= -\infty \iff \forall \varepsilon, \exists n_0 \in \mathbb{N} \, | n \gt n_0 \implies a_n \lt -\varepsilon
+    \lim_{n \to \infty} a_n &= -\infty \iff \forall \varepsilon\gt 0, \exists n_0 \in \mathbb{N} \, | n \gt n_0 \implies a_n \lt -\varepsilon
 \end{align*}
 $$
 
@@ -85,7 +85,7 @@ Um resultado notável é a validade do teorema do confronto para sequências.
 
 <aside class="theorem" data-title="Teorema do confronto para sequências">
 
-Dado um natural $n_1$ tal que $\forall n \ge n_1, a_n \le b_n \le c_n$ e um $\alpha \in \mathbb{R}$, 
+Dado um natural $n_1$ tal que $\forall n \ge n_1, a_n \le b_n \le c_n$ e um $L \in \mathbb{R}$, 
 
 $$
 \lim_{n \to \infty} a_n = L = \lim_{n \to \infty} c_n \implies \lim_{n \to \infty} b_n = L
@@ -123,7 +123,7 @@ $$
 s_n = \sum_{k = 0}^n t^k
 $$
 
-com $t \in [0, 1]$, temos que $s_n = \dfrac{1 - t^{n+1}}{1 - t}$. 
+com $t \in [0, 1)$, temos que $s_n = \dfrac{1 - t^{n+1}}{1 - t}$. 
 
 </aside>
 
@@ -155,7 +155,7 @@ Perceba que $s_n$ é precisamente a soma dos termos da progressão geométrica $
 
 <aside class="theorem">
 
-Dada uma sequência de termo geral $t^k, t \in [0, 1]$, é válido que 
+Dada uma sequência de termo geral $t^k, t \in [0, 1)$, é válido que 
 
 $$
 \lim_{n \to \infty}\sum_{k=1}^n t^k = \dfrac{t}{1-t}
@@ -177,7 +177,7 @@ $$
 \sum_{k=1}^n t^k = t\left(\dfrac{1-t^n}{1-t}\right)
 $$
 
-Além disso, como $t \in [0,1]$, $\lim_{n \to \infty}t^n = 0$. 
+Além disso, como $t \in [0,1)$, $\lim_{n \to \infty}t^n = 0$. 
 
 Segue que: 
 
@@ -206,7 +206,7 @@ Logo, $\lim_{n \to \infty} \dfrac{a_1 + \dots + a_n}{n} = a$.
 Precisamos mostrar que $\forall \varepsilon \gt 0, \exists n_0 \in \mathbb{N}$ tal que 
 
 $$
-n \gt n_0 \implies \left|\dfrac{a_1 + \dots + a_n}{n}\right| \lt \varepsilon 
+n \gt n_0 \implies \left|\dfrac{a_1 + \dots + a_n}{n}-a\right| \lt \varepsilon 
 $$
 
 Por hipótese, sabemos que $\lim_{n \to \infty} a_n = a$. Segue que $\forall \varepsilon \gt 0, \exists p \in \mathbb{N}$ tal que 
