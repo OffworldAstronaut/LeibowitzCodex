@@ -1,0 +1,252 @@
+/* SEÇÃO 1 - TEMAS, BODY E VARIÁVEIS GERAIS */
+
+/*NOTA: Pseudoclasse 'root' seleciona o elemento pai de mais alto nível. 
+Definição do esquema de cores do modo claro e do modo escuro.*/
+:root {
+    color-scheme: light dark;
+
+    --bg:                   light-dark(#f5f0e8, #0c0c0c); /*cor do fundo translúcido*/
+    --surface:              light-dark(#ede7d9, #1a1919); /*cor do fundo dos elementos*/
+    --surface-hover:        light-dark(#e0d8c8, #2a2828); /* // quando o cursor passar*/
+    --text:                 light-dark(#1c1812, #faf9f6); /*cor do texto*/
+    --text-muted:           light-dark(rgba(28,24,18,0.75), rgba(250,249,246,0.85)); /**/
+    --link:                 light-dark(#7a4f1e, wheat); /*cor dos links*/
+    --border:               light-dark(rgba(28,24,18,0.15), rgba(250,249,246,0.15));
+    --selection-hl:         light-dark(#7a4f1e53, rgba(245, 222, 179, 0.292)); /*cor do destaque de seleção de texto*/
+}
+
+body {
+    font-family: "Inter", sans-serif; /*fonte padrão grotesk*/
+    margin: 0px; /*remove completamente a margem do body*/
+    color: var(--text); /*configura a cor do texto*/
+    background-color: var(--bg); /*configura a cor do fundo ("máscara" sobre as imagens)*/
+}
+
+/*pseudoelementos para a criação de duas camadas no body*/
+body::before,
+body::after {
+    content: ""; /*sem utilidade - existe apenas por necessidade*/
+    position: fixed; /*fixa as camadas para que estas não sejam deslocadas com o scroll*/
+    inset: 0; /*as camadas ocupam toda a tela*/
+    background-repeat: no-repeat; /*não induz a repetição de imagens no fundo*/
+    background-position: center; /*centraliza o fundo*/
+    background-size: cover; /*a imagem cobre toda a tela sem sofrer distorção*/
+    pointer-events: none; /*o cursor é indiferente às camadas (para não interferir com os elementos da página)*/
+    z-index: 0; /*estes pseudoelementos - e portanto, o fundo - estará antes de todos os outros*/
+    transition: opacity 0.4s ease; /*permite a transição suave e uniforme entre as camadas*/
+}
+
+/*configuração da camada 1 ('before')*/
+
+/*modo claro: a escola de atenas é perfeitamente visível*/
+body::before {
+    background-image: url('/background_images/The_School_of_Athens_by_Raffaello_Sanzio_da_Urbino_in_Vatican.jpg');
+    opacity: 0.20;
+}
+
+/*modo escuro: ela desaparece*/
+body.dark::before {
+    opacity: 0;
+}
+
+/*configuração da camada 2 ('after')*/
+
+/*modo claro: os monges não são visíveis*/
+body::after {
+    background-image: url('/background_images/Refectory_in_a_Greek_Monastery_\(Mount_Athos\).png');
+    opacity: 0;
+}
+
+/*modo escuro: os monges são levemente visíveis*/
+body.dark::after {
+    opacity: 0.15;
+}
+
+/* SEÇÃO 2 - ELEMENTOS ESPECÍFICOS */
+
+/*contêiner principal*/
+.main {
+    max-width: min(800px, 92vw); /* responsividade da largura */
+    margin: clamp(32px, 10vh, 96px) auto; /* responsividade da margem */
+    z-index: 1; /* posicionamento dos elementos acima do fundo */
+    opacity: 0.9; /* elementos levemente transparentes */
+}
+
+/*cabeçalho*/
+header {
+    text-align: center;
+    display: flex; 
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--surface);
+    padding: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25), 
+              inset 0 0 10px rgba(61, 43, 31, 0.1);
+}
+
+.header-text { 
+    margin: auto;
+}
+
+.header-icon { 
+    margin: auto;
+}
+
+.header-emblem {
+  width: clamp(80px, 12vw, 135px);
+  height: auto;
+  flex-shrink: 0;
+  filter: sepia(0.4) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+}
+
+.dark-mode .header-emblem {
+  filter: sepia(0.45) brightness(0.88) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+}
+
+/*título da página*/
+h1 {
+    font-family: "Libertinus Math", "Georgia", sans-serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0;
+}
+
+#tagline {
+    font-family: "Libertinus Math", "Georgia", sans-serif;
+    font-size: larger;
+    color: var(--text-muted);
+    opacity: var(--text-muted);
+    margin-top: 10px;
+}
+
+/*botões*/
+
+.main_buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+button {
+  font: inherit;
+  font-size: .78em;
+  margin-top: 10px;
+  padding: 7px 12px;
+  background-color: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25), 
+              inset 0 0 10px rgba(61, 43, 31, 0.1);
+}
+
+button:hover { background: var(--surface-hover); }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--border); outline-offset: 4px;
+}
+
+/*links*/
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+/*estilo do footer*/
+footer {
+    text-align: center;
+    margin-top: clamp(48px, 12vh, 120px);
+    padding: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25), 
+              inset 0 0 10px rgba(61, 43, 31, 0.1);
+    background-color: var(--surface);
+}
+
+/* SEÇÃO 3 - CONFIGURAÇÕES DO CURSOR */
+
+html,
+body {
+    cursor: url('/cursors/featherpenpointer.cur'), auto;
+}
+
+a,
+button,
+[role="button"],
+input[type="submit"],
+input[type="button"] {
+    cursor: url('/cursors/featherpenlinkselect.cur'), pointer;
+}
+
+
+input,
+textarea,
+[contenteditable="true"] {
+    cursor: url('/cursors/featherpentextselect.cur'), text;
+}
+
+::selection { 
+    background: var(--selection-hl)
+}
+
+.annales {
+    margin-top: 32px;
+}
+
+.annales-year {
+    margin-bottom: 48px;
+}
+
+.annales-year-title {
+    font-family: "Libertinus Math", "Georgia", serif;
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-weight: normal;
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.annales-entry {
+    padding: 12px 0;
+}
+
+.annales-entry + .annales-entry {
+    border-top: 1px solid var(--border);
+}
+
+.annales-date {
+    font-family: "Libertinus Math", "Georgia", serif;
+    font-size: clamp(1rem, 1.8vw, 1.3rem);
+    margin: 0;
+}
+
+.annales-feast {
+    font-size: 0.85rem;
+    font-style: italic;
+    opacity: 0.8;
+    margin: 4px 0 20px;
+}
+
+.annales-entry p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.annales-entry figure {
+    margin: 24px auto;
+}
+
+.annales-entry img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.annales-entry figcaption {
+    font-size: 0.8rem;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+    opacity: 0.8;
+}

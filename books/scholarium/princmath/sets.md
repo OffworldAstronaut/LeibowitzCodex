@@ -2,11 +2,9 @@
 
 # Introdução
 
-A utilidade de estudarmos com mais cuidado os conjuntos durante o Ensino Médio (e após ele) reside em sua importância fundamental na escrita da Matemática como a conhecemos. De fato, a linguagem dos conjuntos permeia a Matemática moderna.
+A linguagem de conjuntos, juntamente com a formalização simbólica da lógica clássica e entre outras contribuições, teve um impacto imensurável na maneira de <i>fazer matemática</i>. Com efeito, é impensável qualquer estudo ou desenvolvimento matemático na atualidade que não esteja relacionado direta ou indiretamente com esses objetos. 
 
-É claro que, embora exista uma chamada <b>teoria dos conjuntos</b>, não iremos tratar dela aqui de maneira axiomática, preferindo uma abordagem mais intuitiva.
-
-Este manuscrito está atualmente <b>em reforma</b>, embora possua uma quantidade básica de informação sobre o tópico.
+Este documento se propõe a transmitir a vós, leitor, um conhecimento básico e necesssário sobre este tema. Convém ressaltar que não iremos nos aprofundar na teoria de conjuntos propriamente dita por questões de simplicidade.
 
 # Pré-requisitos
 

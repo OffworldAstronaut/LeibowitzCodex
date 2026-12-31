@@ -1,20 +1,22 @@
-# A Reta 
+# A Reta
 
 # Introdução 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se também <b>em reforma</b>. 
+Ao analisar a geometria plana, vemos que, após o ponto, a reta é a construção geométrica mais simples existente. Neste documento, iremos nos concentrar na análise de uma única reta, relacionando-a com diersos conjuntos numéricos. Nesta prática encontra-se o germe da geometria analítica — da qual este documento é o primeiro volume: a integração dos objetos mais fundamentais de toda matemática (cf. <a href="/books/scholarium/princmath/natural_numbers.html" target="_blank">Números naturais</a>).
 
 # Pré-requisitos 
 
-- Não foram identificados pré-requisitos para este manuscrito. 
+- <a href="/books/scholarium/princmath/natural_numbers.html" target="_blank">Números Naturais</a>;
 
-# Os números racionais
+# Números racionais
 
-Dentre os possíveis números, podemos definir os números naturais $\mathbb{N} = \{1, 2, 3, ...\}$, os inteiros $\mathbb{Z} = \{..., -3, -2, -1, 0, 1, 2, 3, ... \}$ e, a partir destes, os <b>números racionais</b>.
+Dentre todos os números existentes, em nosso contexto alguns conjuntos nos interessam de forma particular. São eles os números naturais $\mathbb{N} = \{1, 2, 3, ...\}$, os inteiros $\mathbb{Z} = \{..., -3, -2, -1, 0, 1, 2, 3, ... \}$ e, a partir destes, os <b>números racionais</b>.
 
 <aside class="definition" data-title="Números racionais">
 
-São membros do conjunto dos números racionais — denotado por $\mathbb{Q}$ — todos aqueles que podem ser escritos por meio de uma razão $\dfrac{p}{q}$, com $p$ e $q$ sendo números inteiros e, especialmente, $q \neq 0$. É possível denotar o conjunto dos números racionais da seguinte maneira: 
+São membros do conjunto dos números racionais — denotado por $\mathbb{Q}$ — todos aqueles que podem ser escritos por meio de uma razão $\dfrac{p}{q}$, com $p$ e $q$ sendo números inteiros e, especialmente, $q \neq 0$.
+
+É possível denotar o conjunto dos números racionais da seguinte maneira: 
 
 $$ 
 \mathbb{Q} = \{x: x = \dfrac{p}{q}, p, q \in \mathbb{Z} \text{ e } q \neq 0\}
@@ -24,35 +26,39 @@ $$
 
 # Números irracionais
 
-São membros do conjunto dos números irracionais, denotado pelo símbolo $\mathbb{I}$, todos aqueles que não podem ser representados por uma razão entre dois números inteiros, conforme a definição de $\mathbb{Q}$. Entretanto, estes também podem ser representados na reta real por construções geométricas, por exemplo. 
+São membros do conjunto dos números irracionais, denotado pelo símbolo $\mathbb{I}$, todos aqueles que não podem ser representados por uma razão entre dois números inteiros, conforme a definição de $\mathbb{Q}$. Entretanto, estes podem ser representados na reta real por construções geométricas, por exemplo. 
 
-Entre os números irracionais, a raiz quadrada de dois merece especial destaque pela sua simplicidade de construção e a prova de sua irracionalidade, que se originou na Grécia Antiga com o pensador pitagórico Hípaso, que foi afogado por seus pares após infringir a crença da seita que todo o Universo baseava-se em números racionais. 
+Entre os números irracionais, $\sqrt{2}$ merece especial destaque pela sua simplicidade de construção e a prova de sua irracionalidade, que se originou na Grécia Antiga com o pensador pitagórico Hípaso de Metaponto, que foi afogado por seus pares após infringir a crença da seita que todo o Universo baseava-se em números racionais. 
+
+Abaixo, conduzimos a prova de Hípaso (cf. previamente reproduzida em <a href="/books/hortus/logic.html" target="_blank">Fundamentos de Lógica</a>).
 
 <aside class="proposition" data-title="Irracionalidade da raiz de dois">
 
-O número $\sqrt{2}$ é irracional.
+A raiz quadrada de dois é irracional.
 
 </aside>
 
 <aside class="proof">
 
-Suponha que a raiz quadrada de dois seja racional, isto é, que esta pode ser representada por
+Suponha que a raiz quadrada de dois é racional. Sendo isto verdade, é válido que existem $p,q \in \mathbb{Z}$ (com $q \neq 0$) tais que 
 
 $$
 \sqrt{2} = \dfrac{p}{q}
 $$
 
-com $p$ e $q$ primos entre si. 
+é uma fração irredutível. Pela álgebra, obtemos a relação 
 
-Esta igualdade implica que $\dfrac{p^2}{q^2}=2 \Rightarrow 2q^2 = p^2$. Como $p^2$ é par, $p$ também é par. Escrevendo $p = 2k$, com $k \in \mathbb{Z}$: 
-
-$$ 
-(2k)^2 = 2q^2 \Rightarrow q^2 = 2k^2
+$$
+\begin{align}
+    2q^2 = p^2
+\end{align}
 $$
 
-Pelo mesmo argumento, concluímos que $q$ também é par. Ora, a partir de uma suposição que assumimos como verdadeira, chegamos numa contradição em nossas próprias suposições — a raiz quadrada de dois ser racional implica simultaneamente em números que são e não são primos entre si. Dessa forma, nossa suposição não pode ser verdade, mostrando que a raiz quadrada de dois é na verdade irracional. 
+que indica que o número $p^2$ é par. Pelo lema de Euclides, temos que $p$ é par. Como $p$ é par, este pode ser escrito como $p = 2k$ e, consequentemente, $p^2 = 4k^2$. Pela relação $(3)$, temos que $2q^2 = 4k^2$ ou $q^2 = 2k^2$ com $k \in \mathbb{Z}$. Pelo lema de Euclides, $q$ também deve ser par. Ora, isto contradiz nossa hipótese inicial que $p/q$ é uma fração irredutível. Portanto, a raiz de dois é irracional. 
 
 </aside>
+
+Algumas propriedades intuitivas desses conjuntos podem ser rigorosamente demonstradas de acordo com princípios mais fundamentais, como desigualdades.
 
 <aside class="proposition" data-title="Infinidade de números racionais e irracionais">
 
@@ -74,27 +80,37 @@ Portanto, o número irracional $(n+1)s$ está entre $a$ e $b$. Fazendo-se $(n+1)
 
 </aside>
 
-<aside class="proposition" data-title="Existência de números racionais e irracionais em qualquer intervalo arbitrário">
+<aside class="proposition" data-title="Existência de números racionais e irracionais arbitrariamente próximos">
 
-Dado um número real $b$, existem próximos dele, arbitrariamente, números racionais e irracionais. 
+Dado um número real $b$, existem números racionais e irracionais arbitrariamente próximos de $b$. 
 
 </aside>
 
 <aside class="proof">
 
-Escolhemos $a \lt b$ com $a$ tão próximo de $b$ quanto desejarmos. Pela proposição 1, concluímos que entre $a$ e $b$ existem infinitos números racionais e irracionais. Estes números estão mais próximos de $b$ que o próprio $a$, portanto, arbitrariamente próximos de $b$. 
+Escolhemos $a \lt b$ com $a$ tão próximo de $b$ quanto desejarmos. Pela proposição anterior, concluímos que entre $a$ e $b$ existem infinitos números racionais e irracionais. Estes números estão mais próximos de $b$ que o próprio $a$, portanto, arbitrariamente próximos de $b$. 
 
 </aside>
 
-# Os números reais 
+# Números reais 
 
-Os números reais, representados pelo símbolo de seu conjunto $(\mathbb{R})$, e seus subconjuntos, os dos números racionais (e naturais, e inteiros, ...) e irracionais podem ser representados por pontos numa reta. Nesta reta, o ponto de origem $(\text{O})$, cuja posição é escolhida arbitrariamente, é geralmente associado ao número zero.
+Os <b>números reais</b> — representados pelo símbolo $\mathbb{R}$ — podem ser representados como pontos numa reta. Nesta reta, seu ponto de origem $\text{O}$ é associado ao número zero. Uma consequência direta é que, se os números reais podem ser representados, seus subconjuntos (naturais, racionais, irracionais, ...) também podem.
 
-Na reta real, dizemos que um número $a$ é menor que $b$ se este está à esquerda de $b$. Para indicar isto, utilizamos a notação $a < b$. Para indicar que $b$ é menor que $a$, escrevemos $b < a$. Similarmente, podemos escrever $a > b$ ou $b > a$. Se um número for maior (ou menor) ou o próprio número comparado, podemos escrever $a \ge b$ ou $a \le b$. 
+Nesta reta, chamada <b>reta real</b>, se um número $a$ é menor que um número $b$, este está à esquerda de $b$. Denotamos esta relação por $a \lt b$. Caso o contrário seja verdade, escrevemos $b \lt a$. Além disso, é equivalente escrever $a \gt b$ ou $b \gt a$, com a abertura do símbolo voltada para o número maior. Caso a igualdade também seja uma opção, podemos escrever $a \ge b$ ou $a \le b$.
 
-Ainda há duas afirmações sustentadas por algumas proposições: entre dois números reais existem infinitos racionais e irracionais; há um número racional arbitrariamente próximo de um irracional. 
+Ainda é correto afirmar as proposições abaixo:
 
-Os números reais ainda possuem duas propriedades muito importantes em sua análise, a <b>propriedade dos intervalos encaixantes</b> e a <b>propriedade de Arquimedes</b>.
+<aside class="proposition">
+
+Entre dois números reais existem infinitos racionais e irracionais.
+
+</aside>
+
+<aside class="proposition">
+
+Há um número racional arbitrariamente próximo de um irracional. 
+
+</aside>
 
 <aside class="theorem" data-title="Propriedade dos intervalos encaixantes">
 

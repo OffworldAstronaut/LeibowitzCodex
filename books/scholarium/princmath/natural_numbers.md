@@ -2,35 +2,19 @@
 
 # Introdução
 
-A história dos números se confunde com a história da própria Matemática. Estes objetos são um dos dois conceitos mais fundamentais desde sistema de pensamento. O outro é o espaço e suas figuras geométricas nele contidas. 
+A história dos números se confunde com a história da própria Matemática. A razão disto, é claro, é que estes objetos são um dos conceitos mais fundamentais deste sistema de pensamento, juntamente com o espaço e suas figuras geométricas nele contidas. Há milhares de anos, no começo da civilização, o Homem sentiu a necessidade de contar. Sentindo a necessidade de contar, precisou abstrair em seu raciocínio um sistema que tornasse isso possível. 
 
-Da necessidade do homem primitivo de <b>contar</b> surgiram os chamados números <b>naturais</b>. Vale notar que isso foi algo de muita demora em razão de seu nível de abstração. 
-
-Hoje, na idade contemporânea, podemos descrever esse conjunto de números naturais da forma precisa que a matemática exige por meio dos <b>axiomas de Peano</b>. Estes axiomas foram formalizados pelo italiano Giuseppe Peano no início do século XX. 
-
-Antes de continuar essa discussão, pode ser interessantes nos entreter numa pequena digressão sobre os conceitos de <b>definição</b>, <b>axioma</b>, <b>teorema</b>, <b>lema</b> e <b>corolário</b>
-
-Na linguagem matemática, uma <b>definição</b> é uma sentença breve e não-ambígua (e não-circular) que designa um objeto ou uma propriedade. O conceito de definição é muito explorado pelo matemático e filósofo Blaise Pascal em seu <i>Do Espírito Geométrico</i>.
-
-Assim, em amteática, toda definição é apoiada por outras definições iterativamente até retornarem às proporsições consideradas fundamentais, básicas, auto-explicativas, que não dependem de justificativas anteriores. Essas definições primitivas são chamadas <b>axiomas</b>.
-
-Dessa forma, este método de organização matemática é chamado <b>método axiomático</b>, sendo palco de uma profunda discussão filosófica no interior da matemática, cujos lados são representados por David Hilbert e Kurt Gödel. 
-
-Ambos geniais matemáticos, Kurt e David possuíam visões diametralmente opostas sobre o método axiomático: Hilbert aspirava que, um dia, toda a matemática seria apoiada sobre um conjunto bem determinado de axiomas. Kurt Gödel, no começo do século XX, mostrou que isto era impossível pelo seu famoso Teorema da Incompleteza — para representar a matemática seria necessário um número infinito de axiomas.
-
-Na lógica matemática, as proposições a serem provadas são denominadas <b>teoremas</b> e suas consequências imediatas <b>colorários</b>. Além disso, teoremas menores, auxiliares na demonstração de um teorema mais complexo, são chamados <b>lemas</b>. 
-
-O método axiomático nos motiva a retornar para nosso ponto de partida. A matemática é uma linguagem criada com o objetivo de possibilitar a interpretação e análise precisa do mundo, nos fornecendo modelos para estudá-lo. No nível educacional e de homem leigo, entretanto, ela é um excelente "par de halteres" para o desenvolvimento do raciocínio lógico. 
-
-Finalizando nossa pequena distração, vamos retornar aos números naturais.
+Surgiram os <b>números naturais</b>, embora sua formalização só viesse a ser realizada muito tempo depois, no começo do século XX, por um italiano chamado Giuseppe Peano.
 
 # Pré-requisitos 
 
-- Não há pré-requisitos para este manuscrito. 
+- <a href="/books/scholarium/princmath/sets.html">Conjuntos</a>;
 
 # O conjunto dos naturais
 
-Peano, no início do século XX, formalizou o conjunto dos números naturais ($\mathbb{N}$). Este conjunto possui algumas propriedades que o definem, com essas propriedados sendo os <b>axiomas de Peano</b>. 
+A crescente formalização da matemática nos séculos XIX e XX motivou a busca por uma definição precisa dos números naturais. Giuseppe Peano (1858 — 1932), matemático e linguista italiano natural de Spinetta, cidade do Reino da Sardenha (hoje Cuneo, província de Piemonte), publicou em 1889 axiomas para os números naturais — hoje representados pelo símbolo $\mathbb{N}$.
+
+Estes axiomas ficaram conhecidos como os <b>axiomas de Peano</b>. São eles:
 
 <aside class="axiom" data-title="Primeiro axioma de Peano">
 
@@ -56,7 +40,7 @@ Seja $X$ um conjunto de números naturais. Se $1 \in X$ e se, além disso, o suc
 
 </aside>
 
-Todas as demais propriedades dos números naturais podem ser demonstrados como consequência desses axiomas. Além disso, o <b>sistema de numeração decimal</b> permite a representação de todos os números naturais por meio de símbolos, os chamados <b>algarismos</b>. No Ocidente, é universal a utilização da iteração moderna dos algarismos indo-arábicos.
+Todas as demais propriedades dos números naturais podem ser demonstrados como consequência desses axiomas. Além disso, o <b>sistema de numeração decimal</b> permite a representação de todos os números naturais por meio de símbolos, os chamados <b>algarismos</b>. No Ocidente, é universal a utilização da versão contemporânea dos algarismos indo-arábicos.
 
 <aside class="remark" data-title="Zero é um número natural?">
 
@@ -66,7 +50,7 @@ Ainda é um motivo de discussão se o número zero é um número natural. Divers
 
 # O axioma da indução
 
-O quarto axioma de Peano é conhecido por "axioma da indução". Essa denominação possui fundamentação no fato de que este axioma é base para um método de demonstração muito conhecido, as <b>demonstrações por indução</b>, alternativamente chamadas de <b>demonstrações por recorrência</b>. 
+O quarto axioma de Peano é conhecido pela denominação <i>axioma da indução</i>. Essa denominação possui fundamentação no fato de que este axioma é base para um método de demonstração muito conhecido, as <b>demonstrações por indução</b>, alternativamente chamadas de <b>demonstrações por recorrência</b>. 
 
 Para demonstrações, esse axioma é geralmente enunciado em termos de propriedades, da seguinte forma: 
 
@@ -153,6 +137,18 @@ Todo subconjunto não vazio $X \subset \mathbb{N}$ possui um menor elemento.
 </aside>
 
 É interessante mencionar que a importância desta quarta propriedade reside na possibilidade de prova de algumas relações de maneira muito mais concisa e rápida em relação ao método de indução. 
+
+# Apêndice: Método axiomático
+
+O <b>método axiomático</b> é um método de organização do raciocínio matemático em uso desde pelo menos Euclides e sua obra <i>Os Elementos</i>. Este método está apoiado em construções lógicas como <b>definições</b>, <b>axiomas</b>, <b>teoremas</b>, <b>lemas</b> e <b>corolários</b>. 
+
+As <b>definições</b> são sentenças breves, não-ambíguas e não circulares que designam objetos ou propriedades. Também conhecidas por <i>definições de nome</i>, são um tópico importante no tratado <a href="/books/reliquiae/geometric_spirit_pascal.html" target="_blank"><i>Do Espírito Geométrico</i></a> de Blaise Pascal (1623 — 1662). 
+
+De fato, toda definição e'consequência lógica de definições anteriores exceto as mais básicas possíveis, denominadas <b>axiomas</b>. Os axiomas são tão fundamentais e autoevidentes que desprezam qualquer justificativa para sua validade. 
+
+Proposições — isto é, sentenças declarativas passíveis de receber um valor verdade (cf. <a href="/books/hortus/logic.html" target="_blank">Princípios de Lógica</a>) — a serem provadas são chamadas <b>teoremas</b>. Teoremas menores, auxiliares para um resultado maior, são chamados <b>lemas</b>. Consequências imediatas dos teoremas são chamadas <b>corolários</b>. 
+
+O método axiomático foi palco de uma profunda discussão filosófica no interior da matemática do século XX. Matemáticos como David Hilbert (1862 — 1943) sonhavam com um futuro que fosse possível apoiar toda a matemática num conjunto bem determinado de axiomas. Esta esperança foi estilhaçada por resultados como o de Kurt Gödel (1906 — 1978). Gödel, por meio de seu teorema da incompleteza, demonstrou que, para apoiar todos os resultados da matemática como o desejado por Hilbert e os formalistas, seria necessário um conjunto infinito de axiomas para manter a consistência lógica da matemática.
 
 # Exercícios
 

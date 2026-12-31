@@ -2,20 +2,27 @@
 
 # Introdução 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este também encontra-se em <b>reforma</b>. 
+A geometria euclidiana, nomeada em homenagem ao matemático grego Euclides, estudas as figuras e construções geométricas num plano ou num espaço composto por planos perpendiculares entre si. Esta organização espacial produz as conhecidas medidas de comprimento, largura e altura que utilizamos no quotidiano. 
+
+Se no documento anterior vimos a gênese da disciplina através da reta real, o presente manuscrito irá apresentar ao leitor os fundamentos da geometria euclidiana com o acrescimo da integração com a álgebra. Iremos exercer uma abordagem simultânea, iniciando cada seção com uma discussão no contexto do plano e generalizando em seguida para o espaço. 
 
 # Pré-requisitos 
 
-- Noções básicas de geometria euclidiana;
+- Geometria plana;
+- Geometria espacial;
+- <a href="/books/scholarium/math/analytical_geometry/the_line.html" target="_blank">A Reta</a>;
 
 # Sistema de coordenadas 
 
-Ao escolher um plano formado por retas perpendiculares entre si, comumente chamadas de $x$ e $y$, 
-e muni-lo com uma métrica, definindo uma certa distância da origem sobre as retas — intersecção das retas, denominadas eixos — como a unidade, formamos um <b>sistema de coordenadas</b> para este plano escolhido, formando um <b>plano cartesiano</b>. A construção recebe este nome em homenagem a René Descartes, filósofo e matemático francês, um dos fundadores da Geometria Analítica. 
+Ao escolher um plano formado por retas perpendiculares entre si, comumente chamadas de $x$ e $y$, e muni-lo com uma métrica, definindo uma certa distância da origem sobre as retas — intersecção das retas, denominadas eixos — como a unidade, formamos um <b>sistema de coordenadas</b> para este plano escolhido, formando um <b>plano cartesiano</b>. A construção recebe este nome em homenagem a René Descartes (1596 — 1650), filósofo e matemático francês, um dos fundadores da geometria analítica. 
+
+<div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0e/Cartesian-coordinate-system.svg)
 
 <i>Ilustração de um plano cartesiano com alguns pontos — com suas respectivas coordenadas — marcados. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Cartesian-coordinate-system.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 A partir dos números $x$ e $y$, chamados de <b>coordenadas</b>, é possível construir duas retas cuja intersecção é um ponto $P$ no plano construído. Representando $P = (x,y)$, formamos uma 
 correspondência entre os padres ordenados dos números reais — cujo conjunto é o $\mathbb{R}^2$ — e os pontos do plano. 
@@ -27,17 +34,21 @@ $$
 d(P, Q) = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}
 $$
 
+<div class="wiki-thumb">
+
 ![](https://upload.wikimedia.org/wikipedia/commons/5/55/Euclidean_distance_2d.svg)
 
 <i>Demonstração da distância euclidiana entre dois pontos no caso bidimensional. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Euclidean_distance_2d.svg" target="_blank">Wikimedia Commons</a>.</i>
 
-O ponto médio, que situa-se equidistante de dois pontos $A$ e $B$ é, por sua vez, encontrado a partir da média aritmética das coordenadas dos dois pontos considerados, isto é: 
+</div>
+
+O ponto médio $M$ equidistante de dois pontos $A(x_1,y_1)$ e $B(x_2,y_2)$ é, por sua vez, encontrado a partir da média aritmética das coordenadas dos dois pontos considerados, isto é: 
 
 $$
-C = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)
+M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)
 $$
 
-Ao considerarmos o espaço tridimensional cartesiano, as mesmas expressões continuarão sendo válidas, porém sendo necessária a sua adaptação para a inclusão da terceira coordenada. Com efeito, o plano cartesiano pode ser interpretado como uma "seção" do espaço cartesiano, obtida ao considerarmos a altura $z$ como nula. 
+Ao considerarmos o espaço tridimensional cartesiano, as mesmas expressões continuarão sendo válidas após sua adaptação para a inclusão de uma terceira coordenada. Com efeito, o plano cartesiano pode ser interpretado como um "corte" do espaço cartesiano, obtida ao considerarmos a altura $z$ como nula.
 
 Dessa forma, todos os pontos no espaço são representados por coordenadas $P = (x, y, z)$. A expressão para a distância entre dois pontos $P = (x_1, y_1, z_1)$ e $Q = (x_2, y_2, z_2)$ no espaço também é encontrada a partir de uma aplicação do teorema de Pitágoras, resultando na expressão 
 
@@ -55,9 +66,13 @@ $$
 
 Em alguns problemas, em especial alguns problemas físicos, pode ser uma boa decisão abandonar as coordenadas cartesianas em favor de outros sistemas, como as <b>coordenadas esféricas</b> ou <b>cilíndricas</b>. Com efeito, todos os pontos $P(r\sin{\phi}\cos{\theta},r\sin{\phi}\sin{\theta},r\cos{\phi}) \in \mathbb{R}^3$ com $r \ge 0$, $0 \le \theta \le 2\pi$ e $0 \le \phi \le \pi$ pertencem a uma esfera centrada na origem de raio $r$. 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/3D_Spherical_2.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/dc/3D_Spherical_2.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Representação de um sistema de coordenadas esférico.</i>
+
+</div>
 
 <aside class="proof" data-title="Sistema de coordenadas esféricas">
 
@@ -81,15 +96,19 @@ $$
 ||\vec{w}_\text{z}|| = \sqrt{0^2 + 0^2 + \alpha^2} = r\cos{\phi} \therefore \alpha = r\cos{\phi}
 $$
 
-Dessa forma, o vetor $\vec{w}$ é da forma $\vec{w} = (r\sin{\phi}\cos{\theta}, r\sin{\phi}\sin{\theta}, 0) + (0, 0, r\cos{\phi}) = (r\sin{\phi}\cos{\theta}, r\sin{\phi}\sin{\theta}, r\cos{\phi})$ e, portanto, é possível descrever qualquer ponto do espaço a partir de $r$, $\theta$ e $\phi$, como queríamos demonstrar.
+Dessa forma, o vetor $\vec{w}$ é da forma $\vec{w} = (r\sin{\phi}\cos{\theta}, r\sin{\phi}\sin{\theta}, 0) + (0, 0, r\cos{\phi}) = (r\sin{\phi}\cos{\theta}, r\sin{\phi}\sin{\theta}, r\cos{\phi})$ e, portanto, é possível descrever qualquer ponto do espaço a partir de $r$, $\theta$ e $\phi$.
 
 </aside>
 
 ## Sistema de coordenadas cilíndricas
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Coord_system_CY_1.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
+<div class="wiki-thumb">
+
+![](https://upload.wikimedia.org/wikipedia/commons/0/0e/Coord_system_CY_1.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 <i>Representação de um sistema de coordenadas cilíndricas.</i>
+
+</div>
 
 Seguindo uma lógica similar às coordenadas esféricas, podemos definir um vetor $\vec{w}$ e, a partir de suas projeções no eixo vertical e no plano $xy$, descrever suas coordenadas em um cilindro. 
 
@@ -113,7 +132,7 @@ $$
 
 Como a altura do ponto é livre para nossa escolha e, simultaneamente, podemos escolher qualquer tamanho para a projeção do vetor no plano $xy$, conclui-se que precisamos apenas, neste sistema de coordenadas, de três grandezas: $\rho$, $\theta$ e $h$. A primeira é a distância horizontal do ponto em relação a origem — a magnitude da projeção no plano —, enquanto $\rho$ é o ângulo entre esta projeção e algum dos eixos coordenados do plano e $h$ é a altura do ponto. 
 
-Podemos portanto descrever qualquer ponto do espaço como um ponto num cilindro, como queríamos demonstrar.
+Podemos portanto descrever qualquer ponto do espaço como um ponto num cilindro.
 
 </aside>
 
@@ -198,9 +217,13 @@ $$
 
 Multiplicar ambos os membros por $||\vec{a}|| \cdot ||\vec{b}||$ produz a expressão que queríamos encontrar. Aplicar $\cos^{-1}$ em ambos os membros também produz uma maneira de encontrar o ângulo entre dois vetores a partir de seu produto interno e de suas normas. 
 
+<div class="wiki-thumb">
+
 ![](https://upload.wikimedia.org/wikipedia/commons/2/25/Scalar-product-dot-product.svg)
 
 <i>Ilustração do produto escalar entre dois vetores, incluindo a projeção de um vetor no outro. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Scalar-product-dot-product.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 Esta operação, o produto escalar, possui algumas propriedades: 
 
@@ -329,7 +352,7 @@ Por fim, é possível mostrar que o módulo do produto misto entre três vetores
 
 <aside class="proof" data-title="Produto misto como volume de paralelepípedo">
 
-<b>Demonstração (produto misto como volume de paralelepípedo)</b> — Dados três vetores $\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3$, vemos que o paralelepípedo formado por eles possui base de área $||\vec{u} \times \vec{v}||$ e altura $h = ||\vec{w}|| \cdot \cos(\alpha)$, com $\alpha$ sendo o ângulo formado entre o vetor $\vec{w}$ e a altura do paralelepípedo ou entre este e o vetor oriundo do produto vetorial entre $\vec{u}$ e $\vec{v}$. 
+Dados três vetores $\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3$, vemos que o paralelepípedo formado por eles possui base de área $||\vec{u} \times \vec{v}||$ e altura $h = ||\vec{w}|| \cdot \cos(\alpha)$, com $\alpha$ sendo o ângulo formado entre o vetor $\vec{w}$ e a altura do paralelepípedo ou entre este e o vetor oriundo do produto vetorial entre $\vec{u}$ e $\vec{v}$. 
 
 Note que 
 
@@ -615,11 +638,15 @@ $$
 
 Com $D, E, F \in \mathbb{R}$.
 
-Em notação de conjunto, podemos definir a circunferência como o conjunto de todos os pontos que estão à uma mesma distância $r$ de um centro $C$. 
+Em notação de conjuntos, podemos definir a circunferência como o conjunto de todos os pontos que estão à uma mesma distância $r$ de um centro $C$. 
+
+<div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/03/Circle-withsegments.svg)
 
 <i>Uma circunferência $C$ de centro $O$, diâmetro $D$ e raio $R$. Imagem sob domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Circle-withsegments.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
 
 Estas mesmas definições estendem-se para a definição de esferas no espaço tridimensional. Para uma esfera centrada em $C(x_0, y_0, z_0)$ de raio $r$, sua <b>equação cartesiana</b> é dada por 
 
@@ -756,8 +783,6 @@ $$
 \end{align*}
 $$
 
-Como queríamos demonstrar.
-
 </aside>
 
 ### Distância entre dois planos 
@@ -776,10 +801,10 @@ Dizemos que duas retas são <b>reversas</b> se elas não se intersectam por pert
 
 <aside class="proof" data-title="Distância entre retas reversas">
 
-<b>Demonstração (distância entre retas reversas)</b> — Sejam as retas $r$ e $s$, definidas, respectivamente, pelos pontos $P(x_0, y_0, z_0)$ e $Q(x_1, y_1, z_1)$ e vetores diretores $\vec{u} = (u_1, u_2, u_3)$ e $\vec{v} = (v_1, v_2, v_3)$ retas reversas. Note que, pela interpretação geométrica do produto misto como o volume de um paralelepípedo, a distância $d(r, s)$ será a altura $h$ desse sólido definido pelos vetores $\vec{u}$, $\vec{v}$ e $\vec{PQ}$ e, portanto: 
+Sejam as retas $r$ e $s$, definidas, respectivamente, pelos pontos $P(x_0, y_0, z_0)$ e $Q(x_1, y_1, z_1)$ e vetores diretores $\vec{u} = (u_1, u_2, u_3)$ e $\vec{v} = (v_1, v_2, v_3)$ retas reversas. Note que, pela interpretação geométrica do produto misto como o volume de um paralelepípedo, a distância $d(r, s)$ será a altura $h$ desse sólido definido pelos vetores $\vec{u}$, $\vec{v}$ e $\overrightarrow{PQ}$ e, portanto: 
 
 $$
-d(r,s) = \dfrac{|(\vec{u} \times \vec{v}) \cdot \vec{PQ}|}{||\vec{u} \times \vec{v}||}
+d(r,s) = \dfrac{|(\vec{u} \times \vec{v}) \cdot \overrightarrow{PQ}|}{||\vec{u} \times \vec{v}||}
 $$
 
 </aside>

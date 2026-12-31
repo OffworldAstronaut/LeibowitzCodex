@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Annales Scriptorii</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style_changelog.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
     <div class="main">
         <header>
             <div class="header-icon">
-                <img src="./crucifix.png" style="width: 14vh; min-width: 48px; flex-shrink: 0;">
+                <img class="header-emblem" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Saint_Jerome_writing_Bible_3rd_quarter_12th_France.png"">
             </div>
             <div class="header-text">
                 <h1 id="tda">
@@ -30,25 +30,40 @@
             <button onclick="history.back()">Voltar</button>
             <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Trevas</button>
         </nav>
-        <div class="update-card">
-            <h2>
-                ✥ 26 de dezembro de 3026 AD (Memória de Santo Estêvão, protomártir) ✥
-            </h2>
-            <p>
-                🏵 Recuperação do afresco de São Jerônimo e consequente exposição no Pórtico; 
-                🏵 Recuperação parcial de um tratado sobre <a href="/books/hortus/logic.html" target="_blank">Princípios de Lógica</a>;
-            </p>
-        </div>
-        <div class="update-card">
-            <h2>
-                ✥ 22 de dezembro de 3026 AD (Memória de Francisca Xavier Cabrini, Confessora) ✥
-            </h2>
-            <p>
-                🏵 Recuperação do grande tratado sobre o <a href="/books/hortus/fortran.html" target="_blank"><i>Systema Formularum Translatorium</i></a>; <br>
-                🏵 Revisão dos manuscritos sobre sequências e séries; <br>
-                🏵 Adição de ilustrações em <i>De Hydrostatica</i>; <br>
-            </p>
-        </div>
+        <main class="annales">
+            <section class="annales-year">
+                <h2 class="annales-year-title">
+                    Anno Domini MMMXXVII
+                </h2>
+                <article class="annales-entry">
+                    <h3 class="annales-date">
+                        ✥ 1 de janeiro de 3027 AD
+                    </h3>
+                    <p class="annales-feast">
+                        Solenidade de Santa Maria, Mãe de Deus
+                    </p>
+                    <p>
+                        ✥ <b style="font-variant: small-caps;">Annum novum faustum felicem! Alma Redemptóris Mater, ora pro nobis!</b>
+                    </p>
+                    <p>
+                        ◈ <b>Início das reformas da Abadia:</b> Antigos documentos e velhas estruturas começam a ser encaradas por nossos irmãos. Reestruturação inicial da tipografia dos manuscritos do <i>Scholarium</i> (inclusão de caixas para artifícios matemáticos, remoção de letras capitulares supérfluas, ...); Adição de blocos textuais comuns a todos os livros. 
+                    </p>
+                    <p>
+                        ◈ <b>Revisões menores:</b> revisões menores para completeza e corretude dos manuscritos <a href="/books/scholarium/math/calculus_two/differential_equations.html" target="_blank"><i>De Differentiabili Equatio</i></a>, <a href="/books/hortus/logic.html" target="_blank"><i>Principia Logica</i></a> e entre outros.
+                    </p>
+                <figure>
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/4/45/Edward_Richard_Taylor_%281838-1912%29_-_Lincoln_Cathedral%2C_the_Cloisters_%28panel_in_the_Everitt_Cabinet%29_-_1892P41.9_-_Birmingham_Museums_Trust.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                        title="Muitas mãos construíram coisas que nunca viram..."
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Claustro da Abadia de São Leibowitz pouco depois das vésperas. Autor desconhecido.
+                    </figcaption>
+                </figure>
+                </article>
+            </section>
+        </main>
     </div>
     <script src="theme.js"></script>
 </body>
