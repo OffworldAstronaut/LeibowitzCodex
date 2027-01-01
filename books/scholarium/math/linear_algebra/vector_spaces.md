@@ -2,17 +2,21 @@
 
 # Introdução
 
-Este manuscrito encontra-se num estágio considerável de evolução. Entretanto, este encontra-se <b>em reforma</b>. 
+O estudo de espaços vetoriais é de especial importância para a álgebra linear. Com efeito, pode-se arugmentar que os espaços vetoriais estão para a álgebra linear assim como o espaço euclidiano está para a geometria espacial. 
+
+Portanto, daremos início ao estudo da área propriamente dita. Este documento se propõe a transmitir o essencial sobre este tópico fundamental.
 
 # Pré-requisitos 
 
-- Não foram identificados pré-requisitos para este manuscrito.
+- <a href="/books/scholarium/princmath/sets.html" target="_blank">Conjuntos</a>;
+- <a href="/books/scholarium/math/linear_algebra/lsystems.html" target="_blank">Sistemas lineares</a>; 
+- <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>;
 
 # Espaços vetoriais 
 
-Chamamos espaços vetoriais todos os conjuntos $V \neq \emptyset$ munidos com duas operações ("adição" e "multiplicação por escalar"). Além disso, estas operações devem satisfazer cada uma algumas propriedades. Podemos, então, escrever a seguinte definição. 
+Chamamos <b>espaços vetoriais</b> todos os conjuntos $V \neq \emptyset$ munidos com duas operações: <i>adição</i> e <i>multiplicação por escalar</i>. Além disso, estas operações devem satisfazer cada uma algumas propriedades. Podemos, então, escrever a seguinte definição. 
 
-<aside class="definition" data-title="Espaço vetorial (cf. Callioli)">
+<aside class="definition" data-title="Espaço vetorial">
 
 Dizemos que um conjunto $V \neq \emptyset$ é um espaço vetorial sobre $\mathbb{R}$ quando, e somente quando, por um lado, existe uma adição $(u, v) \longmapsto u + v$ em $V$ de forma que: 
 
@@ -34,7 +38,7 @@ Note que ao definirmos um espaço vetorial, o fizemos <i>sobre</i> um dado conju
 
 De forma sucinta, os corpos são conjuntos munidos das operações de adição e multiplicação de forma que, enquanto a adição seja comutativa, associativa, admita elemento neutro e elemento oposto, a multiplicação deve ser associativa, comutativa, possuir elemento neutro, uma operação inversa e, além disso, ser distributiva. Podemos citar como exemplo de corpos os números reais, os racionais e os números complexos. 
 
-Assim, quando um conjunto $V$ satisfaz os axiomas acima descritos, este recebe a classificação de <b>espaço vetorial</b> sobre o corpo escolhido. Seus elementos são denominados então <b>vetores</b> e os elementos do corpo escolhido <b>escalares</b>. Além disso, valem imediatamente a partir destes axiomas as seguintes propriedades. 
+Assim, quando um conjunto $V$ satisfaz os axiomas acima descritos, este recebe a classificação de <b>espaço vetorial</b> <i>sobre</i> o corpo escolhido. Seus elementos são denominados então <b>vetores</b> e os elementos do corpo escolhido <b>escalares</b>. Além disso, valem imediatamente a partir destes axiomas as seguintes propriedades. 
 
 <aside class="proposition" data-title="Propriedades de um espaço vetorial">
 
@@ -86,11 +90,11 @@ $$
 
 Desta operação decorre imediatamente que $U + V = V + U$, $U + {o} = U$ e $U \subset U + V$ e $V \subset U + V$. Além disso, $U + V$ também é um subespaço vetorial de $W$. 
 
-</b>
+</aside>
 
 <aside class="theorem">
 
-Dados dois subespaços vetoriais $U$ e $V$ de um espaço vetorial $U$, temos que $U + V$ também é um subespaço vetorial de $W$.
+Dados dois subespaços vetoriais $U$ e $V$ de um espaço vetorial $W$, temos que $U + V$ também é um subespaço vetorial de $W$.
 
 </aside>
 
@@ -113,13 +117,17 @@ Por fim, a multiplicação por escalar também é fechada em $U + V$, pois $\alp
 
 </aside>
 
+<aside class="remark" data-title="Soma direta">
+
 No caso especial em que $U \cap V = \{o\}$, denotamos a soma de $U$ e $V$ como $U \oplus V$ e a denominamos <b>soma direta</b> dos subespaços $U$ e $V$. Se $U$ e $V$ forem subespaços de um dado espaço vetorial $W$ de forma que sua soma direta for o espaço $W$, dizemos que $U$ e $V$ são suplementares (ou que um é suplementar do outro e vice-versa). 
 
 Além disso, temos que $W = U \oplus V \iff \forall w \in W$ existir uma única decomposição $w = u + v$, com $u \in U$ e $v \in V$. 
 
+</aside>
+
 # Base e dimensão
 
-## Combinações lineares
+<aside class="definition" data-title="Subespaço gerado e combinação linear">
 
 Ao considerarmos um espaço vetorial $V$ sobre $\mathbb{R}$, podemos tomar um subconjunto $S = {v_1, v_2, \dots, v_n} \in V$. Temos que o conjunto $[S]$ formado por todos os vetores da forma 
 
@@ -129,11 +137,15 @@ $$
 
 com $\alpha_1, \dots, \alpha_n \in \mathbb{R}$ é chamado <b>subespaço gerado por $S$</b>. Cada vetor membro deste subespaço gerado é chamado <b>combinação linear de $S$</b> ou <b>dos vetores</b> $v_1, \dots, v_n$. 
 
-## Base e dimensão
+</div>
 
 A noção de <i>gerar</i> um espaço vetorial a partir de um conjunto de vetores nos introduz à noção de <b>base</b>. Chamamos conjunto <b>base</b> de um espaço vetorial $V$ o conjunto de vetores pertencentes à $V$ tais que o conjunto de todas as suas combinações lineares é o conjunto $V$. O número mínimo de vetores necessários para gerar o espaço $V$ é denominado <b>dimensão</b> do espaço vetorial $V$. Existem espaços vetoriais de dimensão finita ("finitamente gerados") ou infinita ("infinitamente gerados"). 
 
-A base de um espaço vetorial na realidade ainda necessita de uma outra condição: ser <b>linearmente independente</b>. Dizemos que um conjunto de vetores 
+A base de um espaço vetorial na realidade ainda necessita de uma outra condição: ser <b>linearmente independente</b>.
+
+<aside class="definition" data-title="Independência linear">
+
+Dizemos que um conjunto de vetores 
 
 $$
 L = \{u_1, u_2, \dots, u_n\}
@@ -141,7 +153,9 @@ $$
 
 é linearmente independente (LI) caso a combinação linear destes vetores resulte no vetor nulo e, e somente se, todos os coeficientes $\alpha$ forem nulos, isto é, só existe a chamada "solução trivial". Caso contrário, isto é, caso exista uma outra solução de forma que pelo menos um $\alpha_i \neq 0$, dizemos que o conjunto é <b>linearmente dependente</b> (LD). Por consequência dessa restrição, não é difícil perceber que a <b>dimensão</b> de um espaço vetorial é simplesmente a cardinalidade (a quantidade de elementos) de sua base.
 
-É importante ainda ressaltar que embora nos referimos a "base" de um espaço vetorial no singular, pode-se definir múltiplas bases para o mesmo espaço vetorial, entretanto, sua cardinalidade (e portanto, a dimensão) será sempre a mesma. Este resultado é referido como <b>teorema da invariância</b>.  
+</aside>
+
+É importante ainda ressaltar que embora nos referimos a "base" de um espaço vetorial no singular, pode-se definir múltiplas bases para o mesmo espaço vetorial, entretanto, sua cardinalidade (e portanto, a dimensão) será sempre a mesma. Este resultado é referido como <b>teorema da invariância</b> e será demonstrado adiante.
 
 <aside class="theorem">
 
@@ -239,13 +253,15 @@ Como $A$ gera $V$ e $B$ é linearmente independente, temos que $m \le n$. Como $
 
 </aside>
 
-### Dimensão da soma de dois subespaços 
+<aside class="proposition" data-title="Dimensão da soma de dois subespaços">
 
-É possível mostrar ainda que a dimensão da soma de dois subespaços (de dimensão finita) de um espaço vetorial de dimensão finita é dada por
+A dimensão da soma de dois subespaços (de dimensão finita) de um espaço vetorial de dimensão finita é dada por
 
 $$
 \dim{(U + V)} = \dim{U} + \dim{V} - \dim{(U \cap V)}
 $$
+
+</aside>
 
 ## Bases ordenadas e mudança de base
 

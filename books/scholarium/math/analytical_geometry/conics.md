@@ -2,19 +2,27 @@
 
 # Introdução
 
-Este documento encontra-se consideravelmente desenvolvido. Entretanto, este está atualmente <b>em reforma</b>. 
+O estudo das côincas possui origens traçadas a Mecêcmo (280 AC — 320 AC). Infelizmente,, o trabalho do aluno de Platão não sobreviveu ao tempo. Ainda na Antiguidade, podemos continuar o fio de contribuições por personalidades como Euclides, Arquimedes de Siracusa (287 AC — 212 AC) e Apolônio de Perga (262 AC — 194 AC). 
+
+O progresso matemático continuou motivado especialmente por problemas físicos: a <a href="/books/scholarium/physics/physics_one/gravitation.html" target="_blank">trajetória dos planetas</a>, lentes e espelhos com propriedades especiais... muitas aplicações foram e continuam a ser descobertas. 
+
+Este manuscrito se propõe a transmitir ao leitor uma compreensão simples, porém completa, sobre estes objetos.
 
 # Pré-requisitos 
 
-- Noções básicas de geometria plana; 
+- <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">O Plano e o Espaço</a>;
 
-# Definições 
+# Cônicas
 
-Algumas construções geométricas (como a elipse, a parábola e a hipérbole) recebem o nome de "cônicas" ou ainda "seções cônicas" em razão de sua construção tradicional ser realizada a partir do corte de cones de maneiras particulares. Entretanto, outras maneiras de construção e definição existem, que serão exploradas ao longo deste documento. 
+<div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/11/Conic_Sections.svg)
 
 <i>Representação das seções cônicas a partir do corte de um cone por um plano. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Conic_Sections.svg" target="_blank">Wikimedia Commons</a>.</i>
+
+</div>
+
+Algumas construções geométricas recebem o nome de <b>cônicas</b> ou ainda <b>seções cônicas</b> em razão de sua construção tradicional ser realizada a partir do corte de cones por planos em orientações particulares. Entretanto, outras maneiras de construção e definição existem, inclusive além das que serão discutidas neste manuscrito.
 
 ## Elipses 
 
@@ -28,13 +36,13 @@ $$
 
 </aside>
 
-Dessa definição extrai-se a popular construção de elipses com dois pontos fixos, um lápis e um barbante amarrado nos pontos fixos. Apoia-se o lápis no barbante e desenha-se de forma que o barbante mantenha-se esticado. O traçado final é uma elipse. 
+Dessa definição extrai-se a popular construção de elipses com dois pontos fixos, um lápis e um barbante amarrado nestes. Apoia-se o lápis no barbante e desenha-se de forma que o barbante mantenha-se esticado. O traçado final é uma elipse. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2e/Ellipse_Animation_Small.gif)
 
 <i>Construção geométrica de uma elipse a partir de pontos fixos. Animação sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Ellipse_Animation_Small.gif" target="_blank">Wikimedia Commons</a>.</i>
 
-Os pontos $F_1$ e $F_2$ são chamados <b>focos</b> da elipse, com os pontos formados pela intersecção da reta que passa por eles com a elipse e pela intersecção da reta perpendicular a esta e que passa pelo ponto médio entre os focos sendo denominados <b>vértices</b>. Sendo os dois primeiros pontos $D$ e $B$ e os dois últimos $A$ e $C$, temos o segmento $\bar{BD}$ de comprimento $a$ (o <b>eixo maior</b>) e o segmento $\bar{AC}$ de comprimento $b$ (o <b>eixo menor</b>). 
+Os pontos $F_1$ e $F_2$ são chamados <b>focos</b> da elipse, com os pontos formados pela intersecção da reta que passa por eles com a elipse e pela intersecção da reta perpendicular a esta e que passa pelo ponto médio entre os focos sendo denominados <b>vértices</b>. Sendo os dois primeiros pontos $D$ e $B$ e os dois últimos $A$ e $C$, temos o segmento $\overline{BD}$ de comprimento $a$ (o <b>eixo maior</b>) e o segmento $\overline{AC}$ de comprimento $b$ (o <b>eixo menor</b>). 
 
 A equação reduzida da elipse no plano cartesiano, centrada na origem com seus focos sobre o eixo das abscissas, é dada por: 
 

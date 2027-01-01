@@ -1,18 +1,23 @@
 # Produto Interno
 
 # Introdução 
+ 
+A noção de produto interno generaliza o conceito do produto escalar visto na geometria analítica para espaços vetoriais quaisquer. De fato, o conceito geral de produto interno é base para generalizações de ideias essencialmente geométricas como distâncias, magnitudes e ortogonalidade — indispensáveis para diversas áreas. 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>.
+Este manuscrito se propõe a abordar o essencial sobre o tópico de maneira completa e direta.
 
 # Pré-requisitos 
 
-- Produto escalar; 
+- <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">O Plano e o Espaço</a>; 
+- <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">Transformações Lineares</a>; 
 
 # Produto interno
 
-Durante o aprendizado de Geometria Analítica, em especial quando estudamos sobre o <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">plano e espaço</a>, trabalhamos constantemente com as noções de <b>produto escalar</b>, <b>norma</b> de um vetor e a noção de <b>distância</b> entre dois pontos. Daqui em diante, esses conceitos serão generalizados para espaços além do $\mathbb{R}^2$ e do $\mathbb{R}^3$ e das operações que estamos acostumados. 
+Durante o aprendizado de geometria analítica, em especial quando estudamos sobre o <a href="/books/scholarium/math/analytical_geometry/the_plane_the_space.html" target="_blank">plano e espaço</a>, trabalhamos constantemente com as noções de <b>produto escalar</b>, <b>norma</b> de um vetor e a noção de <b>distância</b> entre dois pontos. Daqui em diante, esses conceitos serão generalizados para espaços além do $\mathbb{R}^2$ e do $\mathbb{R}^3$ e das operações que estamos acostumados. 
 
-De forma geral, podemos definir o <b>produto interno</b> como uma função, denotada por $\langle u, v \rangle$ ("u interno v"), que transforma cada par ordenado $(u, v) \in U \times U$ em um número real, sendo $U$ um espaço vetorial sobre $\mathbb{R}$. Essa função deve obedecer às seguintes propriedades básicas: 
+<aside class="definition" data-title="Produto interno">
+
+Definimos o <b>produto interno</b> como uma função, denotada por $\langle u, v \rangle$ (lê-se <i>$u$ interno $v$</i>), que transforma cada par ordenado $(u, v) \in U \times U$ em um número real, sendo $U$ um espaço vetorial sobre $\mathbb{R}$. Essa função deve obedecer às seguintes propriedades básicas: 
 
 $$
 \begin{align*}
@@ -23,9 +28,29 @@ $$
 \end{align*}
 $$
 
-A partir daqui podemos inclusive extrair a definição de <b>espaço euclidiano</b> como um espaço vetorial sobre $\mathbb{R}$ que possui um produto interno. Note que, como é possível definir diversos produtos internos, esta definição vale para diversos conjuntos que não necessariamente são formados por n-uplas reais. 
+</aside>
 
-Um exemplo inicial de espaço euclidiano é o próprio $\mathbb{R}^n$ munido de seu produto interno usual, o produto escalar. Um outro exemplo que pode ser citado de espaço euclidiano é o espaço dos polinômios $P_n (\mathbb{R})$ munido do produto interno 
+<aside class="definition" data-title="Espaço euclidiano">
+
+Definimos <b>espaço euclidiano</b> como um espaço vetorial sobre $\mathbb{R}$ que possui um produto interno. Note que, como é possível definir diversos produtos internos, esta definição vale para diversos conjuntos que não necessariamente são formados por n-uplas reais. 
+
+</aside>
+
+<aside class="example" data-title="Espaço euclidiano">
+
+O próprio $\mathbb{R}^n$ munido de seu produto interno usual, o produto escalar, é um espaço euclidiano.
+
+</aside>
+
+<aside class="remark">
+
+É importante observar que, geralmente, ao referir-se ao $\mathbb{R}^n$ como um espaço euclidiano, estamos considerando o produto interno como o usual produto escalar.
+
+</aside>
+
+<aside class="example" data-title="Espaço euclidiano">
+
+Um outro exemplo que pode ser citado de espaço euclidiano é o espaço dos polinômios $P_n (\mathbb{R})$ munido do produto interno 
 
 $$
 (f(t), g(t)) \mapsto \langle f(t), g(t) \rangle = \int_0^1 f(t)g(t) \ dt
@@ -33,9 +58,11 @@ $$
 
 com $f(t)$ e $g(t)$ polinômios em $P_n (\mathbb{R})$. 
 
-É importante observar que, geralmente, ao referir-se ao $\mathbb{R}^n$ como um espaço euclidiano, estamos considerando o produto interno como o usual produto escalar.
+</aside>
 
 Continuando, da definição de produto interno podemos inclusive extrair algumas propriedades. São elas: 
+
+<aside class="proposition" data-title="Propriedades de um produto interno">
 
 $$
 \begin{align*}
@@ -48,11 +75,19 @@ $$
 \end{align*}
 $$
 
-Vale mencionar ainda um caso especial dos espaços com produto interno: os <b>espaços de Hilbert</b>.  São muito comuns na Física em função de sua essencialidade na descrição da mecânica quântica, embora sua definição precisa fuja do escopo atual.
+</aside>
+
+<aside class="remark" data-title="Espaços de Hilbert">
+
+Vale mencionar ainda um caso especial dos espaços com produto interno: os <b>espaços de Hilbert</b>. São muito comuns na física em função de sua essencialidade na descrição da mecânica quântica, embora sua definição precisa fuja do escopo atual.
+
+</aside>
 
 ## Espaços hermitianos
 
 Enquanto espaços vetoriais sobre os reais e dotados de produto interno recebem o nome de <b>euclidianos</b>, espaços vetoriais sobre os complexos dotados de um produto interno são chamados <b>hermitianos</b> ou <b>unitários</b>. Alternativamente, na literatura internacional, estes espaços ainda são chamados simplesmente de <i>complex inner product spaces</i> ("espaços complexos com produto interno"). 
+
+<aside class="definition" data-title="Produto interno num espaço definido sobre os complexos">
 
 De fato, dado um espaço vetorial $V$ definido sobre o corpo $\mathbb{C}$, um produto interno sobre $V$ é uma função $(u, v) \mapsto \langle u, v \rangle$, de $V \times V$ para $\mathbb{C}$, de forma que vale 
 
@@ -65,7 +100,13 @@ $$
 \end{align*}
 $$
 
-em que a barra em cima indica a operação de complexo conjugado. Ou seja, diferentemente do caso real, o produto interno complexo é linear somente no <b>segundo argumento</b>, pela convenção adotada aqui, e a propriedade simétrica é agora chamada de simetria Hermitiana ou simetria conjugada. Assim, vale que, $\forall u_1, u_2, u, v_1,v_2,v \in V$ e $\forall \alpha,\beta \in \mathbb{C}$,
+em que a barra em cima indica a operação de complexo conjugado. Ou seja, diferentemente do caso real, o produto interno complexo é linear apenas no <b>segundo argumento</b>, pela convenção adotada aqui, e a propriedade simétrica é agora chamada de <i>simetria hermitiana</i> ou <i>simetria conjugada</i>. 
+
+</aside>
+
+<aside class="proposition" data-title="Propriedades de um produto interno dum espaço hermitiano">
+
+Assim, vale que, $\forall u_1, u_2, u, v_1,v_2,v \in V$ e $\forall \alpha,\beta \in \mathbb{C}$,
 
 $$
 \begin{aligned}
@@ -77,17 +118,31 @@ $$
 \end{aligned}
 $$
 
+</aside>
+
+<aside class="remark" data-title="Espaços hermitianos">
+
 Nos espaços hermitianos valem tanto os conceitos fundamentais dos espaços euclidianos (norma, distância, ortogonalidade e bases ortonormais, complemento ortogonal e isometria) como os resultados importantes obtidos anteriormente, como a desigualdade de Cauchy-Schwarz, as propriedades da métrica induzida pela norma, a ortonormalização de Gram-Schmidt e a equivalência introduzida na seção sobre isometrias.
+
+</aside>
 
 # Norma e distância 
 
-Aqui vamos nos concentrar em generalizar o conceito de norma e distância. Podemos definir a <b>norma</b> de um vetor $u \in U$, com $U$ sendo um espaço euclidiano, como a raiz quadrada do produto interno de $u$ com ele mesmo. Isto é, indicando a norma de $u$ por $||u||$, temos que
+Aqui vamos nos concentrar em generalizar o conceito de norma e distância.
+
+<aside class="definition" data-title="Norma de um vetor">
+
+Podemos definir a <b>norma</b> de um vetor $u \in U$, com $U$ sendo um espaço euclidiano, como a raiz quadrada do produto interno de $u$ com ele mesmo. Isto é, indicando a norma de $u$ por $||u||$, temos que
 
 $$
 ||u|| = \sqrt{\langle u, u \rangle}
 $$
 
-Como propriedades dessa operação, temos que, em todo espaço euclidiano $U$, vale: 
+</aside>
+
+<aside class="proposition" data-title="Propriedades da norma num espaço euclidiano">
+
+Em todo espaço euclidiano $U$, vale: 
 
 $$
 \begin{align*}
@@ -97,13 +152,23 @@ $$
 \end{align*}
 $$
 
-Um importante resultado inicial é a <b>desigualdade de Cauchy-Schwarz</b>. Se $U$ é um espaço vetorial euclidiano, então vale 
+</aside>
+
+Um importante resultado inicial é a <b>desigualdade de Cauchy-Schwarz</b>. 
+
+<aside class="theorem" data-title="Desigualdade de Cauchy-Schwarz">
+
+Se $U$ é um espaço vetorial euclidiano, então vale 
 
 $$
 |\langle u, v \rangle| \le ||u|| \cdot ||v||, \forall u, v \in U
 $$
 
+</aside>
+
 Um corolário notável dessa desigualdade é a chamada <b>desigualdade triangular</b>, uma generalização vetorial da desigualdade entre os lados de um triângulo no plano. 
+
+<aside class="corollary" data-title="Desigualdade triangular">
 
 Para quaisquer vetores $u, v$ em um espaço euclidiano $U$, vale 
 
@@ -111,7 +176,13 @@ $$
 ||u + v|| \le ||u|| + ||v||
 $$
 
-Um exemplo interessante dessa desigualdade é a chamada <b>desigualdade de Lagrange</b>, obtida ao considerarmos $\mathbb{R}^n$ com seu produto interno usual. Sendo $u = (x_1, ..., x_n)$ e $v = (y_1, ..., y_n)$ vetores deste espaço, então vale 
+</aside>
+
+Um exemplo interessante dessa desigualdade é a chamada <b>desigualdade de Lagrange</b>, obtida ao considerarmos $\mathbb{R}^n$ com seu produto interno usual. 
+
+<aside class="example" data-title="Desigualdade de Lagrange">
+
+Sendo $u = (x_1, ..., x_n)$ e $v = (y_1, ..., y_n)$ vetores deste espaço, então vale 
 
 $$
 \begin{align*}
@@ -120,7 +191,13 @@ $$
 \end{align*}
 $$
 
-A definição de <b>distância</b> pode ser introduzida ao considerar a função $d: U \times U \mapsto \mathbb{R}$, 
+</aside>
+
+Podemos definir <b>distância</b> a partir da operação de norma. 
+
+<aside class="definition" data-title="Distância">
+
+Considere a função $d: U \times U \mapsto \mathbb{R}$, 
 
 $$
 d(u, v) = ||u - v||, \forall u, v \in U
@@ -139,68 +216,101 @@ $$
 
 Essa função é chamada <b>métrica sobre</b> $U$, com o <b>número</b> $d(u,v)$ sendo a <b>distância</b> entre $u$ e $v$.
 
+</aside>
+
 Um resultado interessante surge dessa noção de norma e distância num espaço euclidiano: o produto interno estabelece uma relação entre as magnitudes dos vetores com a componente de um deles na direção do outro. Em particular, quando $u$ e $v$ não são nulos, é possível generalizar a expressão usual para <b>ângulos</b> entre vetores para qualquer espaço euclidiano, de forma que 
 
 $$
 \cos{\theta} = \dfrac{\langle u, v \rangle}{||u|| \cdot ||v||}
 $$
 
-ou seja, o produto interno pode ser interpretado geometricamente como uma "projeção" de $v$ na direção $u$.
+ou seja, o produto interno pode ser interpretado geometricamente como uma <i>projeção</i> de $v$ na direção $u$.
 
 É comum nomear o número $\theta$ como o "ângulo" entre os vetores $u$ e $v$, o que este realmente corresponde ao considerarmos a representação geométrica dos espaços $\mathbb{R}^2$  e $\mathbb{R}^3$ com seus produtos usuais.
 
 # Ortogonalidade 
 
-Vimos na Geometria Analítica que dois vetores são considerados ortogonais (formam um ângulo de 90° quando transladados para a origem) quando seu produto escalar é nulo. De fato, esse resultado é um caso particular de uma definição mais ampla.
+Vimos na geometria analítica que dois vetores são considerados ortogonais (formam um ângulo de 90° quando transladados para a origem) quando seu produto escalar é nulo. De fato, esse resultado é um caso particular de uma definição mais ampla.
 
-Considerando um espaço euclidiano $U$, dizemos que dois vetores $u$ e $v$ são ortogonais se, e somente se, $\langle u, v \rangle = 0$. Além disso, um conjunto de vetores é dito ortonormal se todos são unitários (possuem norma 1) e ortogonais entre si, valendo, portanto, $$\langle v_i, v_j \rangle = \delta_{ij}$$ onde $\delta_{ij}$ é a função delta de Kronecker, sendo $0$ se $i\neq j$ e $1$ se $i=j$. Se esse conjunto é uma base de um espaço vetorial, este é chamado <b>base ortonormal</b> deste espaço. 
+<aside class="definition" data-title="Ortogonalidade">
 
-Uma proposição interessante que pode ser exposta inicialmente é a de que todo conjunto ortonormal $S = \{v_1, v_2, ..., v_n\}$ contido num espaço euclidiano é necessariamente L.I. 
+Considerando um espaço euclidiano $U$, dizemos que dois vetores $u$ e $v$ são <b>ortogonais</b> se, e somente se, $\langle u, v \rangle = 0$.
+
+</aside>
+
+<aside class="definition" data-title="Conjunto ortonormal">
+
+Um conjunto de vetores é dito ortonormal se todos são unitários (possuem norma 1) e ortogonais entre si, valendo, portanto, $$\langle v_i, v_j \rangle = \delta_{ij}$$ onde $\delta_{ij}$ é a função delta de Kronecker, sendo $0$ se $i\neq j$ e $1$ se $i=j$. Se esse conjunto é uma base de um espaço vetorial, este é chamado <b>base ortonormal</b> deste espaço. 
+
+</aside>
+
+<aside class="proposition" data-title="Conjunto ortonormal e independência linear">
+
+Todo conjunto ortonormal $S = \{v_1, v_2, ..., v_n\}$ contido num espaço euclidiano é necessariamente L.I. 
+
+</aside>
 
 Com isso, podemos melhor formalizar o que foi discutido na seção "Matriz de uma transformação", em <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">Transformações Lineares</a>, onde um operador linear $T$ aplicado a um vetor no espaço vetorial $V$, de dimensão $d$, pode ser representado como uma matriz com dimensão $d \times d$. 
 
 Explicitamente, fixemos uma base ortonormal $\{v_j\}_{j=1}^d$ no espaço vetorial $V$, agora dotado de produto interno, e definamos os escalares
+
 $$
 T_{ij} := \langle v_i, T(v_j) \rangle \quad (i,j = 1, \cdots, d)
 $$
+
 O que nos permite organizar os números $T_{ij}$ em uma matriz
+
 $$
 [T] = \begin{pmatrix} T_{11} & \dots & T_{1d} \\ \vdots & \ddots & \vdots \\ T_{d1} & \dots & T_{dd} \end{pmatrix}
 $$
+
 onde o primeiro índice ($i$) indica a linha do elemento e o segundo índice ($j$) indica a coluna. Para melhor elucidar, suponha que $T$ é o operador identidade $I$. A relação acima, juntamente com a definição de base ortonormal, evidencia que a matriz $I$ formada tem $0$ sempre que $i\neq j$ (elementos fora da diagonal) e $1$ sempre que $i=j$ (elementos da diagonal).
 
- Do mesmo modo, qualquer vetor $u \in V$ também pode ser representado por uma matriz, bastando definir os números
+Do mesmo modo, qualquer vetor $u \in V$ também pode ser representado por uma matriz, bastando definir os números
+
 $$
 u_j := \langle v_j, u \rangle \quad (j = 1, \cdots, d)
 $$
+
 e os organizar numa matriz $d \times 1$:
+
 $$
 [u] = \begin{pmatrix} u_1 \\ \vdots \\ u_d \end{pmatrix}
 $$
 
 Por meio disso, a relação abstrata $T(u) = w$ envolvendo o operador $T$ e os vetores $u$ e $w$ em $V$ pode ser transformada numa equação matricial (após fixar uma base ortonormal) da forma
+
 $$
 [T]_v [u]_v = [w]_v
 $$
+
 onde $[\bullet]_v$ é a representação matricial do objeto $\bullet$ na base $\{v_j\}$. De fato, tomando o produto interno dos vetores $T(u)$ e $w$ com os elementos da base $v_j$, temos
+
 $$
 \langle v_j, T(u) \rangle = \langle v_j, w \rangle
 $$
+
 Mas como $u$ é uma combinação linear dos elementos da base de $V$, isto é, $u = \sum_{k=1}^{d} u_k v_k$, constata-se que
+
 $$
 \langle v_j, T (\sum_{k=1}^{d} u_k v_k )\rangle = \langle v_j, w \rangle
 $$
+
 $$
 \sum_{k=1}^{d} \langle v_j, T (v_k) \rangle u_k = w_j
 $$
+
 $$
 \sum_{k=1}^{d} T_{jk} u_k = w_j
 $$
-que é exatamente a relação onde $w_j = \langle v_j, w \rangle$. Além disso, como $T$ possui d colunas com d elementos cada, concluímos que $\dim L(V) = d^2$ (lembrando que $L(V)$ é o conjunto de todos os operadores lineares de $V$ em $V$).
+
+que é exatamente a relação onde $w_j = \langle v_j, w \rangle$. Além disso, como $T$ possui d colunas com d elementos cada, concluímos que $\dim L(V) = d^2$. Lembre que $L(V)$ é o conjunto de todos os operadores lineares de $V$ em $V$.
 
 ## Processo de ortonormalização de Gram-Schmidt
 
-O processo de ortonormalização de Gram-Schmidt, nomeado em homenagem aos matemáticos Jorgen Pedersen Gram e Erhard Schmidt, é um algoritmo que, dado um conjunto de vetores, retorna uma base ortonormal para o espaço (euclidiano) destes vetores. É importante salientar que o espaço deve ser de dimensão finita. O coração deste algoritmo será enunciado por meio do teorema a seguir. 
+O <b>processo de ortonormalização de Gram-Schmidt</b>, nomeado em homenagem aos matemáticos Jorgen Pedersen Gram (1850 — 1916) e Erhard Schmidt (1876 — 1959), é um algoritmo que, dado um conjunto de vetores, retorna uma base ortonormal para o espaço (euclidiano) destes vetores. É importante salientar que o espaço deve ser de dimensão <i>finita</i>.
+
+O coração deste algoritmo será enunciado por meio do teorema a seguir. 
 
 <aside class="proposition">
 
@@ -266,27 +376,44 @@ Por fim, vale notar que há outras maneiras de representar esse processo — est
 
 ## Complementos ortogonais
 
-Um outro tópico interessante que pode ser abordado é o de <b>complementos ortogonais</b>. Considere um espaço $U$ euclidiano. Dado um subespaço $V$ deste espaço, dizemos que o conjunto 
+Um outro tópico interessante que pode ser abordado é o de <b>complementos ortogonais</b>.
+
+<aside class="definition" data-title="Complementos ortogonais">
+
+Considere um espaço $U$ euclidiano. Dado um subespaço $V$ deste espaço, dizemos que o conjunto 
 
 $$
 V^{\perp} = \{u \in U | \langle u, v \rangle = 0, \forall v \in V\}
 $$ 
 
-é o complemento ortogonal de $V$. É possível mostrar que este conjunto é também um subespaço de $U$. 
+é o complemento ortogonal de $V$.
+
+</aside>
+
+<aside class="proposition">
+
+Dado um espaço euclidiano $U$ e um subespaço $V$, o complemento ortogonal $V^{\perp}$ é um subespaço de $U$. 
+
+</aside>
 
 Um resultado notável sobre esse espaço vetorial é o fato de que, sendo $U$ um espaço euclidiano de dimensão finita e $V$ um subespaço deste, temos que $U = V \oplus V^{\perp}$, isto é, $U = V + V^{\perp}$ e $V \cap V^{\perp} = \{o\}$.
 
 # Isometrias
 
 Um certo tipo de operador muito interessante existe na Álgebra Linear cuja definição está intimamente ligada ao conceito de distância. Definimos um operador $T \in L(U)$ como uma <b>isometria</b> — também chamado <b>operador ortogonal</b>, ou <b>operador unitário</b> se o espaço for hermitiano — sobre $U$ caso valha, para este operador 
+
 $$
 \begin{align*}
-d(T(u),T(v)) &= d(u,v), \forall u,v \in U\\
-\iff||T(u)|| = d(T&(u),o)=d(u,o)= ||u||
+    d(T(u),T(v)) &= d(u,v), \forall u,v \in U
+    \iff ||T(u)|| = d(T(u),o) =d(u,o) = ||u||
 \end{align*}
 $$
-De forma concisa, uma isometria é um operador num espaço euclidiano que preserva a distância entre os vetores, e portanto suas normas. Notavelmente, temos que o operador rotação conforme definido no $\mathbb{R}^2$,
-<!-- É que a propriedade fundamental do operador isometria é conservar a distância, que tem como consequência a conservação da norma -->
+
+De forma concisa, uma isometria é um operador num espaço euclidiano que preserva a distância entre os vetores (e, por consequência, suas normas). 
+
+<aside class="example" data-title="Operadores rotação">
+
+Os operadores rotação utilizados nos espaços $\mathbb{R}^2$ e $\mathbb{R}^3$ são ambos isometrias.
 
 $$
 T(x, y) = (x \cos{\theta} - y\sin{\theta}, x\sin{\theta} + y\cos{\theta})
@@ -299,6 +426,8 @@ T(x, y, z) = (x \cos{\theta} - y\sin{\theta}, x\sin{\theta} + y\cos{\theta}, z)
 $$
 
 são ambos isometrias. 
+
+</aside>
 
 Como últimos dois resultados importantes desta seção, é importante apresentar que toda isometria $T: U \to U$ é um isomorfismo e, além disso, que são equivalentes as afirmações: $T$ é isometria; $T$ transforma bases ortonormais de $U$ em bases ortonormais de $U$; $\langle T(u), T(v) \rangle = \langle u, v \rangle, \forall u, v \in U$.
 
@@ -320,6 +449,8 @@ O que implica que $T$ é injetora. Como $U$ possui dimensão finita e $T: U \to 
 
 </aside>
 
+<aside class="remark" data-title="Isometria em representação matricial">
+
 Em dimensão finita, quando $T$ é representado em uma base ortonormal, e portanto tem uma representação matricial como a construída anteriormente, a condição de isometria é equivalente a simples relação: 
 
 $$
@@ -327,13 +458,18 @@ T^{-1}=T^T \iff T^TT=I
 $$
 
 em que $^T$ é a operação de transposta e $I$ é o operador identidade.
+
 No caso complexo, chamamos de operador unitário (normalmente representado por $U$, mas aqui confundiria com o espaço vetorial) se a inversa do operador for igual a sua <b>adjunta</b>, representada por $^*$ (definida mais adiante). Ou seja,
 
 $$
 T^{-1}=T^* \iff T^*T=I
 $$
 
+</aside>
+
 # Operadores autoadjuntos
+
+<aside class="definition" data-title="Operadores autoadjuntos">
 
 Definimos como <b>autoadjuntos</b> os operadores, dado um espaço vetorial com $V$ produto interno e um operador $T \in L(V)$, cuja seguinte operação é satisfeita  
 
@@ -343,7 +479,9 @@ $$
 
 para todo $u, v \in V$. 
 
-Caso $V$ esteja sobre $\mathbb{R}$ e tenha dimensão finita, um operador autoadjunto pode ser representado como uma matriz simétrica, caso esta matriz esteja representando-o em relação a uma base ortonormal. De fato, nessas condições, um operador real $F$ é autoadjunto se, e somente se, este pode ser representado como uma matriz simétrica em relação a uma base ortonormal. Equivalentemente
+</aside>
+
+Caso $V$ esteja sobre $\mathbb{R}$ e tenha dimensão finita, um operador autoadjunto pode ser representado como uma <b>matriz simétrica</b>, caso esta matriz esteja representando-o em relação a uma <b>base ortonormal</b>. De fato, nessas condições, um operador real $F$ é autoadjunto se, e somente se, este pode ser representado como uma matriz simétrica em relação a uma base ortonormal. Equivalentemente
 
 $$
 T=T^T
@@ -363,13 +501,13 @@ $$
 
 é equivalente ao caso real. 
 
-No entanto, essa expressão é mais geral, sendo o que define a operação de adjunta, sendo importante mencionar a adjunta de um operador limitado sempre existe, independente da dimensão do espaço ser finita ou infinita. Para determinar o que significa essa operação matricialmente, suponhamos que o conjunto $\{v_j\}_{j=1}$ forma uma base ortonormal em $V$, então
+No entanto, essa expressão é mais geral, sendo o que define a operação de adjunta, sendo importante mencionar a adjunta de um operador limitado sempre existe, independente da dimensão do espaço ser finita ou infinita. Para determinar o que significa essa operação matricialmente, suponhamos que o conjunto $\{v_j\}_{j=1}$ forma uma base ortonormal em $V$, então[^1]
 
 $$
 T_{ij} = \langle v_i, T(v_j) \rangle = \langle T^*(v_i), v_j \rangle = \overline{\langle v_j, T^*(v_i) \rangle} = \overline{(T^*)_{ji}}
 $$
 
-(consultar as propriedades de espaços hermitianos, no caso de dúvida) mas como, sendo $F=T^*$, vale que
+mas como, sendo $F=T^*$, vale que
 
 $$
 \langle u, F(v) \rangle= \langle F^*(u), v \rangle \iff \langle u, T^*(v) \rangle= \langle T^{**}(u), v \rangle 
@@ -454,3 +592,5 @@ com $\tilde{T} := U^*TU$. Em palavras, a representação de $T$ na "nova" base $
 1. CALLIOLI, Carlos Alberto; DOMINGUES, Hygino H.; COSTA, Roberto da. <i>Álgebra Linear e Aplicações</i>. 4ª edição revisada. São Paulo: Atual, 1983.
 2. Website da iniciação científica de Alfredo Vitorino, IMECC-UNICAMP, <i>Álgebra Linear e Aplicações</i>. (<a href="https://www.ime.unicamp.br/~marcia/AlgebraLinear/index.html" target="_blank">Acesse aqui</a>)
 3. Anotações de aula do professor Dr. Paulo Brandão (IF-UFAL) — <i>Óptica Quântica</i>.
+
+[^1]: Consultar as propriedades de espaços hermitianos, no caso de dúvida.

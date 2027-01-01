@@ -2,11 +2,13 @@
 
 # Introdução
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este encontra-se <b>em reforma</b>. 
+Tanto as formas bilineares como as formas quadráticas são cassos especiais dos funcionais lineares introduzidos anteriormente. As primeiras permitem a formalização das operações como, por exemplo, os produtos escalares (também vistos anteriormente). As últimas possuem propriedades notáveis, permitindo o cálculo computacional de modelagem relativamente simples de expressões quadráticas. 
 
 # Pré-requisitos
 
-- Transformações lineares; 
+- <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>
+- <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">Transformações lineares</a>
+- <a href="/books/scholarium/math/linear_algebra/determinants.html" target="_blank">Determinantes</a>
 
 # Formas bilineares 
 
@@ -122,7 +124,11 @@ Sim. Logo, concluímos que o produto escalar usual do $\mathbb{R}^N$ é uma form
 
 ## Matriz de uma forma bilinear
 
-Toda forma bilinear pode ser associada uma matriz de forma similar ao que pode ser realizado com transformações lineares. De fato, dado um espaço vetorial $V$ e uma forma bilinear $B: V \times V \to \mathbb{R}$, podemos escrever sua matriz em relação a base $\alpha = \{v_1, \dots, v_n\}$ — denotada por $(B)_{\alpha}^{\alpha}$ — por: 
+Toda forma bilinear pode ser associada uma matriz de forma similar ao que pode ser realizado com transformações lineares. 
+
+<aside class="definition" data-title="Matriz de uma forma bilinear">
+
+Dado um espaço vetorial $V$ e uma forma bilinear $B: V \times V \to \mathbb{R}$, podemos escrever sua matriz em relação a base $\alpha = \{v_1, \dots, v_n\}$ — denotada por $(B)_{\alpha}^{\alpha}$ — por: 
 
 $$
 \begin{align*}
@@ -140,6 +146,8 @@ $$
             &= (v)^T_{\alpha} (B)^{\alpha}_{\alpha} (w)_{\alpha}
 \end{align*}
 $$
+
+</aside>
 
 <aside class="example" data-title="Matriz de uma forma bilinear">
 
@@ -203,7 +211,11 @@ $$
 
 dada uma base $\alpha$ de $V$. Nesta expressão, $(B)_{\alpha}^{\alpha}$ é uma matriz simétrica.
 
-Um exemplo interessante pode ser explorado a partir da consideração de um cenário comum na Física. Imagine um corpo pontual de massa $m$ que se desloca pelo espaço com uma velocidade $\vec{v} = (v_x, v_y, v_z)$. É conhecido que sua energia cinética será dada pela expressão:
+Um exemplo interessante pode ser explorado a partir da consideração de um cenário comum na Física. 
+
+<aside class="example" data-title="Energia cinética de um corpo">
+
+Imagine um corpo pontual de massa $m$ que se desloca pelo espaço com uma velocidade $\vec{v} = (v_x, v_y, v_z)$. É conhecido que sua energia cinética será dada pela expressão:
 
 $$
 \begin{align*}
@@ -224,7 +236,7 @@ $$
 \end{align*}
 $$
 
-Perceba que esta é a escrita matricial de uma forma quadrática.
+</aside>
 
 <aside class="proposition">
 

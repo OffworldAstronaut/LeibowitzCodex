@@ -2,11 +2,12 @@
 
 # Introdução 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>.
+A elegância do estudo dos autovalores e dos autovetores na álgebra linear está em como uma definição diminuta produz consequências titânicas. Estes objetos permeiam as razões fundamentais de muitas características das transformações lineares e, consequentemente, dos sistemas modelados por elas. Da mecânica clássica até a física quântica e diversos outros tópicos, eles estão presentes.
 
 # Pré-requisitos 
 
-- Transformações lineares; 
+- <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>;
+- <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">Transformações lineares</a>; 
 
 # Autovalores e autovetores
 
@@ -22,11 +23,17 @@ Seja $U$ um espaço vetorial sobre um corpo $K$ e seja $T \in L(U)$. Um vetor $u
 
 Podemos ainda analisar essa definição sob o ponto de vista matricial.
 
+<aside class="definition" data-title="Autovalores e autovetores (def. alternativa)">
+
 Considere uma matriz $A$ de ordem $n$, representando um operador linear em $U$. Sendo $\lambda \in \mathbb{R}$ um escalar e $u \in U$ um vetor não-nulo, dizemos que $\lambda$ é um <b>autovalor</b> de $A$ e $u$ é um <b>autovetor</b> de $A$ caso estes satisfaçam 
 
 $$
 Au = \lambda u \iff (A - \lambda I)u = o
 $$
+
+</aside>
+
+<aside class="definition" data-title="Autoespaço associado">
 
 Essa equivalência nos mostra que, dado um certo valor $\lambda$, o conjunto formado por todos os autovetores (e o vetor nulo) é precisamente o núcleo do operador $(A - \lambda I)$. Esse conjunto é denominado <b>autoespaço</b> de $A$ <b>associado com $\lambda$</b> (ou então <b>subespaço próprio de $\lambda$</b>).
 
@@ -38,15 +45,21 @@ $$
 
 Além disso, todos os possíveis pares $(\lambda, u)$ são chamados <b>autopares</b> de $A$.
 
-Tomando o determinante dessa matriz, obtemos um polinômio em $\lambda$ de grau $n$, o <b>polinômio característico</b> da matriz $A$. 
+</aside>
+
+<aside class="definition" data-title="Polinômio característico">
+
+Definimos o <b>polinômio característico</b> da matriz $A_{n \times n}$ como um polinômio em $\lambda$ de grau $n$ de tal forma que
 
 $$
 \det{(A - \lambda I)} = p_A(\lambda) = (-1)^n \lambda^n + ... + \det{A}
 $$
 
+</aside>
+
 As raízes desse polinômio são os autovalores de $A$ (demonstrado abaixo). Além disso, como matrizes semelhantes representam o mesmo operador sobre bases diferentes, convém mencionar o polinômio característico <b>de uma matriz</b>, sem referir à sua base, como feito acima. Essa propriedade será demonstrada adiante.
 
-<aside class="theorem">
+<aside class="theorem" data-title="Autovalores como raízes do polinômio característico">
 
 Os autovalores de $A$ são as raízes do polinômio característico.
 
@@ -132,7 +145,11 @@ $$
 \end{align*}
 $$
 
-Como queríamos demonstrar. O que este resultado nos diz em termos práticos é que, caso tenhamos uma matriz $B$ que seja um polinômio de $A$, cada autovalor $\lambda$ de $A$ terá um escalar correspondente $\lambda' = q(\lambda)$ autovalor de $B$. 
+</aside>
+
+<aside class="remark">
+
+O que este resultado nos diz em termos práticos é que, caso tenhamos uma matriz $B$ que seja um polinômio de $A$, cada autovalor $\lambda$ de $A$ terá um escalar correspondente $\lambda' = q(\lambda)$ autovalor de $B$. 
 
 </aside>
 
@@ -155,7 +172,7 @@ $$
 \end{align*}
 $$
 
-Como queríamos demonstrar. Note que $\lambda \neq 0$.
+Note que $\lambda \neq 0$.
 
 </aside>
 
@@ -169,7 +186,11 @@ Uma matriz $A$ é não singular se, e somente se, todos os seus autovalores fore
 
 ## Multiplicidade algébrica e geométrica 
 
+<aside class="definition" data-title="Multiplicidades algébrica e geométrica">
+
 Definimos a <b>multiplicidade algébrica</b> de um autovalor $\lambda$ como sendo a quantidade de vezes que este é raiz do polinômio característico. Por sua vez, a <b>multiplicidade geométrica</b> de $\lambda$ é a dimensão do subespaço $S_\lambda$. 
+
+</aside>
 
 <aside class="example" data-title="Multiplicidades algébrica e geométrica">
 
@@ -232,6 +253,8 @@ Logo, temos que a dimensão do subespaço $V(1)$ é 1 e, portanto, multiplicidad
 </aside>
 
 ## Diagonalizando operadores
+
+<aside class="definition" data-title="Operador diagonalizável">
 
 Dado um espaço vetorial $U$ sobre um corpo qualquer $K$, considere um operador $A \in L(U)$. Dizemos que $A$ é <b>diagonalizável</b> se existe uma base $B$ na qual a matriz $(A)_B$ é uma matriz diagonal. Com efeito, essa base $B$ é formada por autovetores do operador $A$.
 
@@ -472,7 +495,7 @@ ao longo da diagonal principal. Fora dessas regiões, todos os elementos são nu
 
 ## Problemas 
 
-<aside class="exercise">
+<aside class="exercise" data-title="Problema 1">
 
 Considere a seguinte matriz: 
 
@@ -488,7 +511,7 @@ Determine os autovalores de $A$ e seus autovetores associados, além de todos os
 
 </aside>
 
-<aside class="exercise">
+<aside class="exercise" data-title="Problema 2">
 
 Seja $T: P_2 \to P_2$ o operador linear dado por $T(p(x)) = xp'(x) + p(1)$. Denotamos por $P_2$ o espaço vetorial dos polinômios reais de grau $\le 2$. 
 
@@ -498,7 +521,7 @@ Os polinômios característicos são os mesmos? Por quê?
 
 </aside>
 
-<aside class="exercise">
+<aside class="exercise" data-title="Problema 3">
 
 Seja $A = \begin{pmatrix}1 & 0 \\ 0 & 2\end{pmatrix}$ e defina $T: M_2(\mathbb{R}) \to M_2(\mathbb{R})$ por $T(X) = AX - XA$.
 
@@ -516,25 +539,25 @@ Para $k \in \mathbb{R}$, seja $B_k = \begin{pmatrix}1 & k \\ 1 & 1\end{pmatrix}$
 
 ## Soluções 
 
-<aside class="exercise" data-title="Problema 1">
+<aside class="solution" data-title="Problema 1">
 
 <i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
-<aside class="exercise" data-title="Problema 2">
+<aside class="solution" data-title="Problema 2">
 
 <i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
-<aside class="exercise" data-title="Problema 3">
+<aside class="solution" data-title="Problema 3">
 
 <i>Esta solução ainda não foi escrita...</i>
 
 </aside>
 
-<aside class="exercise" data-title="Problema 4">
+<aside class="solution" data-title="Problema 4">
 
 <i>Esta solução ainda não foi escrita...</i>
 

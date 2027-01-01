@@ -2,11 +2,15 @@
 
 # Introdução 
 
-Este manuscrito encontra-se em estágio consideravel de evolução. Entretanto, este está <b>em reforma</b>.
+Este manuscrito dá início à série de documentos sobre a álgebra linear. Podemos dar uma curta motivação nessa introdução ao estudo desta grande área da matemática por uma constatação muito simples: a álgebra linear é uma excelente ferramenta. 
+
+Muitos sistemas físicos e algoritmos computacionais só possuem formulações ou descrições eficazes pelo uso da álgebra linear — especialmente em combinação com o cálculo infinitesimal. 
+
+Nossa jornada por essa grande área da matemática inicia-se pelos sistemas lineares. Este manuscrito pretende cobrir todos os conceitos básicos necessários para que o aprendiz avance tranquilamente pelas próximas etapas do curso.
 
 # Pré-requisitos 
 
-- Não foram identificados pré-requisitos para este manuscrito;
+- <a href="/books/scholarium/princmath/sets.html">Conjuntos</a>;
 
 # Sistemas lineares
 

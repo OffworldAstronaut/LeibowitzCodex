@@ -1,3 +1,27 @@
+:root {
+    --liturgical-accent: var(--border);
+}
+
+:root[data-liturgical-color="viridis"] {
+    --liturgical-accent: light-dark(#496344, #93ad83);
+}
+
+:root[data-liturgical-color="violaceus"] {
+    --liturgical-accent: light-dark(#67447d, #b49ac9);
+}
+
+:root[data-liturgical-color="albus"] {
+    --liturgical-accent: light-dark(#94702e, #e8d6a5);
+}
+
+:root[data-liturgical-color="ruber"] {
+    --liturgical-accent: light-dark(#922f32, #d87979);
+}
+
+:root[data-liturgical-color="rosaceus"] {
+    --liturgical-accent: light-dark(#a45f78, #d99baf);
+}
+
 
 body.manuscript {
   color-scheme: light;
@@ -19,6 +43,7 @@ body.manuscript {
   color: var(--text);
   min-height: 100vh;
 }
+
 body.manuscript.dark {
   color-scheme: dark;
   --bg: #171410;
@@ -53,7 +78,7 @@ body.manuscript.dark {
   font-variant: small-caps;
   font-size: .83em;
   letter-spacing: .13em;
-  color: var(--text-muted);
+  color: var(--liturgical-accent);
   margin: 0 0 24px;
 }
 .manuscript header h1 {
@@ -69,7 +94,7 @@ body.manuscript.dark {
 .manuscript header h1::after {
   content: "✣";
   display: block;
-  color: var(--manuscript-gold);
+  color: var(--liturgical-accent);
   font-size: .47em;
   line-height: 1;
   margin-top: 21px;
@@ -99,7 +124,7 @@ body.manuscript.dark {
   text-align: left;
   line-height: 1.75;
 }
-/* Preserve the existing <aside> wrappers, without the academic callout box. */
+
 .manuscript .book-content > aside {
   box-sizing: border-box;
   min-width: 0;
@@ -138,9 +163,10 @@ body.manuscript.dark {
   padding: 0;
   text-shadow: none;
 }
+
 .manuscript .book-content > aside:first-of-type > p:first-of-type:not(:has(img))::first-letter {
   float: left;
-  color: var(--manuscript-gold);
+  color: var(--liturgical-accent);
   font-size: 4.1em;
   font-weight: 400;
   line-height: .82;

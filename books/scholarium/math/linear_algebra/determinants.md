@@ -2,13 +2,14 @@
 
 # Introdução
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este está <b>em reforma</b>. 
+O conceito de <b>determinantes</b> prova sua importância principalmente no auxílio da determinação de soluções para sistemas lineares especiais (os <i>sistemas de Cramer</i>, vistos adiante) além de diversos outros contextos, especialmente geométricos ou sobre transformações lineares em razão da formulação matricial alternativa da álgebra linear.
 
 # Pré-requisitos
 
-- Permutações;
-- Sequências;
-- Sistemas lineares; 
+- <a href="/books/scholarium/princmath/probability_statistics/permutations.html" target="_blank">Permutações</a>;
+- <a href="/books/scholarium/math/calculus_two/sequences.html" target="_blank">Sequências</a>;
+- <a href="/books/scholarium/math/linear_algebra/lsystems.html" target="_blank">Sistemas lineares</a>; 
+- <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>;
 
 # Permutações
 
@@ -24,7 +25,13 @@ $$
 
 # Produtos elementares 
 
-Considere agora uma matriz quadrada $A$ de ordem $n$. Dizemos que um <b>produto elementar</b> de $A$ é um produto onde cada fator pertence a uma linha ou a uma coluna única, isto é, não pertencem ao mesmo produto elementar elementos da mesma linha ou coluna — só há um elemento da linha 1, um elemento da linha 2, um elemento da coluna 1 e assim por diante. 
+Considere agora uma matriz quadrada $A$ de ordem $n$. 
+
+<aside class="definition" data-title="Produto elementar">
+
+Dizemos que um <b>produto elementar</b> de $A$ é um produto onde cada fator pertence a uma linha ou a uma coluna única, isto é, não pertencem ao mesmo produto elementar elementos da mesma linha ou coluna — só há um elemento da linha 1, um elemento da linha 2, um elemento da coluna 1 e assim por diante. 
+
+</aside>
 
 Uma observação interessante que pode ser feita é que como cada produto deve ter $n$ fatores, com cada um sendo de uma linha diferente, é possível escrever um produto elementar da forma 
 
@@ -38,6 +45,8 @@ Quando associamos ao produto elementar o sinal da permutação, realizamos um <b
 
 # Determinantes
 
+<aside class="definition" data-title="Determinante de uma matriz">
+
 Dada uma matriz quadrada $A$ de ordem $n$ e o conjunto $\triangle$ formado por todas as permutações de $(1, 2, ..., n)$, definimos por <b>determinante</b> (e denotamos por $\det$) a função que associa a matriz $A$ a um número real $\det{A}$. Esse número é obtido pelo somatório de todos os produtos elementares de $A$ com sinal, isto é, 
 
 $$
@@ -46,9 +55,13 @@ $$
 
 Alternativamente, podemos denotar $\det{A}$ como $|A|$. 
 
-## Matrizes 2x2 
+</aside>
 
-O caso mais simples para o cálculo de um determinante é o de matrizes quadradas de ordem 2. Por exemplo, considere a matriz 
+O caso mais simples para o cálculo de um determinante é o de matrizes de ordem 2.
+
+<aside class="example" data-title="Determinante de matriz de ordem 2">
+
+Considere a matriz 
 
 $$
 \begin{pmatrix}
@@ -80,60 +93,26 @@ $$
 \det{A} = a_{11}a_{22} - a_{12}a_{21}
 $$
 
+</aside>
+
 # Propriedades
 
 A função determinante possui algumas propriedades notáveis. São elas: 
 
-<table><tbody>
-  <tr>
-    <td>1</td>
-    <td>O determinante de uma matriz é igual ao determinante de sua transposta, isto é, $\det{A} = \det{A^T}$;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>O determinante de uma matriz diagonal, ou de uma matriz triangular, é o produto dos elementos de sua diagonal principal;</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Caso uma matriz possua uma linha ou coluna nula, seu determinante é nulo;</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Caso uma matriz possua linhas ou colunas proporcionais, seu determinante é nulo;</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td>Permutar duas linhas de uma matriz $A$ inverte o sinal de seu determinante;</td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td>Multiplicar uma única linha por um escalar $\alpha$ multiplica seu determinante por $\alpha$;</td>
-  </tr>
-  <tr>
-    <td>7</td>
-    <td>Somar um múltiplo não nulo de uma linha em outra não altera o determinante da matriz;</td>
-  </tr>
-  <tr>
-    <td>8</td>
-    <td>Uma matriz quadrada possui inversa se, e somente se, seu determinante for não-nulo;</td>
-  </tr>
-  <tr>
-    <td>9</td>
-    <td>O determinante da matriz elementar que representa a permuta duas linhas é igual a -1;</td>
-  </tr>
-  <tr>
-    <td>10</td>
-    <td>O determinante da matriz elementar que representa o produto de uma linha por um escalar $\alpha \neq 0$ é igual a $\alpha$;</td>
-  </tr>
-  <tr>
-    <td>11</td>
-    <td>O determinante da matriz elementar que representa a operação de somar um múltiplo não nulo de uma linha em outra é igual a 1;</td>
-  </tr>
-  <tr>
-    <td>12</td>
-    <td>O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes.</td>
-  </tr>
-</tbody></table>
+| | |
+| :--- | :--- |
+| 1 | O determinante de uma matriz é igual ao determinante de sua transposta, isto é, $\det{A} = \det{A^T}$; |
+| 2 | O determinante de uma matriz diagonal, ou de uma matriz triangular, é o produto dos elementos de sua diagonal principal; |
+| 3 | Caso uma matriz possua uma linha ou coluna nula, seu determinante é nulo; |
+| 4 | Caso uma matriz possua linhas ou colunas proporcionais, seu determinante é nulo; |
+| 5 | Permutar duas linhas de uma matriz $A$ inverte o sinal de seu determinante; |
+| 6 | Multiplicar uma única linha por um escalar $\alpha$ multiplica seu determinante por $\alpha$; |
+| 7 | Somar um múltiplo não nulo de uma linha em outra não altera o determinante da matriz; |
+| 8 | Uma matriz quadrada possui inversa se, e somente se, seu determinante for não-nulo; |
+| 9 | O determinante da matriz elementar que representa a permuta duas linhas é igual a -1; |
+| 10 | O determinante da matriz elementar que representa o produto de uma linha por um escalar $\alpha \neq 0$ é igual a $\alpha$; |
+| 11 | O determinante da matriz elementar que representa a operação de somar um múltiplo não nulo de uma linha em outra é igual a 1; |
+| 12 | O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes. |
 
 <aside class="proposition">
 
@@ -195,7 +174,7 @@ $$
 
 <aside class="theorem" data-title="Determinante de uma matriz transposta">
 
-<b>Teorema</b> — Seja $A$ uma matriz de ordem $n$ e $A^T$ sua transposta. Logo, $\det{A} = \det{A^T}$.
+Seja $A$ uma matriz de ordem $n$ e $A^T$ sua transposta. Logo, $\det{A} = \det{A^T}$.
 
 </aside>
 
@@ -314,13 +293,15 @@ Além disso, a oitava propriedade é possívelmente uma das mais importantes da 
 
 De fato, ao escalonarmos um <a href="/books/scholarium/math/linear_algebra/lsystems.html" target="_blank">sistema linear de Cramer</a> com $n$ equações, vemos que sua matriz de coeficientes é a matriz identidade, $I_n$. Como esta matriz é escalonada por meio da multiplicação da matriz de coeficientes original por diversas matrizes elementares, sabemos que o determinante da matriz original é não-nulo, pois os determinantes das matrizes elementares são sempre não-nulos e a matriz identidade possui $\det{I_n} = 1$.
 
-Além disso, da ligação entre sistemas lineares e determinantes é imprescindível discorrer um pouco sobre a regra de Cramer, e para falar sobre a regra de Cramer, é necessário explorar os conceitos de cofator e matriz adjunta. 
+# Calculando determinantes
+
+Da ligação entre sistemas lineares e determinantes é imprescindível discorrer um pouco sobre a regra de Cramer, e para falar sobre a regra de Cramer, é necessário explorar os conceitos de cofator e matriz adjunta. 
 
 É crucial saber como podemos calcular determinantes de matrizes de qualquer ordem $n$.
 
-# Calculando determinantes
+## Expansão por cofatores
 
-## Cofatores
+<aside class="theorem" data-title="Expansão por cofatores">
 
 Dada uma matriz $A \in M_{n \times n} (\mathbb{R})$ temos que seu determinante pode ser calculado por meio do somatório 
 
@@ -328,7 +309,9 @@ $$
 \det{A} = \sum_{i = 1}^n a_{ij} A_{ij}
 $$
 
-com cada $A_{ij}$ sendo igual ao determinante da matriz de ordem $n - 1$ criada ao eliminarmos a i-ésima linha e a j-ésima coluna de $A$, multiplicado por $(-1)^{i+j}$. Algebricamente, podemos escrever 
+com cada <b>cofator</i> $A_{ij}$ sendo igual ao determinante da matriz de ordem $n - 1$ criada ao eliminarmos a i-ésima linha e a j-ésima coluna de $A$, multiplicado por $(-1)^{i+j}$. 
+
+Algebricamente, podemos escrever 
 
 $$
 A_{ij} = |M_{ij}| \cdot (-1)^{i+j}
@@ -336,11 +319,17 @@ $$
 
 com $M_{ij}$ sendo a <b>matriz menor</b> obtida de $A$ ao eliminar a linha $i$ e a coluna $j$. 
 
-Como podemos utilizar esta forma de cálculo de determinante para qualquer $n \ge 1$, a <b>expansão por cofatores</b>, é um excelente caminho para o cálculo de determinantes de forma algorítmica. 
+Como podemos utilizar esta forma de cálculo de determinante para qualquer $n \ge 1$, a <b>expansão por cofatores</b> (também conhecida por <b>expansão de Laplace</b>), é um excelente caminho para o cálculo de determinantes de forma algorítmica. 
+
+</aside>
 
 ## Redução a uma matriz triangular
 
-Pelas propriedades (2), (9), (10), (11) e (12) é possível ainda definir um outro método para o cálculo de determinantes de uma matriz. Caso possamos reduzir uma matriz $A$ por meio de operações elementares a uma matriz $A'$ diagonal, saberemos que 
+Pelas propriedades (2), (9), (10), (11) e (12) é possível ainda definir um outro método para o cálculo de determinantes de uma matriz.
+
+<aside class="theorem" data-title="Redução a uma matriz triangular">
+
+Caso possamos reduzir uma matriz $A$ por meio de operações elementares a uma matriz $A'$ diagonal, saberemos que 
 
 $$
 \begin{align*}
@@ -357,9 +346,13 @@ $$
 
 como $\det{A'}$ é facilmente calculado e os determinantes das matrizes elementares são conhecidos, basta efetuar a razão para encontrar $\det{A}$. 
 
+</aside>
+
 ## Regra de Sarrus
 
-Para matrizes quadradas de ordem 3, uma forma rápida para o cálculo de seus determinantes existem, a <b>regra de Sarrus</b>, nomeada em homenagem ao matemático francês Pierre Fréderic Sarrus. 
+Para matrizes quadradas de ordem 3, uma forma rápida para o cálculo de seus determinantes existem, a <b>regra de Sarrus</b>, nomeada em homenagem ao matemático francês Pierre Fréderic Sarrus (1798 — 1861). 
+
+<aside class="proposition" data-title="Regra de Sarrus">
 
 Para calcular o determinante de uma matriz quadrada de ordem 3, da forma
 
@@ -396,9 +389,13 @@ $$
 
 esse determinismo permite uma rápida implementação em algoritmo, evitando todos os trabalhos com cofatores, por exemplo. 
 
+</aside>
+
 ## Método de Chió 
 
-O <b>método de Chió</b>, também conhecido por <b>regra de Chió</b>, nomeado em homenagem ao matemático e político italiano Felice Chió (1813-1871), é um método para calcular determinantes de matrizes de ordem $n$. 
+O <b>método de Chió</b>, também conhecido por <b>regra de Chió</b>, nomeado em homenagem ao matemático e político italiano Felice Chió (1813 — 1871), é um método para calcular determinantes de matrizes de ordem $n$. 
+
+<aside class="proposition" data-title="Método de Chió">
 
 Dada uma matriz $A$ qualquer de ordem $n$, devemos construir uma outra matriz $B = [b_{ij}]$ de ordem $n-1$ de forma que 
 
@@ -480,9 +477,13 @@ $$
 \end{vmatrix}
 $$
 
+</aside>
+
 Este método é útil para a simplificação de matrizes volumosas em diversos determinantes de matriz de ordem 2, cujo cálculo é consideravelmente mais direto.
 
 # Matrizes adjuntas
+
+<aside class="definition" data-title="Matriz adjunta">
 
 Dada uma matriz $A \in M_{n \times n} (\mathbb{R})$ de entradas $(a_{ij})$, com o cofator do elemento $(a_{ij})$ denotado por $(c_{ij})$, temos que a matriz 
 
@@ -504,6 +505,9 @@ $$
 $$
 
 isto é, a transposta da matriz dos cofatores de $A$, é chamada <b>adjunta de $A$</b>. 
+
+</aside>
+
 Curiosamente, temos que vale sempre a igualdade 
 
 $$
@@ -524,11 +528,15 @@ $$
 
 ## Regra de Cramer
 
-Agora, munidos com esses novos conceitos, podemos nos debruçar sobre a Regra de Cramer. Foi visto anteriormente que um sistema de Cramer, em sua forma matricial $AX = B$ possui como solução a matriz $X = A^{-1}B$. Levando em conta o resultado do teorema anterior, podemos concluir que 
+Agora, munidos com esses novos conceitos, podemos nos debruçar sobre a <b>regra de Cramer</b>. Foi visto anteriormente que um sistema de Cramer, em sua forma matricial $AX = B$ possui como solução a matriz $X = A^{-1}B$. Levando em conta o resultado do teorema anterior, podemos concluir que 
+
+<aside class="proposition" data-title="Regra de Cramer">
 
 $$
 X = \left(\dfrac{1}{\det{A}} \text{Adj}(A)\right)B
 $$
+
+</aside>
 
 # Exercícios
 

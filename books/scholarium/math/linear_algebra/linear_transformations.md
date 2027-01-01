@@ -2,28 +2,44 @@
 
 # Introdução 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este também encontra-se <b>em reforma</b>> 
+Da mesma forma que, ao estudar conjuntos logo nos preocupamos com as relações especiais entre eles denominadas <b>funções</b>, ao estudar espaços vetoriais (que também são conjuntos) logo nos preocupamos com as relações especiais entre eles chamadas <b>transformações lineares</b>. 
+
+Embora este manuscrito tenha seu início nos conhecimentos básicos, é interessante e recomendado para o leitor estar familiarizado com conjuntos, funções, espaços vetoriais e matrizes antes de prosseguir. Esperamos transmitir o essencial sobre o tema nas linhas seguintes.
 
 # Pré-requisitos 
 
-- Espaços vetoriais;
-- Funções; 
+- <a href="/books/scholarium/princmath/sets.html" target="_blank">Conjuntos</a>; 
+- Funções;
+- <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>;
+- <a href="/books/scholarium/math/linear_algebra/vector_spaces.html" target="_blank">Espaços vetoriais</a>;
 
 # Funções
 
-Antes de definirmos o que são transformações lineares, talvez seja interessante revisitar algumas definições importantes sobre funções. 
+Antes de definirmos o que são transformações lineares, talvez seja interessante revisitar algumas definições importantes sobre <b>funções</b>. 
 
-Dados dois conjuntos $U$ e $V$, dizemos que $F: U \to V$ é uma função (ou aplicação) se existe um único elemento de $V$ correspondente para cada elemento de $U$, com essa relação sendo $F$. Aos elementos $v \in V$ associados a um certo $u \in U$, estes podem ser escritos pela notação $F(u)$. 
+<aside class="definition" data-title="Função">
+
+Dados dois conjuntos $U$ e $V$, dizemos que $F: U \to V$ é uma <b>função</b> (ou <b>aplicação</b>) se existe um único elemento de $V$ correspondente para cada elemento de $U$, com essa relação sendo $F$. Aos elementos $v \in V$ associados a um certo $u \in U$, estes podem ser escritos pela notação $F(u)$. 
 
 Nessas condições, chamamos os conjuntos $U$ e $V$ de <b>domínio</b> e <b>contradomínio</b> de $F$, respectivamente. Ao subconjunto de $V$ formado por todos os $F(u)$ dá-se o nome <b>imagem</b> de $F$, geralmente denotada por $\Im(F)$. 
 
-As funções podem ser classificadas entre <b>injetoras</b>, <b>sobrejetoras</b> e <b>bijetoras</b>. Dizemos que uma função é injetora se $\forall u_1, u_2 \in U, F(u_1) = F(u_2) \implies u_1 = u_2$. Isto é, uma função $F$ é injetora se, para qualquer elemento escolhido no domínio, há um elemento único correspondente no conjunto imagem. 
+</aside>
 
-Uma função é classificada como sobrejetora se, e somente se, $\Im(F) = V$. Ou seja, se todo elemento do conjunto imagem de $F$ está contido em $V$ e vice-versa. 
+As funções podem ser classificadas entre <b>injetoras</b>, <b>sobrejetoras</b> e <b>bijetoras</b>. 
 
-Por fim, uma função é classificada como bijetora se esta é simultaneamente injetora e sobrejetora. 
+<aside class="definition" data-title="Injetividade, sobrejetividade e bijetividade">
+
+Dizemos que uma função é injetora se $\forall u_1, u_2 \in U, F(u_1) = F(u_2) \implies u_1 = u_2$. Isto é, uma função $F$ é injetora se, para qualquer elemento escolhido no domínio, há um elemento único correspondente no conjunto imagem. 
+
+Uma função é classificada como <b>sobrejetora</b> se, e somente se, $\Im(F) = V$. Ou seja, se todo elemento do conjunto imagem de $F$ está contido em $V$ e vice-versa. 
+
+Por fim, uma função é classificada como <b>bijetora</b> se esta é <i>simultaneamente</i> injetora e sobrejetora. 
+
+</aside>
 
 # Transformações lineares
+
+<aside class="definition" data-title="Transformação linear">
 
 Dizemos que uma certa função $F: U \to V$, com $U$ e $V$ sendo espaços vetoriais, é uma <b>transformação linear</b> de $U$ em $V$ se vale 
 
@@ -36,7 +52,13 @@ $$
 
 Em especial, quando $U = V$, esta função recebe o nome de <b>operador linear</b>.
 
-Desta definição e das noções anteriores sobre espaços vetoriais decorrem algumas propriedades. Dentre elas, podemos listar que 
+</aside>
+
+Desta definição e das noções anteriores sobre espaços vetoriais decorrem algumas propriedades. 
+
+<aside class="proposition" data-title="Propriedades de transformações lineares">
+
+Dada uma transformação linear qualquer, é válido que:
 
 $$
 \begin{align*}
@@ -49,6 +71,8 @@ $$
 $$
 
 Isto é — da primeira afirmação para a última —, vale que uma transformação linear leva o vetor nulo de um espaço ao vetor nulo de outro espaço; que uma transformação linear de um oposto leva ao oposto da transformação linear do vetor; que a transformação linear da diferença entre dois vetores é a diferença das transformações lineares de cada vetor; que uma transformação linear leva de subespaço em subespaço e que, finalmente, a imagem da combinação linear de $n$ vetores é a combinação linear das imagens de $n$ vetores.
+
+</aside>
 
 <aside class="proof" data-title="Primeira propriedade">
 
@@ -95,7 +119,7 @@ A primeira condição é evidentemente satisfeita pela primeira propriedade. A s
 
 <aside class="proof" data-title="Quinta propriedade">
 
-<b>Demonstração (quinta propriedade)</b> — Esta propriedade é consequência direta das condições básicas para uma aplicação ser uma transformação linear. 
+Esta propriedade é consequência direta das condições básicas para uma aplicação ser uma transformação linear. 
 
 $$
 \begin{align*}
@@ -241,7 +265,7 @@ $$
 \dim{U} - \dim{V} \le \dim{Z}
 $$
 
-é a única condição necessária para que um subespaço $Z$ seja o núcleo de alguma transformação linear de $U$ em $V$. Com efeito, podemos resumir essas investigações num terceiro teorema. 
+é a única condição necessária para que um subespaço $Z$ seja o núcleo de alguma transformação linear de $U$ em $V$. Podemos resumir essas investigações num terceiro resultado. 
 
 <aside class="proposition">
 
@@ -251,39 +275,78 @@ Sejam $U$ e $V$ espaços vetoriais de dimensão finita. Um subespaço $Z$ de $U$
 
 ## Isomorfismo e automorfismo
 
+<aside class="definition" data-title="Isomorfismo">
+
 Um <b>isomorfismo</b> de $U$ em $V$ é uma transformação linear $F: U \to V$ tal que $F$ seja bijetora. Se $F: U \to U$ for bijetora, dizemos que $F$ é um <b>automorfismo</b> em $U$. 
 
-Desta definição decorrem duas importantes propriedades. Em primeiro lugar, se $F$ é um isomorfismo de $U$ em $V$, então $F^{-1}: V \to U$ também é um isomorfismo (de $V$ em $U$), denominado <b>isomorfismo inverso</b> de $F$. Além disso, dizemos de $U$ e $V$ são espaços <b>isomorfos</b> entre si. 
+</aside>
 
-Por fim, dados dois espaços de dimensão finita $U$ e $V$, temos que estes são isomorfos se, e somente se, $\dim{U} = \dim{V}$.
+Desta definição decorrem duas importantes propriedades. 
+
+<aside class="proposition" data-title="Isomorfismo inverso">
+
+Se $F$ é um isomorfismo de $U$ em $V$, então $F^{-1}: V \to U$ também é um isomorfismo (de $V$ em $U$), denominado <b>isomorfismo inverso</b> de $F$. Além disso, dizemos de $U$ e $V$ são espaços <b>isomorfos</b> entre si. 
+
+</aside>
+
+<aside class="proposition" data-title="Isomorfismo e dimensão">
+
+Dados dois espaços de dimensão finita $U$ e $V$, temos que estes são isomorfos se, e somente se, $\dim{U} = \dim{V}$.
+
+</aside>
 
 # Operações com transformações lineares
 
-Algo interessante é que podemos realizar operações lineares para formar novas transformações lineares. Nesta seção iniciaremos a utilização de $L(U,V)$ para denotador o conjunto de todas as transformações lineares que levam de $U$ em $V$. Dessa forma, dados $F, G \in L(U,V)$, definimos a <b>soma</b> $F + G$, denotada por $F+G: U \to V$, da forma 
+Algo interessante é que podemos realizar operações para formar novas transformações lineares. Nesta seção iniciaremos a utilização de $L(U,V)$ para denotador o conjunto de todas as transformações lineares que levam de $U$ em $V$.
+
+<aside class="definition" data-title="Soma de transformações lineares">
+Dados $F, G \in L(U,V)$, definimos a <b>soma</b> $F + G$, denotada por $F+G: U \to V$, da forma 
 
 $$
 (F+G)(u)=F(u)+G(u), \forall u \in U
 $$
 
-Esta soma é comutativa, associativa e possui elemento neutro. Além disso, podemos afirmar a existência da <b>transformação oposta</b> $(-F)$ tal que $F + (-F) = 0$. 
+</aside>
 
-Podemos ainda definir uma <b>multiplicação por escalar</b> entre $F \in L(U,V)$ e um $\alpha \in \mathbb{R}$. O produto $\alpha F: U \to V$  é definido por 
+<aside class="proposition" data-title="Propriedades da adição entre transformações lineares">
+
+A adição entre transformações lineares é comutativa, associativa e possui elemento neutro. Além disso, podemos afirmar a existência da <b>transformação oposta</b> $(-F)$ tal que $F + (-F) = 0$. 
+
+</aside>
+
+<aside class="definition" data-title="Produto por escalar">
+
+O produto $\alpha F: U \to V$, com $\alpha \in \mathbb{R}$, é definido por 
 
 $$
 (\alpha F)(u) = \alpha F(u), \forall u \in U
 $$
 
-possuindo as propriedades de associatividade, distributividade relativa à adição, distributividade relativa à adição de escalares e a existência de elemento neutro. 
+</aside>
 
-Dadas estas verificações, temos que $L(U, V)$ é um espaço vetorial sobre $\mathbb{R}$. 
+<aside class="proposition" data-title="Propriedades do produto entre uma transformação linear e um escalar">
 
-Podemos definir ainda a <b>transformação composta</b> de $F$ e $G$ (denotada por $G \circ F: U \to W$) como 
+O produto entre uma transformação linear e um escalar goza das propriedades de associatividade, distributividade relativa à adição, distributividade relativa à adição de escalares e a existência de elemento neutro. 
+
+</aside>
+
+<aside class="corollary">
+
+O conjunto $L(U, V)$ é um espaço vetorial sobre $\mathbb{R}$. 
+
+</aside>
+
+<aside class="definition" data-title="Transformação linear composta">
+
+Dada a existência de três espaços vetoriais sobre $\mathbb{R}$ — $U$, $V$ e $W$ — tanto como a existência das transformações lineares $F: U \to V$ e $G: V \to W$, definimos a <b>transformação composta</b> de $F$ e $G$ (denotada por $G \circ F: U \to W$) como 
 
 $$
 (G \circ F)(u) = G(F(u)), \forall u \in U
 $$
 
-Note que para esta transformação estar definida, é necessária a existência de três espaços vetoriais sobre $\mathbb{R}$ — $U$, $V$ e $W$ — tanto como a existência das transformações lineares $F: U \to V$ e $G: V \to W$. 
+</aside>
+
+<aside class="proposition" data-title="Caso particular em que $U=V=W$">
 
 No caso especial em que $U = V = W$, essa transformação composta se torna uma operação do conjunto $L(U)$, o conjunto de todos os operadores lineares do espaço $U$. Essa operação é associativa, distributiva e admite elemento neutro (chamado <b>operador idêntico</b> ou <b> operador identidade</b>), valendo as relações para todo $H, G, F \in L(U)$:
 
@@ -294,6 +357,8 @@ $$
     (F+G)\circ H &= F \circ H + G \circ H
 \end{align*}
 $$
+
+</aside>
 
 # Matriz de uma transformação
 
@@ -464,6 +529,8 @@ bijetora e, portanto, um isomorfismo entre $L(U,V)$ e $M_{m \times n} (\mathbb{R
 
 ## Matriz de uma transformação composta 
 
+<aside class="proposition" data-title="Matriz de uma transformação composta">
+
 Dados três espaços vetoriais, $U$, $V$ e $W$ sobre $\mathbb{R}$ de dimensões $m$, $n$ e $p$, respectivamente, e bases $B = \{u_1, u_2, \dots, u_n\}$, $C = \{v_1, v_2, \dots, v_m\}$ e $D = \{w_1, w_2, \dots, w_p\}$, além de duas transformações lineares $F: U \to V$ e $G: V \to W$, a matriz correspondente à 
 
 $$
@@ -475,6 +542,8 @@ $$
 $$
 (G)_{C,D} \cdot (F)_{B, C}
 $$
+
+</aside>
 
 Esta igualdade pode ser verificada comparando o termo geral de $(G \circ F)_{B, D}$ com o termo geral da multiplicação das duas matrizes. 
 
@@ -505,7 +574,9 @@ $$
 
 e, portanto, $I_n$ é a matriz do operador idêntico tanto de $U$ como de $V$.
 
-Destas conclusões podemos explorar um problema interessante. Considere um espaço vetorial $U$ sobre $\mathbb{R}$ de dimensão $n$ e duas bases deste espaço, $B = \{u_1, u_2, \dots, u_n\}$ e $C = \{v_1, v_2, \dots, v_n\}$. Considere ainda um operador linear de $U$, $T$. Dado duas matrizes $(T)_B$ e $(T)_C$, como relacioná-las por meio de uma expressão? Em outras palavras, como a matriz de um operador linear modifica-se ao considerarmos uma outra base, e como podemos obtê-la? 
+Destas conclusões podemos explorar um problema interessante.
+
+Considere um espaço vetorial $U$ sobre $\mathbb{R}$ de dimensão $n$ e duas bases deste espaço, $B = \{u_1, u_2, \dots, u_n\}$ e $C = \{v_1, v_2, \dots, v_n\}$. Considere ainda um operador linear de $U$, $T$. Dado duas matrizes $(T)_B$ e $(T)_C$, como relacioná-las por meio de uma expressão? Em outras palavras, como a matriz de um operador linear modifica-se ao considerarmos uma outra base, e como podemos obtê-la? 
 
 De início, sabemos que a matriz de mudança de base de $B$ para $C$ é da forma 
 
@@ -527,11 +598,15 @@ $$
 
 ## Matrizes semelhantes 
 
+<aside class="definition" data-title="Matriz semelhante">
+
 Considere duas matrizes quadradas de ordem $n$, $P$ e $Q$. Dizemos que $P$ é <b>semelhante</b> a $Q$ se, e somente se, existe uma matriz inversível $M_{n \times n}$ de forma que seja possível afirmar
 
 $$
 P = M^{-1}QM
 $$
+
+</aside>
 
 Essa relação é importante no estudo da álgebra linear pois, caso $P$ e $Q$ sejam semelhantes, elas representam o mesmo operador linear, porém em bases diferentes. É interessante mencionar que a recíproca também é verdadeira: duas matrizes de um mesmo operador linear são semelhantes. 
 
@@ -541,11 +616,21 @@ Dessa descrição é perceptível que $M$ é a <b>matriz de mudança de base</b>
 
 Como notado no início dessa seção, é possível interpretar matrizes como transformações e transformações como matrizes. Essa bijeção nos permite introduzir conceitos como <b>núcleo</b>, <b>imagem</b>, <b>nulidade</b> e <b>posto</b> de uma dada matriz. 
 
-Na verdade, essa bijeção entre transformações lineares e matrizes é tão importante que inaugurou duas maneiras de "enxergar" a Álgebra Linear. A primeira maneira é mais algébrica, enquanto a segunda se utiliza quase em sua totalidade de uma linguagem matricial. 
+Na verdade, essa bijeção entre transformações lineares e matrizes é tão importante que inaugurou duas maneiras de "enxergar" a Álgebra Linear. A primeira maneira é mais algébrica, enquanto a segunda se utiliza quase em sua totalidade de uma linguagem matricial (cf. mencionado na introdução de <a href="/books/scholarium/math/linear_algebra/matrices.html" target="_blank">Matrizes</a>). 
 
 Assim, sendo $A$ uma matriz $m$ por $n$ — uma transformação linear de $U$ em $V$, com $\dim{U} = n$ e $\dim{V} = m$ — podemos definir a <b>imagem de $A$</b>. 
 
-A imagem de $A$ é o conjunto de todos os vetores $y$ tais que $Ax = y$, com $x \in U$. Note que essa aplicação pode ser escrita como a combinação linear das colunas da matriz $A$ (verifique!). Por exemplo, considere a transformação linear $A: \mathbb{R}^3 \mapsto \mathbb{R}^3$ dada pela matriz 
+<aside class="definition" data-title="Imagem de uma matriz">
+
+A imagem de $A$ é o conjunto de todos os vetores $y$ tais que $Ax = y$, com $x \in U$.
+
+</aside>
+
+Note que essa aplicação pode ser escrita como a combinação linear das colunas da matriz $A$ (verifique!).
+
+<aside class="example" data-title="Imagem de uma matriz">
+
+Considere a transformação linear $A: \mathbb{R}^3 \mapsto \mathbb{R}^3$ dada pela matriz 
 
 $$
 A = 
@@ -585,13 +670,25 @@ y
 z
 $$
 
-Essa percepção de que a imagem de $A$ é construída à partir da combinação linear de suas colunas nos introduz ao conceito de <b>posto</b>. O posto da matriz $A$ é a dimensão da imagem de $A$, isto é, o número de vetores-coluna de $A$ que são linearmente dependentes.
+</aside>
+
+Essa percepção de que a imagem de $A$ é construída à partir da combinação linear de suas colunas nos introduz ao conceito de <b>posto</b>.
+
+<aside class="definition" data-title="Posto">
+
+O <b>posto</b> da matriz $A$ é a dimensão da imagem de $A$, isto é, o número de vetores-coluna de $A$ que são linearmente dependentes.
+
+</aside>
 
 No exemplo acima, podemos verificar que o posto de $A$ é 2, i.e $\dim{\Im(A)}=2$, pois embora as duas últimas colunas sejam múltiplas uma da outra, estas não podem ser formadas por uma combinação linear com a primeira coluna.
 
 Embora a análise inicial seja feita pelas colunas de $A$, é possível demonstrar que a dimensão da imagem desta matriz é o número máximo de vetores linha linearmente independentes (é equivalente verificar a independência linear entre as linhas ou entre as colunas). Além disso, o posto pode ser encontrado com a ajuda de <b><a href="/books/scholarium/math/linear_algebra/determinants.html" target="_blank">determinantes</a></b>.
 
+<aside class="remark" data-title="Posto e determinantes dos menores">
+
 Relembrando o conceito de <b>menor</b> (a matriz obtida ao eliminar a i-ésima linha e a j-ésima coluna da matriz original), podemos afirmar que, para uma dada matriz $A$, seu posto é nulo se o determinante de todo menor for nulo. Caso contrário, seu posto é igual à ordem do menor de maior ordem cujo determinante é não-nulo. 
+
+</aside>
 
 Tomando novamente como exemplo a matriz do operador linear em $\mathbb{R}^3$ exposto anteriormente, podemos verificar que, embora 
 
@@ -625,17 +722,33 @@ $$
 \neq 0
 $$
 
-Um outro conceito que pode ser transportado para a linguagem de matriz é o conceito de <b>núcleo</b>. Com efeito, definimos núcleo como o conjunto de vetores $x \in U$ tais que $Ax = 0$. Isto é, $\ker{A} = \{x \in U | Ax = 0\}$. 
+Um outro conceito que pode ser transportado para a linguagem de matriz é o conceito de <b>núcleo</b>.
 
-Além disso, chamamos a dimensão do núcleo de $A$ de <b>nulidade</b> de $A$ e denotamos-a por $\text{nul }{A}$. Dessa forma, podemos novamente enunciar o <b>teorema do núcleo e da imagem</b>, visto acima, numa linguagem matricial. Assim, para uma matriz $A_{m \times n}$, 
+<aside class="definition" data-title="Núcleo de uma matriz">
+
+Definimos <b>núcleo</b> de uma matriz $A$ como o conjunto de vetores $x \in U$ tais que $Ax = 0$. Isto é, $\ker{A} = \{x \in U | Ax = 0\}$. A dimensão do núcleo de $A$ de <b>nulidade</b> de $A$ e denotamos-a por $\text{nul }{A}$.
+
+</aside>
+
+Dessa forma, podemos novamente enunciar o <b>teorema do núcleo e da imagem</b>, visto acima, numa linguagem matricial.
+
+<aside class="theorem" data-title="Teorema do núcleo e da imagem (notação matricial)">
+
+Seja uma matriz $A_{m \times n}$. Vale, portanto,
 
 $$
 \text{nul }{A} + \text{posto }{A} = n
 $$
 
-sendo comum também encontrar na forma  $$\text{null}{(A)} + \text{rank}{(A)} = n$$ 
+ou, alternativamente,
 
-De forma análoga, podemos expressar o outro teorema, que estabelece as condições mínimas para que subespaços sejam núcleos ou imagens de transformações lineares, numa linguagem matricial. 
+$$
+\text{null}{(A)} + \text{rank}{(A)} = n
+$$ 
+
+</aside>
+
+De forma análoga, podemos expressar um outro teorema, que estabelece as condições mínimas para que subespaços sejam núcleos ou imagens de transformações lineares, numa linguagem matricial. 
 
 <aside class="proposition">
 
@@ -657,9 +770,15 @@ então $W$ é a imagem de alguma matriz $A_{m \times n}$.
 
 # Espaço dual
 
+<aside class="definition" data-title="Espaço dual e funcional linear">
+
 Dado um espaço vetorial $U$ sobre $\mathbb{R}$, denominamos por <b>espaço dual</b> de $U$ (e denotamos por $U^*$) o espaço de todas as transformações lineares $F: U \to \mathbb{R}$. Dessa forma, podemos escrever $L(U, \mathbb{R}) = U^*$. Cada transformação $F \in U^*$ é chamada <b>forma linear</b> ou <b>funcional linear</b> sobre $U$. 
 
+</aside>
+
 Um exemplo interessante que nos estimula a pensar em técnicas que nos irão ajudar a validar um importante resultado é a forma geral de um funcional linear sobre $\mathbb{R}^n$. 
+
+<aside class="example" data-title="Forma geral de um funcional linear sobre o $\mathbb{R}^n$">
 
 Imagine uma forma linear $F$ sobre o $\mathbb{R}^n$. Seja então $\{e_1, e_2, \dots, e_n\}$ a <b>base canônica</b> do $\mathbb{R}^n$, isto é, 
 
@@ -682,7 +801,17 @@ $$
 
 Isto é, que uma aplicação $F$ é um funcional linear de $\mathbb{R}^n$ se, e somente se, existem escalares $k_1, \dots, k_n$ reais tais que, para todo vetor pertencente ao $\mathbb{R}^n$, a aplicação desse vetor resulte na combinação linear de suas coordenadas e dos escalares $k_1, \dots, k_n$. 
 
-Agora, o importante resultado previamente mencionado. Se $B = (u_1, \dots, u_n)$ é uma base do espaço vetorial $U$, então as aplicações $F_1, \dots, F_n$ que associam a cada $u = x_1u_1 + \dots + x_nu_n \in U$ os elementos $x_1, \dots, x_n$, respectivamente (isto é, cada $F_i$ retorna a i-ésima coordenada do vetor), constituem uma base desse espaço. Logo, se $\dim{U} = n$, então $\dim{U} = \dim{U^*} = n$.
+</aside>
+
+Agora, o importante resultado previamente mencionado.
+
+<aside class="proposition" data-title="Dimensão do espaço dual">
+
+Se $B = (u_1, \dots, u_n)$ é uma base do espaço vetorial $U$, então as aplicações $F_1, \dots, F_n$ que associam a cada $u = x_1u_1 + \dots + x_nu_n \in U$ os elementos $x_1, \dots, x_n$, respectivamente (isto é, cada $F_i$ retorna a i-ésima coordenada do vetor), constituem uma base desse espaço. Logo, se $\dim{U} = n$, então $\dim{U} = \dim{U^*} = n$.
+
+</aside>
+
+<aside class="proof">
 
 Para demonstrá-lo, vamos supor um espaço vetorial $U$ sobre $\mathbb{R}$ com um conjunto base $B = {u_1, \dots, u_n}$. Dessa forma, todo vetor $u$ é da forma $u = x_1u_1 + \dots + x_nu_n, x_i \in \mathbb{R}$. 
 
@@ -719,6 +848,10 @@ $$
 $$
 
 e, portanto, o conjunto $\{F_1, \dots, F_n\}$ é linearmente independente em $U^*$. Como este conjunto é L.I. e gera $U^*$, vemos que este é uma base do espaço dual de $U$.
+
+</aside>
+
+## Teorema da representação
 
 Quando o espaço $U$ é munido de um produto interno, o <b>teorema da representação de Riesz</b> diz que, se $U$ e portanto $U^*$ forem munidos de <a href="/books/scholarium/math/linear_algebra/internal_product.html" target="_blank">produto interno</a>, todo funcional linear $F \in U^*$ pode ser representado por um único vetor $v \in U$ pela relação
 
@@ -760,9 +893,9 @@ $$
 
 em que $^\dagger$ (lê-se "adaga") é a adjunta do vetor, que no caso de vetores $\in \mathbb{R}^n$ é equivalente a somente tomar a transposta de sua representação matricial.
 
-# Exercícios 
+# Exercícios
 
-# Problemas 
+## Problemas
 
 <aside class="exercise" data-title="Problema 1">
 
@@ -776,7 +909,7 @@ Mostre que $T$ é um isomofirsmo e determine a transformação inversa, $T^{-1}$
 
 </aside>
 
-# Soluções
+## Soluções
 
 <aside class="exercise" data-title="Solução 1">
 

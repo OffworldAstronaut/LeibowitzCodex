@@ -14,8 +14,6 @@ Se no documento anterior vimos a gênese da disciplina através da reta real, o 
 
 # Sistema de coordenadas 
 
-Ao escolher um plano formado por retas perpendiculares entre si, comumente chamadas de $x$ e $y$, e muni-lo com uma métrica, definindo uma certa distância da origem sobre as retas — intersecção das retas, denominadas eixos — como a unidade, formamos um <b>sistema de coordenadas</b> para este plano escolhido, formando um <b>plano cartesiano</b>. A construção recebe este nome em homenagem a René Descartes (1596 — 1650), filósofo e matemático francês, um dos fundadores da geometria analítica. 
-
 <div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0e/Cartesian-coordinate-system.svg)
@@ -24,15 +22,10 @@ Ao escolher um plano formado por retas perpendiculares entre si, comumente chama
 
 </div>
 
+Ao escolher um plano formado por retas perpendiculares entre si, comumente chamadas de $x$ e $y$, e muni-lo com uma métrica, definindo uma certa distância da origem sobre as retas — intersecção das retas, denominadas eixos — como a unidade, formamos um <b>sistema de coordenadas</b> para este plano escolhido, formando um <b>plano cartesiano</b>. A construção recebe este nome em homenagem a René Descartes (1596 — 1650), filósofo e matemático francês, um dos fundadores da geometria analítica. 
+
 A partir dos números $x$ e $y$, chamados de <b>coordenadas</b>, é possível construir duas retas cuja intersecção é um ponto $P$ no plano construído. Representando $P = (x,y)$, formamos uma 
 correspondência entre os padres ordenados dos números reais — cujo conjunto é o $\mathbb{R}^2$ — e os pontos do plano. 
-
-Dados dois pontos $P(x_2,y_2)$ e $Q(x_2,y_2)$, é possível construir um triângulo retângulo e 
-mostrar que, por meio do Teorema de Pitágoras, a distância entre esses dois pontos escolhidos é de 
-
-$$ 
-d(P, Q) = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}
-$$
 
 <div class="wiki-thumb">
 
@@ -41,6 +34,13 @@ $$
 <i>Demonstração da distância euclidiana entre dois pontos no caso bidimensional. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Euclidean_distance_2d.svg" target="_blank">Wikimedia Commons</a>.</i>
 
 </div>
+
+Dados dois pontos $P(x_2,y_2)$ e $Q(x_2,y_2)$, é possível construir um triângulo retângulo e 
+mostrar que, por meio do Teorema de Pitágoras, a distância entre esses dois pontos escolhidos é de 
+
+$$ 
+d(P, Q) = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}
+$$
 
 O ponto médio $M$ equidistante de dois pontos $A(x_1,y_1)$ e $B(x_2,y_2)$ é, por sua vez, encontrado a partir da média aritmética das coordenadas dos dois pontos considerados, isto é: 
 
@@ -64,8 +64,6 @@ $$
 
 ## Sistema de coordenadas esféricas 
 
-Em alguns problemas, em especial alguns problemas físicos, pode ser uma boa decisão abandonar as coordenadas cartesianas em favor de outros sistemas, como as <b>coordenadas esféricas</b> ou <b>cilíndricas</b>. Com efeito, todos os pontos $P(r\sin{\phi}\cos{\theta},r\sin{\phi}\sin{\theta},r\cos{\phi}) \in \mathbb{R}^3$ com $r \ge 0$, $0 \le \theta \le 2\pi$ e $0 \le \phi \le \pi$ pertencem a uma esfera centrada na origem de raio $r$. 
-
 <div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/dc/3D_Spherical_2.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
@@ -73,6 +71,8 @@ Em alguns problemas, em especial alguns problemas físicos, pode ser uma boa dec
 <i>Representação de um sistema de coordenadas esférico.</i>
 
 </div>
+
+Em alguns problemas, em especial alguns problemas físicos, pode ser uma boa decisão abandonar as coordenadas cartesianas em favor de outros sistemas, como as <b>coordenadas esféricas</b> ou <b>cilíndricas</b>. Com efeito, todos os pontos $P(r\sin{\phi}\cos{\theta},r\sin{\phi}\sin{\theta},r\cos{\phi}) \in \mathbb{R}^3$ com $r \ge 0$, $0 \le \theta \le 2\pi$ e $0 \le \phi \le \pi$ pertencem a uma esfera centrada na origem de raio $r$. 
 
 <aside class="proof" data-title="Sistema de coordenadas esféricas">
 
@@ -215,8 +215,6 @@ $$
 \cos{\theta} = \dfrac{\vec{a} \cdot \vec{b}}{||\vec{a}|| \cdot ||\vec{b}||}.
 $$
 
-Multiplicar ambos os membros por $||\vec{a}|| \cdot ||\vec{b}||$ produz a expressão que queríamos encontrar. Aplicar $\cos^{-1}$ em ambos os membros também produz uma maneira de encontrar o ângulo entre dois vetores a partir de seu produto interno e de suas normas. 
-
 <div class="wiki-thumb">
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/25/Scalar-product-dot-product.svg)
@@ -224,6 +222,8 @@ Multiplicar ambos os membros por $||\vec{a}|| \cdot ||\vec{b}||$ produz a expres
 <i>Ilustração do produto escalar entre dois vetores, incluindo a projeção de um vetor no outro. Imagem sob CC-BY-SA, via <a href="https://commons.wikimedia.org/wiki/File:Scalar-product-dot-product.svg" target="_blank">Wikimedia Commons</a>.</i>
 
 </div>
+
+Multiplicar ambos os membros por $||\vec{a}|| \cdot ||\vec{b}||$ produz a expressão que queríamos encontrar. Aplicar $\cos^{-1}$ em ambos os membros também produz uma maneira de encontrar o ângulo entre dois vetores a partir de seu produto interno e de suas normas. 
 
 Esta operação, o produto escalar, possui algumas propriedades: 
 

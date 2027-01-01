@@ -42,7 +42,8 @@ A propriedade 'class' indica o tipo do bloco, podendo ser um dos seguintes:
 9. example
 10. remark
 11. exercise
-12. conjecture
+12. solution
+13. conjecture
 
 Estas classes possuem renderização automática de sintaxe própria para cada tipo que se propõe.
 

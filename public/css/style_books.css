@@ -304,6 +304,12 @@ aside.exercise {
     box-shadow: none;
 }
 
+aside.solution {
+    --heading: "Solução";
+    border: 2px dotted var(--accent);
+    box-shadow: none;
+}
+
 aside.conjecture {
     --heading: "Conjectura";
     border: 2px dashed var(--accent);

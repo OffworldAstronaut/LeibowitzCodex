@@ -2,15 +2,19 @@
 
 # Introdução 
 
-Este manuscrito encontra-se consideravelmente desenvolvido. Entretanto, este <b>está em reforma</b>. 
+Matrizes são objetos fundamentais na formulação da álgebra linear. Estas construções matemáticas permitem condensar diversas linhas de notação em um único construto matemático: a linguagem resultante é tão distinta que motiva duas abordagens diferentes de tratar a disciplina, especialmente em um contexto pedagógico. A primeira abordagem concentra-se em uma notação mais algébrica, enquanto a segunda utiliza-se ao máximo de matrizes. 
+
+Sua importância também é notável num contexto computacional em razão da facilidade de representar matrizes na memória dos computadores. Algoritmos que as envolvam, portanto, são mais fáceis de serem implementados.
+
+O presente documento se propõe a fornecer ao leitor uma visão suficientemente completa destes objetos para o estudo da álgebra linear num nível de graduação.
 
 # Pré-requisitos 
 
-- Não foram identificados pré-requisitos para este manuscrito;
+- <a href="/books/scholarium/math/linear_algebra/lsystems.html" target="_blank">Sistemas lineares</a>;
 
 # Matrizes
 
-Matrizes (reais) são objetos matemáticos formados por uma dupla sequência de números reais arranjados em uma tabela de $m$ linhas e $n$ colunas. Estas matrizes são assim chamadas "matrizes m por n", sendo escritas como uma tabela entre parênteses ou colchetes.
+As <b>matrizes</b> são objetos matemáticos formados por uma dupla sequência de números reais[^1] arranjados em uma tabela de $m$ linhas e $n$ colunas. Estas matrizes são assim chamadas <i>matrizes $m$ por $n$</i>, sendo escritas como uma tabela entre parênteses ou colchetes.
 
 $$
 A_1 =
@@ -49,7 +53,7 @@ $$
 
 Dentro do conjunto $M_{m \times n} (\mathbb{R})$ estão definidas algumas operações, sendo elas <b>adição</b>, <b>multiplicação por um número real (escalar)</b> e a <b>multiplicação entre duas matrizes</b>. Antes de descrevermos como essas operações são usualmente definidas, pode ser interessante destacar que duas matrizes $A$ e $B$ são iguais se, e somente se, seus elementos são iguais.
 
-### Adição
+<aside class="definition" data-title="Adição entre matrizes">
 
 Sejam $A$ e $B$ matrizes $m \times n$. Denotamos a matriz soma por $C = A + B$, valendo, por definição:
 
@@ -65,30 +69,9 @@ $$
 
 Ou seja, para somar duas matrizes, basta somar elemento a elemento.
 
-Para essa operação valem algumas propriedades. Considere $A, B, C \in M_{m \times n} (\mathbb{R})$.
+</aside>
 
-<table>
-    <tr>
-        <th>Nome</th>
-        <th>Propriedade</th>
-    </tr>
-    <tr>
-        <td>$A + (B+C) = (A+B)+C$</td>
-        <td>propriedade associativa</td>
-    </tr>
-    <tr>
-        <td>$A + B = B + A$</td>
-        <td>propriedade comutativa</td>
-    </tr>
-    <tr>
-        <td>$\exists O \in M_{m \times n} | A + O = A, \forall A$</td>
-        <td>existência de elemento neutro</td>
-    </tr>
-    <tr>
-        <td>$\exists (-A) | A+(-A)=O, \forall A$</td>
-        <td>existência do elemento oposto para qualquer matriz</td>
-    </tr>
-</table>
+Para essa operação valem algumas propriedades. Considere $A, B, C \in M_{m \times n} (\mathbb{R})$.
 
 <aside class="proposition" data-title="Associatividade">
 
@@ -214,7 +197,7 @@ $$
 
 </aside>
 
-### Produto por escalar
+<aside class="definition" data-title="Produto por escalar">
 
 Dada uma matriz $A_{m \times n}$ e um $\lambda \in \mathbb{R}$, o produto entre $A$ e $\lambda$ é denotado por $\lambda \cdot A$ ou ainda $\lambda A$ e é definido por
 
@@ -237,6 +220,8 @@ a_{m1} & a_{m2} & \dots & a_{mn}
 $$
 
 Isto é, o produto entre uma matriz e um número real $\lambda$ retorna uma matriz em que os elementos da matriz original foram multiplicados por $\lambda$.
+
+</div>
 
 Para esta operação valem as seguintes propriedades:
 
@@ -301,7 +286,7 @@ As demais propriedades demonstram-se analogamente. Deixamos como exercício.
 
 </aside>
 
-### Produto entre duas matrizes
+<aside class="definition" data-title="Produto entre matrizes">
 
 Dadas duas matrizes $A_{m \times n}$ e $B_{n \times p}$, definimos o produto $A \cdot B$ (também denotado por $AB$) como uma operação que produz uma matriz $C_{m \times p}$ com termo geral
 
@@ -311,7 +296,9 @@ $$
 
 De forma mais visual, temos que cada elemento $c_{ik}$ da nova matriz é formado a partir da multiplicação (e soma) elemento a elemento da linha $i$ da matriz $A$ e da coluna $k$ da matriz $B$.
 
-Como exemplo, observe o produto abaixo.
+</div>
+
+<aside class="example" data-title="Produto entre matrizes">
 
 $$
 \begin{pmatrix}
@@ -330,22 +317,9 @@ $$
 \end{pmatrix}_{2 \times 2}
 $$
 
-No produto entre matrizes valem as seguintes propriedades. Considere $A_{m \times n}, B_{n \times p}, C_{p \times q}$.
+</div>
 
-<table>
-    <tr>
-        <th>Nome</th>
-        <th>Propriedade</th>
-    </tr>
-    <tr>
-        <td>$A(BC) = (AB)C$</td>
-        <td>propriedade associativa</td>
-    </tr>
-    <tr>
-        <td>$A(B+C) = AB + AC$</td>
-        <td>propriedade distributiva em relação à adição</td>
-    </tr>
-</table>
+No produto entre matrizes valem as seguintes propriedades. Considere $A_{m \times n}, B_{n \times p}, C_{p \times q}$.
 
 <aside class="proposition" data-title="Associatividade do produto de matrizes">
 
@@ -445,11 +419,13 @@ $$
 
 </aside>
 
+<aside class="remark" data-title="Não-comutatividade">
+
 Note que a multiplicação entre matrizes não é comutativa, ao contrário do produto usual entre números reais. De fato, $A \cdot B \neq B \cdot A$ de forma geral.
 
-## Matrizes inversíveis
+</aside>
 
-Para fins de concisão, nesta seção serão consideradas apenas matrizes quadradas de ordem $n$.
+## Matrizes inversíveis
 
 Perceba que o produto entre matrizes possui um elemento neutro. Esta matriz especial é denominada <b>matriz identidade</b>, possuindo a forma
 
@@ -459,7 +435,7 @@ I_n =
 1 & 0 & 0 & \dots & 0 \\
 0 & 1 & 0 & \dots & 0 \\
 0 & 0 & 1 & \dots & 0 \\
-\dots & \dots & \dots & \dots & \dots \\
+\vdots & \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & 0 & \dots & 1
 \end{pmatrix}_{n \times n}
 $$
@@ -500,7 +476,11 @@ $$
 
 </aside>
 
-Dizemos ainda que certa matriz $A$ é <b>inversível</b> se, e somente se, existe uma matriz $B$ tal que $AB = BA = I_n$. Se esta matriz existe, $B$ é denominada <b>matriz inversa de $A$</b> e denotada por $A^{-1}$.
+<aside class="definition" data-title="Matriz inversa">
+
+Uma matriz $A$ é <b>inversível</b> se, e somente se, existe uma matriz $B$ tal que $AB = BA = I_n$. Se esta matriz existe, $B$ é denominada <b>matriz inversa de $A$</b> e denotada por $A^{-1}$.
+
+</div>
 
 <aside class="proposition">
 
@@ -637,9 +617,15 @@ Além disso, aplicando as mesmas operações à matriz identidade obtemos precis
 
 </aside>
 
+<aside class="definition" data-title="Matriz elementar">
+
 Uma <b>matriz elementar</b> $E$ é uma matriz que, quando multiplicada por uma certa matriz $A$ qualquer, executa uma operação elementar nas linhas de $A$. A matriz correspondente a operação que será executada é produzida ao realizar esta operação elementar na matriz identidade de mesma ordem que $A$.
 
-Por exemplo, considere a operação "permutar a linha 1 pela linha 2". Considerando uma matriz quadrada de ordem dois, temos que a matriz elementar correspondente é da forma: 
+</aside>
+
+<aside class="example" data-title="Matriz elementar">
+
+Considere a operação <i>permutar a linha 1 pela linha 2</i>, denotada por $L_1 \leftrightarrow L_2$. Considerando uma matriz quadrada de ordem dois, temos que a matriz elementar correspondente é da forma: 
 
 $$
 E = 
@@ -668,13 +654,25 @@ EA =
 \end{pmatrix}
 $$
 
-Uma consequência interessante é que dada uma matriz elementar qualquer $E_1$, esta é inversível e possui inversa $E_2$. Esta matriz inversa produz a operação inversa realizada por $E_1$.
+</aside>
+
+<aside class="remark" data-title="Inversas de matrizes elementares>
+
+Dada uma matriz elementar qualquer $E_1$, esta é inversível e possui inversa $E_2$. Esta matriz inversa produz a operação inversa realizada por $E_1$.
+
+</aside>
 
 # Eliminação de Gauss-Jordan
 
-## Matrizes escalonadas 
+<aside class="definition" data-title="Matriz escalonada">
 
-Uma matriz escalonada é uma matriz cujo primeiro elemento não-nulo de cada linha, lidas da esquerda para a direita, está mais a direita que o elemento correspondente da linha acima. Estes elementos são chamados <b>pivôs</b>. Consequentemente, teremos ou linhas nulas (inteiramente formadas por zeros) ou linhas com apenas zeros à esquerda do pivô. 
+Uma <b>matriz escalonada</b> é uma matriz cujo primeiro elemento não-nulo de cada linha, lidas da esquerda para a direita, está mais a direita que o elemento correspondente da linha acima. Estes elementos são chamados <b>pivôs</b>. Consequentemente, teremos ou linhas nulas (inteiramente formadas por zeros) ou linhas com apenas zeros à esquerda do pivô. 
+
+</aside>
+
+<aside class="example" data-title="Matriz escalonada">
+
+A matriz $A$ abaixo é uma matriz escalonada. Seus pivôs são $3$ (primeira linha), $4$ (segunda linha) e $2$ (última linha).
 
 $$
 A = 
@@ -685,11 +683,17 @@ A =
 \end{pmatrix}
 $$
 
-Pela relação entre matrizes e sistemas lineares, um sistema é dito escalonado se sua matriz de coeficientes é escalonada. Uma consequência disso é a fácil resolução por substituições sucessivas. 
+</aside>
+
+<aside class="remark" data-title="Sistema escalonado">
+
+Pela relação entre matrizes e sistemas lineares, um sistema é dito <b>escalonado</b> se sua matriz de coeficientes é escalonada. Uma consequência disso é a fácil resolução por substituições sucessivas. 
+
+</aside>
 
 Toda matriz escalonada é semelhante a uma matriz inversível (cf. demonstração do teorema anterior), com o processo da aplicação de operações elementares nessa matriz para torná-la escalonada sendo denominado <b>eliminação de Gauss-Jordan</b> ou simplesmente <b>eliminação gaussiana</b>. 
 
-A eliminação gaussiana pode ser utilizada também para a dedução da <b>inversa</b> de uma determinada matriz, para a determinação do posto de uma matriz e também do determinante de uma matriz quadrada. 
+A eliminação gaussiana pode ser utilizada também para a dedução da <b>inversa</b> de uma determinada matriz, para a determinação do posto de uma matriz (o que será importante adiante quando tratarmos de <a href="/books/scholarium/math/linear_algebra/linear_transformations.html" target="_blank">transformações lineares</a>) e também do <a href="/books/scholarium/math/linear_algebra/determinants.html" target="_blank">determinante</a> de uma matriz. 
 
 Uma prática comum para o cálculo da inversa $A^{-1}$ de uma matriz $A$ é a escrita de $A$ ao lado da matriz identidade de mesma ordem. Após isso, executa-se a eliminação gaussiana em $A$ para transformá-la na identidade, enquanto as mesmas operações são realizadas na identidade ao lado. Ao final do processo, a matriz $A^{-1}$ estará ao lado da matriz $I_n$.
 
@@ -847,13 +851,13 @@ Um componente chave de um processo markoviano é o chamado <b>vetor de probabili
 
 Convém delimitar de forma clara a diferença entre um processo de Markov (o modelo matemático) e as <b>cadeias de Markov</b>, as sequências de estados produzidas por processos markovianos.
 
-<aside class="definition" data-title="Processo de Markov (cf. Boldrini)">
+<aside class="definition" data-title="Processo de Markov">
 
 Um processo aleatório de Markov é um processo que pode assumir estados $a_1, \dots, a_r$ de tal modo que a probabilidade de transição de um estado $a_j$ para um estado $a_i$ seja $p_{ij}$, um número que só depende de $a_j$ e $a_i$.
 
 </aside>
 
-<aside class="definition" data-title="Matriz estocástica (cf. Boldrini)">
+<aside class="definition" data-title="Matriz estocástica">
 
 A matriz de probabilidades de transição, também conhecida por matriz estocástica, é dada por 
 
@@ -871,7 +875,7 @@ com $p_{ij} \ge 0$. Além disso, toda coluna deve somar 1.
 
 </aside>
 
-<aside class="definition" data-title="Vetor de probabilidades (cf. Boldrini)">
+<aside class="definition" data-title="Vetor de probabilidades">
 
 O vetor de probabilidades é aquele cuja i-ésima linha dá a probabilidade de ocorrência do estado $a_i$ após $n$ transições:
 
@@ -904,7 +908,7 @@ $$
 
 É possível prever uma espécie de "último estado" do processo markoviano, isto é, um vetor de probabilidades que serve como ponto de chegada para todos os outros dados iterações suficientes, caso a matriz de transição $T$ atenda algumas conduções.
 
-<aside class="definition" data-title="Matriz regular (cf. Boldrini)">
+<aside class="definition" data-title="Matriz regular">
 
 Uma matriz de probabilidades de transição é <b>regular</b> se alguma de suas potências possuem todos os seus elementos não-nulos.
 
@@ -939,6 +943,8 @@ o vetor de probabilidades $T^nV_1$ aproxima-se de $V$; o vetor $V$ é o único q
 </aside>
 
 Após esta base matemática, é interessante a discussão de algum exemplo para exercitarmos estes conceitos.
+
+<aside class="example" data-title="Cadeias de Markov em modelagens climáticas">
 
 Imagine que numa determinada região do Brasil, observa-se que, caso o ano seja chuvoso, a probabilidade que o ano seguinte também seja chuvoso é de $\dfrac{1}{4}$ e a probabilidade que o ano seguinte seja seco é de $\dfrac{3}{4}$. Por outro lado, caso o ano em curso seja seco, a probabilidade que o ano seguinte também seja seco é de $\dfrac{1}{2}$, com a probabilidade de um ano chuvoso sendo $\dfrac{1}{2}$.
 
@@ -995,7 +1001,7 @@ $$
 
 que possui como soluções $p_c = \dfrac{2}{5}$ e $p_s = \dfrac{3}{5}$. Consequentemente, temos que a longo prazo, dois em cada cinco anos serão chuvosos, enquanto três em cada cinco anos serão secos.
 
-## Genética mendeliana
+</div>
 
 Uma aplicação interessante dos processos de Markov é o estudo de problemas que envolvam a genética. Com efeito, podemos modelar a evolução genética de uma população através de uma adaptação probabilística do quadro de Punnett.
 
@@ -1066,7 +1072,7 @@ $$
 \end{pmatrix}
 $$
 
-para levar a distribuição genética atual "1" à geração seguinte "2". Convém mencionar que estamos supondo um modelo não darwiniano, sem mutações, nem predação, nem muitas outras coisas. Estamos apenas imaginando uma distribuição genética no caso mais simples, conforme estudada por Mendel em suas ervilhas.
+para levar a distribuição genética atual "1" à geração seguinte "2". Convém mencionar que estamos supondo um modelo não darwiniano, sem mutações, nem predação, nem muitas outras coisas. Estamos apenas imaginando uma distribuição genética no caso mais simples, conforme estudada por Mendel com suas ervilhas.
 
 # Exercícios 
 
@@ -1076,3 +1082,5 @@ para levar a distribuição genética atual "1" à geração seguinte "2". Conv�
 
 1. CALLIOLI, Carlos Alberto; DOMINGUES, Hygino H.; COSTA, Roberto da. <i>Álgebra Linear e Aplicações</i>. 4ª edição revisada. São Paulo: Atual, 1983.
 2. BOLDRINI, José Luiz; COSTA, Sueli I. Rodrigues; FIGUEIREDO, Vera Lúcia; WETZLER, Henry G. <i>Álgebra Linear</i>. 3ª edição ampliada e revista. São Paulo: Harper & Row do Brasil, 1980.
+
+[^1]: Não necessariamente precisam ser números reais, embora esta seja sua implementação mais usual. É perfeitamente possível ter uma matriz de números complexos, por exemplo.
