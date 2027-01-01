@@ -137,7 +137,7 @@ $$
 
 com $\alpha_1, \dots, \alpha_n \in \mathbb{R}$ é chamado <b>subespaço gerado por $S$</b>. Cada vetor membro deste subespaço gerado é chamado <b>combinação linear de $S$</b> ou <b>dos vetores</b> $v_1, \dots, v_n$. 
 
-</div>
+</aside>
 
 A noção de <i>gerar</i> um espaço vetorial a partir de um conjunto de vetores nos introduz à noção de <b>base</b>. Chamamos conjunto <b>base</b> de um espaço vetorial $V$ o conjunto de vetores pertencentes à $V$ tais que o conjunto de todas as suas combinações lineares é o conjunto $V$. O número mínimo de vetores necessários para gerar o espaço $V$ é denominado <b>dimensão</b> do espaço vetorial $V$. Existem espaços vetoriais de dimensão finita ("finitamente gerados") ou infinita ("infinitamente gerados"). 
 

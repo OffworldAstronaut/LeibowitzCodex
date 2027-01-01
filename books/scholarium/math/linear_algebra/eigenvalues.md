@@ -258,6 +258,8 @@ Logo, temos que a dimensão do subespaço $V(1)$ é 1 e, portanto, multiplicidad
 
 Dado um espaço vetorial $U$ sobre um corpo qualquer $K$, considere um operador $A \in L(U)$. Dizemos que $A$ é <b>diagonalizável</b> se existe uma base $B$ na qual a matriz $(A)_B$ é uma matriz diagonal. Com efeito, essa base $B$ é formada por autovetores do operador $A$.
 
+</aside>
+
 <aside class="proposition">
 
 Uma matriz $A$ de ordem $n$ é diagonalizável se, e somente se, $A$ possui $n$ autovetores linearmente independentes.

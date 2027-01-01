@@ -225,32 +225,12 @@ Isto é, o produto entre uma matriz e um número real $\lambda$ retorna uma matr
 
 Para esta operação valem as seguintes propriedades:
 
-<table>
-    <tr>
-        <th>Nome</th>
-        <th>Propriedade</th>
-    </tr>
-    <tr>
-        <td>$(\alpha \beta) A = \alpha(\beta A)$</td>
-        <td>propriedade associativa</td>
-    </tr>
-    <tr>
-        <td>$(\alpha + \beta)A = \alpha A + \beta A$</td>
-        <td>propriedade distributiva 1</td>
-    </tr>
-    <tr>
-        <td>$\alpha (A + B) = \alpha A + \alpha B$</td>
-        <td>propriedade distributiva 2</td>
-    </tr>
-    <tr>
-        <td>$1A = A$</td>
-        <td>existência de elemento neutro</td>
-    </tr>
-</table>
+<aside class="proposition"  data-title="Propriedades do produto por escalar">
 
-<aside class="proposition" data-title="Propriedades do produto por escalar">
-
-Valem as propriedades do produto por escalar.
+1. $(\alpha \beta) A = \alpha(\beta A)$
+2. $(\alpha + \beta)A = \alpha A + \beta A$
+3. $\alpha (A + B) = \alpha A + \alpha B$
+4. $1A = A$
 
 </aside>
 
@@ -296,7 +276,7 @@ $$
 
 De forma mais visual, temos que cada elemento $c_{ik}$ da nova matriz é formado a partir da multiplicação (e soma) elemento a elemento da linha $i$ da matriz $A$ e da coluna $k$ da matriz $B$.
 
-</div>
+</aside>
 
 <aside class="example" data-title="Produto entre matrizes">
 
@@ -317,7 +297,7 @@ $$
 \end{pmatrix}_{2 \times 2}
 $$
 
-</div>
+</aside>
 
 No produto entre matrizes valem as seguintes propriedades. Considere $A_{m \times n}, B_{n \times p}, C_{p \times q}$.
 

@@ -212,7 +212,8 @@ aside.remark {
 }
 
 aside.exercise,
-aside.conjecture {
+aside.conjecture,
+aside.solution {
     --accent: var(--ink-exploration);
 }
 
@@ -234,7 +235,8 @@ aside:is(
     .remark,
     .exercise,
     .conjecture,
-    .proof
+    .proof,
+    .solution
 ) {
     background-color: color-mix(
         in srgb,

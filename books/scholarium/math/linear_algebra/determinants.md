@@ -95,24 +95,22 @@ $$
 
 </aside>
 
-# Propriedades
+<aside class="proposition" data-title="Propriedades do determinante">
 
-A função determinante possui algumas propriedades notáveis. São elas: 
+1. O determinante de uma matriz é igual ao determinante de sua transposta, isto é, $\det{A} = \det{A^T}$;
+2. O determinante de uma matriz diagonal, ou de uma matriz triangular, é o produto dos elementos de sua diagonal principal;
+3. Caso uma matriz possua uma linha ou coluna nula, seu determinante é nulo;
+4. Caso uma matriz possua linhas ou colunas proporcionais, seu determinante é nulo;
+5. Permutar duas linhas de uma matriz $A$ inverte o sinal de seu determinante;
+6. Multiplicar uma única linha por um escalar $\alpha$ multiplica seu determinante por $\alpha$;
+7. Somar um múltiplo não nulo de uma linha em outra não altera o determinante da matriz;
+8. Uma matriz quadrada possui inversa se, e somente se, seu determinante for não-nulo;
+9. O determinante da matriz elementar que representa a permuta duas linhas é igual a -1;
+10. O determinante da matriz elementar que representa o produto de uma linha por um escalar $\alpha \neq 0$ é igual a $\alpha$;
+11. O determinante da matriz elementar que representa a operação de somar um múltiplo não nulo de uma linha em outra é igual a 1;
+12. O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes.
 
-| | |
-| :--- | :--- |
-| 1 | O determinante de uma matriz é igual ao determinante de sua transposta, isto é, $\det{A} = \det{A^T}$; |
-| 2 | O determinante de uma matriz diagonal, ou de uma matriz triangular, é o produto dos elementos de sua diagonal principal; |
-| 3 | Caso uma matriz possua uma linha ou coluna nula, seu determinante é nulo; |
-| 4 | Caso uma matriz possua linhas ou colunas proporcionais, seu determinante é nulo; |
-| 5 | Permutar duas linhas de uma matriz $A$ inverte o sinal de seu determinante; |
-| 6 | Multiplicar uma única linha por um escalar $\alpha$ multiplica seu determinante por $\alpha$; |
-| 7 | Somar um múltiplo não nulo de uma linha em outra não altera o determinante da matriz; |
-| 8 | Uma matriz quadrada possui inversa se, e somente se, seu determinante for não-nulo; |
-| 9 | O determinante da matriz elementar que representa a permuta duas linhas é igual a -1; |
-| 10 | O determinante da matriz elementar que representa o produto de uma linha por um escalar $\alpha \neq 0$ é igual a $\alpha$; |
-| 11 | O determinante da matriz elementar que representa a operação de somar um múltiplo não nulo de uma linha em outra é igual a 1; |
-| 12 | O determinante do produto de duas matrizes quaisquer é o produto entre seus determinantes. |
+</aside>
 
 <aside class="proposition">
 
@@ -309,7 +307,7 @@ $$
 \det{A} = \sum_{i = 1}^n a_{ij} A_{ij}
 $$
 
-com cada <b>cofator</i> $A_{ij}$ sendo igual ao determinante da matriz de ordem $n - 1$ criada ao eliminarmos a i-ésima linha e a j-ésima coluna de $A$, multiplicado por $(-1)^{i+j}$. 
+com cada <b>cofator</b> $A_{ij}$ sendo igual ao determinante da matriz de ordem $n - 1$ criada ao eliminarmos a i-ésima linha e a j-ésima coluna de $A$, multiplicado por $(-1)^{i+j}$. 
 
 Algebricamente, podemos escrever 
 
