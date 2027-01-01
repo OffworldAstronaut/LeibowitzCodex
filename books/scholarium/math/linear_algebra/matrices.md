@@ -221,7 +221,7 @@ $$
 
 Isto é, o produto entre uma matriz e um número real $\lambda$ retorna uma matriz em que os elementos da matriz original foram multiplicados por $\lambda$.
 
-</div>
+</aside>
 
 Para esta operação valem as seguintes propriedades:
 
@@ -460,7 +460,7 @@ $$
 
 Uma matriz $A$ é <b>inversível</b> se, e somente se, existe uma matriz $B$ tal que $AB = BA = I_n$. Se esta matriz existe, $B$ é denominada <b>matriz inversa de $A$</b> e denotada por $A^{-1}$.
 
-</div>
+</aside>
 
 <aside class="proposition">
 
@@ -981,7 +981,7 @@ $$
 
 que possui como soluções $p_c = \dfrac{2}{5}$ e $p_s = \dfrac{3}{5}$. Consequentemente, temos que a longo prazo, dois em cada cinco anos serão chuvosos, enquanto três em cada cinco anos serão secos.
 
-</div>
+</aside>
 
 Uma aplicação interessante dos processos de Markov é o estudo de problemas que envolvam a genética. Com efeito, podemos modelar a evolução genética de uma população através de uma adaptação probabilística do quadro de Punnett.
 
